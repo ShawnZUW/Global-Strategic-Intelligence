@@ -1,15 +1,15 @@
 {
   "meta": {
-    "as_of": "2026-11-28",
+    "as_of": "2026-11-29",
     "title": "CATL产业链决策洞察",
     "scope": "公开产业投资视角；把事实、工程阶段和经营研判分别标识",
     "method": "企业/政府原文与独立研究交叉检查；时间轴保留发生日、披露日、未来目标的区别；不编造内部采购、船货或投资敞口",
-    "insight_count": 16,
-    "source_count": 67,
-    "review_notes": "新增EU—CPTPP预警网络运行条款研究，补录11月26日意大利双边tolling签约；更新11月27日铜铝镍三项同口径价格，锂保留24日。铜价连续反弹削弱短期基价降本证据。钴、镍工艺、负极未获得足以改变结论的新证据。",
-    "generated_at": "2026-11-28T08:43:15+08:00",
+    "insight_count": 17,
+    "source_count": 76,
+    "review_notes": "周末定向核验未确认足以改变核心钴镍、负极结论的24小时新原始披露；补录11月26日ODI配套文本与11月24日Peak钠电融资、FTZ申请，保留真实日期。无新同口径报价，全部价格及历史不变。",
+    "generated_at": "2026-11-29T08:47:45+08:00",
     "editorial_note": "重点议题连接事实、时间线、材料节点、经营问题及判断更新条件；条件为研究规则，不表示已触发自动预警或掌握内部敞口。",
-    "decision_checkpoint_count": 36
+    "decision_checkpoint_count": 39
   },
   "sources": [
     {
@@ -691,9 +691,310 @@
       "locator": "PDF第1页，文本与图像核对；铝价日涨跌栏与26、27日实值不一致，采用实值重算",
       "url": "https://www.cochilco.cl/web/download/1040/noviembre-2026/17112/rueda-27-11-2026.pdf",
       "verified_at": "2026-11-28T08:43:15+08:00"
+    },
+    {
+      "id": "ndrc-odi-forms-notice-20261126",
+      "title": "对外投资管理办法配套格式文本（2026年版）发布通知",
+      "publisher": "国家发展改革委",
+      "published_at": "2026-11-26",
+      "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202611/t20261126_1409103.html",
+      "type": "政府原文",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "id": "ndrc-odi-forms-20261126",
+      "title": "2026版配套格式文本及填报指南（重点附件20、21）",
+      "publisher": "国家发展改革委",
+      "published_at": "2026-11-26",
+      "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202611/P020261126629490971016.pdf",
+      "type": "政府原始附件",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "id": "ndrc-odi-rule-49-20261022",
+      "title": "对外投资管理办法（第49号令）",
+      "publisher": "国家发展改革委",
+      "published_at": "2026-10-22",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202610/P020261022317321587480.pdf",
+      "type": "政府原始规章",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "id": "ndrc-odi-qa-20261022",
+      "title": "国家发展改革委有关负责同志就对外投资管理办法答记者问",
+      "publisher": "国家发展改革委",
+      "published_at": "2026-10-22",
+      "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202610/t20261022_1408302_ext.html",
+      "type": "政府政策解读",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "id": "state-council-odi-837-20260602",
+      "title": "国务院关于对外投资的规定（生态环境部转载中国政府网原文）",
+      "publisher": "国务院 / 生态环境部",
+      "published_at": "2026-06-02",
+      "url": "https://www.mee.gov.cn/zcwj/gwywj/202606/t20260602_1157822.shtml",
+      "type": "政府原文转载",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "id": "peak-series-b-20261124",
+      "title": "Peak Energy Expands Series B Total Financing to $157 Million",
+      "publisher": "Peak Energy",
+      "published_at": "2026-11-24",
+      "url": "https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million",
+      "type": "企业披露",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "id": "peak-sacramento-factory-20260708",
+      "title": "Peak Selects Sacramento to Build America's First Sodium-Ion Grid Storage Factory",
+      "publisher": "Peak Energy",
+      "published_at": "2026-07-08",
+      "url": "https://peakenergy.com/news/latest/gigafactory-announcement",
+      "type": "企业披露",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "id": "peak-ftz-application-20261124",
+      "title": "Foreign-Trade Zone 143; Application for Subzone; Peak Energy Technologies Inc.",
+      "publisher": "US Department of Commerce / Foreign-Trade Zones Board",
+      "published_at": "2026-11-24",
+      "url": "https://www.federalregister.gov/documents/2026/11/24/2026-23937/foreign-trade-zone-143-application-for-subzone-peak-energy-technologies-inc-sacramento-california",
+      "type": "政府公开通知",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "id": "sacramento-peak-factory-20260708",
+      "title": "Sacramento County Welcomes Peak Energy to Metro Air Park",
+      "publisher": "Sacramento County",
+      "published_at": "2026-07-08",
+      "url": "https://www.saccounty.gov/us/en/articles/2026-articles/sacramento-county-welcomes-peak-energy-to-metro-air-park.html",
+      "type": "地方政府公告",
+      "verified_at": "2026-11-29"
     }
   ],
   "insights": [
+    {
+      "id": "china-odi-reporting-2026-investment-lifecycle",
+      "title": "对外投资新办法即将施行：投后重大不利情况与年度报告可转化为证据和流程要求",
+      "category": "对外投资 / 合规与风险",
+      "thesis": "研判：12月1日起的制度及配套表单将境外投资全生命周期事项具体化。产业投资应把项目法律主体、资金与权益、风险事件、财务影响及实际处置分开记录；外部舆情是识别线索，不能直接认定法定报告已触发。",
+      "why_now": "11月26日发改委发布2026版配套文本，距12月1日实施仅数日；本轮补录此前遗漏的原文，不计为29日新规。",
+      "as_of": "2026-11-29",
+      "categories": [
+        "贸易与政策",
+        "法人治理",
+        "资源与矿权",
+        "竞争与合作"
+      ],
+      "tags": [
+        "ODI",
+        "重大不利情况",
+        "年度报告",
+        "境外再投资",
+        "合规"
+      ],
+      "chain_routes": [
+        "lfp",
+        "nmc",
+        "anode",
+        "ess",
+        "recycling",
+        "sodium"
+      ],
+      "chain_node_ids": [
+        "li_rock",
+        "ni_ore",
+        "hpal",
+        "cell_assembly",
+        "ess_ac",
+        "hydro_recycle"
+      ],
+      "related_event_ids": [
+        "ndrc-odi-report-forms-20261126"
+      ],
+      "facts": [
+        {
+          "text": "国务院第837号令自7月1日起施行；第49号令于10月22日公布、12月1日施行，2017年办法届时废止。",
+          "source_ids": [
+            "state-council-odi-837-20260602",
+            "ndrc-odi-rule-49-20261022",
+            "ndrc-odi-qa-20261022"
+          ]
+        },
+        {
+          "text": "2026版配套文本11月20日成文、11月26日公开，与新办法同日实施；共有23项模板，包含核准备案、变更、延期和信息报告等。",
+          "source_ids": [
+            "ndrc-odi-forms-notice-20261126",
+            "ndrc-odi-forms-20261126"
+          ]
+        },
+        {
+          "text": "附件20的填报指南列明法定重大不利情况的分类及举例，包括歧视政策或不公平干预导致直接损失至少1亿美元、其他原因导致直接损失至少3亿美元；另有非金额类情形，适用时应立即报告。",
+          "source_ids": [
+            "ndrc-odi-forms-20261126"
+          ]
+        },
+        {
+          "text": "附件21及指南明确每年6月30日前报告上年末相关信息，表单涵盖境外企业层级、控制与股权关系、资产和经营数据、投资存量及流量。",
+          "source_ids": [
+            "ndrc-odi-forms-20261126",
+            "ndrc-odi-qa-20261022"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-07-01",
+          "event": "国务院对外投资规定开始实施",
+          "stage": "已生效",
+          "source_ids": [
+            "state-council-odi-837-20260602"
+          ]
+        },
+        {
+          "date": "2026-10-22",
+          "event": "第49号令公布",
+          "stage": "已公布，尚未生效",
+          "source_ids": [
+            "ndrc-odi-rule-49-20261022",
+            "ndrc-odi-qa-20261022"
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "event": "23项配套文本公开",
+          "stage": "已发布",
+          "source_ids": [
+            "ndrc-odi-forms-notice-20261126",
+            "ndrc-odi-forms-20261126"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "event": "新办法及配套文本开始施行",
+          "stage": "未来生效日",
+          "source_ids": [
+            "ndrc-odi-forms-notice-20261126",
+            "ndrc-odi-rule-49-20261022"
+          ]
+        }
+      ],
+      "effect_chain": [
+        {
+          "step": "交易与项目",
+          "text": "先识别投资者、直接/最终目的地及交易类型，按实际结构确定手续和信息报告范围。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "ndrc-odi-rule-49-20261022",
+            "ndrc-odi-forms-20261126"
+          ]
+        },
+        {
+          "step": "事件与证据",
+          "text": "外部政策、事故及资产处置新闻仅形成候选；结合项目实际权益、事件性质和直接损失等信息才能判断适用性。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "ndrc-odi-forms-20261126",
+            "ndrc-odi-qa-20261022"
+          ]
+        },
+        {
+          "step": "治理与财务",
+          "text": "项目存续期间的重大事件与年度信息形成不同工作流；将资料与项目编码、财务口径及审核责任相连。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "ndrc-odi-forms-20261126"
+          ]
+        },
+        {
+          "step": "资本配置",
+          "text": "合规路径、项目阶段和重大风险纳入投资方案及资本安排；不能从报告义务直接推出项目获批或禁止。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "ndrc-odi-rule-49-20261022",
+            "ndrc-odi-qa-20261022"
+          ]
+        }
+      ],
+      "catl_relevance": [
+        {
+          "dimension": "资源与工厂",
+          "point": "矿权、加工和电芯/储能项目均可能涉及不同投资结构；按具体交易和控制关系识别适用手续。"
+        },
+        {
+          "dimension": "投后治理",
+          "point": "将重大不利情况与常规商业风险分别管理，建立证据链与人工复核，不将外部标题直接转成法定报告。"
+        },
+        {
+          "dimension": "数据治理",
+          "point": "真实权益、损失、财务及技术数据须在依法授权的内部环境处理，公开实验只做规则与外部证据映射。"
+        }
+      ],
+      "counterpoint": "配套格式不是每个项目适用全部表单，也不代表所有商业波动触发重大报告；应结合规章、指南、真实事实与专业合规意见。金额门槛不能用作企业内部预警的唯一阈值。",
+      "watch_signals": [
+        {
+          "indicator": "发改委后续公开问答、表单调整与网络系统指南",
+          "interpretation": "用于确认适用范围、程序及有效版本；区分发布与生效。",
+          "observation_source": "国家发展改革委公开政策及网络系统公开说明",
+          "frequency": "按事件；实施初期每周复核",
+          "decision_use": "维护法规规则库及版本控制",
+          "source_ids": [
+            "ndrc-odi-forms-notice-20261126",
+            "ndrc-odi-qa-20261022"
+          ]
+        },
+        {
+          "indicator": "境外投资事件与报告分类的可核验对应",
+          "interpretation": "外部证据不足以证明具体项目损失和报告义务；需依法内部核实。",
+          "observation_source": "东道国公开监管文件、企业披露与依法授权的内部核验",
+          "frequency": "重大事件按发生；定期复核",
+          "decision_use": "决定是否提交专业合规评估而非自动报送",
+          "source_ids": [
+            "ndrc-odi-forms-20261126",
+            "ndrc-odi-rule-49-20261022"
+          ]
+        }
+      ],
+      "decision_checkpoints": [
+        {
+          "signal": "境外投资报告流程具体化的确定性",
+          "current_reading": "配套文本已发布，12月1日未来施行；已可建立规则与表单字段映射。",
+          "upgrade_when": "新办法按期施行并取得进一步明确的公开操作说明。",
+          "downgrade_when": "正式延期或修订相关规则时按新版本重新判断。",
+          "decision_use": "区分制度适用、实际事件和报告执行，设计证据审核流程。",
+          "source_ids": [
+            "ndrc-odi-forms-notice-20261126",
+            "ndrc-odi-forms-20261126",
+            "ndrc-odi-qa-20261022"
+          ]
+        },
+        {
+          "signal": "重大不利情况可能触发法定报告的风险",
+          "current_reading": "指南给出金额和非金额条件，但无特定企业实际损失或事件适用证据。",
+          "upgrade_when": "有可靠事件事实及依法授权的内部信息支持满足具体法定情形。",
+          "downgrade_when": "经专业复核确认该情形不适用，或证据证明未达到相关条件且无其他触发项。",
+          "decision_use": "将外部线索升级为合规复核，而非自动判定或申报。",
+          "source_ids": [
+            "ndrc-odi-forms-20261126",
+            "ndrc-odi-rule-49-20261022"
+          ]
+        }
+      ],
+      "management_question": "是否能把一个境外风险事件从公开原文，映射到真实项目、权益和损失事实，再由负责团队判断报告类别与时效？",
+      "source_ids": [
+        "ndrc-odi-forms-notice-20261126",
+        "ndrc-odi-forms-20261126",
+        "ndrc-odi-rule-49-20261022",
+        "ndrc-odi-qa-20261022",
+        "state-council-odi-837-20260602"
+      ],
+      "claimconfidence": {
+        "facts": "高：官方发布通知、规章、解读及配套附件重点页已读；同一机构多个文件是不同规范证据，不当独立机构。",
+        "analysis": "条件性流程研判，非针对具体企业的法律意见或内部数据。"
+      }
+    },
     {
       "id": "drc-cobalt-export-deliverability",
       "title": "刚果钴出口将再暂停：旧配额与境内库存不能替代已出境的可用料",
@@ -2811,9 +3112,9 @@
       "id": "sodium-material-system-economics",
       "title": "钠电改变锂、石墨与铜箔需求，竞争力最终落在硬碳、合格制造和系统效率",
       "category": "钠电 / 材料替代 / 储能",
-      "thesis": "研判：钠电把部分资源风险转移到硬碳、专用材料与制造控制。CATL的材料投资应同时看被替代环节和新瓶颈；同口径项目全寿命成本与客户验收，比钠盐单价更能判断替代速度。",
-      "why_now": "CATL已把工程化进展、储能产品平台和欧洲合作目标分别披露。接近此前公布的2026年底节点，应把观察从技术发布推进到合格供货、实际项目采用和应用条件。",
-      "as_of": "2026-11-25",
+      "thesis": "研判：钠电把部分资源风险转移到硬碳、专用材料与制造控制。CATL的材料投资应同时看被替代环节和新瓶颈；同口径项目全寿命成本与客户验收，比钠盐单价更能判断替代速度。 补充：美国Peak Energy融资与外贸区申请显示竞争者推进本地系统制造，但产能、提款、关税待遇和客户交付仍需分别核实。",
+      "why_now": "CATL已把工程化进展、储能产品平台和欧洲合作目标分别披露。接近此前公布的2026年底节点，应把观察从技术发布推进到合格供货、实际项目采用和应用条件。 11月24日的两份披露由本轮回溯补录，说明钠电竞争同时涉及资本与贸易制度，不是29日新事件。",
+      "as_of": "2026-11-29",
       "categories": [
         "技术突破",
         "供需平衡",
@@ -2846,7 +3147,9 @@
       ],
       "related_event_ids": [
         "catl-tener-sodium-launch-20260622",
-        "catl-intilion-mou-20261027"
+        "catl-intilion-mou-20261027",
+        "peak-sodium-series-b-20261124",
+        "peak-sodium-ftz-application-20261124"
       ],
       "facts": [
         {
@@ -2872,6 +3175,25 @@
           "source_ids": [
             "tech-na-cell-characterization-20250401",
             "tech-na-cost-nature-20250113"
+          ]
+        },
+        {
+          "text": "Peak 7月提出萨克拉门托系统工厂最高4GWh年产目标，预计2027年第一季度生产及发运；县政府同期披露厂址开幕及项目投资上限7100万美元。系统产能不是已实现电芯产量。",
+          "source_ids": [
+            "peak-sacramento-factory-20260708",
+            "sacramento-peak-factory-20260708"
+          ]
+        },
+        {
+          "text": "Peak 11月24日公告B轮总融资1.57亿美元，含1.32亿美元股权融资与2500万美元债务额度；不证明额度已全额提款。",
+          "source_ids": [
+            "peak-series-b-20261124"
+          ]
+        },
+        {
+          "text": "FTZ委员会11月24日公开萨克拉门托子区申请，11月17日立案，拟设9.44英亩，生产活动另行公告；意见截止2027年1月4日。申请不等于批准。",
+          "source_ids": [
+            "peak-ftz-application-20261124"
           ]
         }
       ],
@@ -2913,12 +3235,38 @@
           ]
         },
         {
+          "date": "2026-07-08",
+          "event": "Peak公告萨克拉门托系统工厂，地方政府披露开幕",
+          "stage": "工厂项目与计划产能",
+          "source_ids": [
+            "peak-sacramento-factory-20260708",
+            "sacramento-peak-factory-20260708"
+          ]
+        },
+        {
           "date": "2026-10-27",
           "event": "CATL公布与INTILION的欧洲部署MoU。",
           "track": "市场采用",
           "stage": "框架部署目标",
           "source_ids": [
             "tech-catl-intilion-20261027"
+          ]
+        },
+        {
+          "date": "2026-11-17",
+          "event": "Peak相关FTZ子区申请正式立案",
+          "stage": "申请阶段",
+          "source_ids": [
+            "peak-ftz-application-20261124"
+          ]
+        },
+        {
+          "date": "2026-11-24",
+          "event": "Peak扩展B轮融资并见FTZ申请通知",
+          "stage": "融资披露及监管程序",
+          "source_ids": [
+            "peak-series-b-20261124",
+            "peak-ftz-application-20261124"
           ]
         }
       ],
@@ -3004,6 +3352,16 @@
             "tech-catl-tener-sodium-20260622",
             "tech-catl-intilion-20261027"
           ]
+        },
+        {
+          "step": "竞争与资本",
+          "text": "美国系统工厂融资与贸易程序可能改善商业部署条件，但要以真实生产、批准范围和交付验证竞争能力。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "peak-series-b-20261124",
+            "peak-ftz-application-20261124",
+            "peak-sacramento-factory-20260708"
+          ]
         }
       ],
       "catl_relevance": [
@@ -3018,9 +3376,13 @@
         {
           "dimension": "海外储能",
           "point": "从框架合作追到具体产品、认证、现场交付和性能验收；客户采用证据决定材料与产能投入节奏。"
+        },
+        {
+          "dimension": "北美竞争",
+          "point": "区分本地系统制造与本地电芯/硬碳等材料制造，比较同工况验收和当地贸易安排的实际经济性。"
         }
       ],
-      "counterpoint": "如果硬碳成本或良率改善慢、LFP继续降本，或目标工况下可用能量和效率不足，钠电的替代速度会放缓。反之，若同口径验收显示寿命、低温或供应风险优势能被客户付费接受，采用可能早于单看电芯价格的判断。2025模型不是对CATL 2026成本的估计。",
+      "counterpoint": "如果硬碳成本或良率改善慢、LFP继续降本，或目标工况下可用能量和效率不足，钠电的替代速度会放缓。反之，若同口径验收显示寿命、低温或供应风险优势能被客户付费接受，采用可能早于单看电芯价格的判断。2025模型不是对CATL 2026成本的估计。 Peak所披露的融资和计划不能证明工厂达到目标产能或贸易优惠已经取得；也不将其材料设计外推到所有钠电。",
       "watch_signals": [
         {
           "indicator": "钠电具体项目的产品确认、到场、并网与性能验收",
@@ -3064,6 +3426,18 @@
           "source_ids": [
             "tech-na-cost-nature-20250113"
           ]
+        },
+        {
+          "indicator": "Peak系统工厂商业交付及FTZ生产活动决定",
+          "interpretation": "将资本额度、工厂产能目标、监管获批和合格交付分别跟踪。",
+          "observation_source": "Peak原始公告、美国Federal Register",
+          "frequency": "按事件；每周核验",
+          "decision_use": "比较北美钠电竞争进展与本地化合作价值",
+          "source_ids": [
+            "peak-series-b-20261124",
+            "peak-ftz-application-20261124",
+            "peak-sacramento-factory-20260708"
+          ]
         }
       ],
       "management_question": "我们要通过钠电解决的是锂资源风险、某类工况性能，还是项目全寿命成本？当前最限制商业化的环节是硬碳、合格制造、系统适配还是客户采用？",
@@ -3072,10 +3446,14 @@
         "tech-catl-tener-sodium-20260622",
         "tech-catl-intilion-20261027",
         "tech-na-cost-nature-20250113",
-        "tech-na-cell-characterization-20250401"
+        "tech-na-cell-characterization-20250401",
+        "peak-series-b-20261124",
+        "peak-sacramento-factory-20260708",
+        "peak-ftz-application-20261124",
+        "sacramento-peak-factory-20260708"
       ],
       "claimconfidence": {
-        "facts": "高：CATL原始公告、开放原始论文；产品性能与里程碑分别保留企业披露和实验样品口径",
+        "facts": "高：CATL原始公告、开放原始论文；产品性能与里程碑分别保留企业披露和实验样品口径 Peak企业融资与工厂目标为企业披露，县政府与FTZ通知分别支持项目存在及申请阶段。",
         "analysis": "材料替换与商业化路径研判；不估计未披露成本、供应份额或实际订单转化率"
       },
       "decision_checkpoints": [
@@ -3100,6 +3478,19 @@
           "source_ids": [
             "tech-na-cost-nature-20250113",
             "tech-na-cell-characterization-20250401"
+          ]
+        },
+        {
+          "signal": "北美钠电系统本地化竞争兑现能力",
+          "current_reading": "Peak宣布扩大融资，工厂有计划年产目标，FTZ子区已立案而未批准。",
+          "upgrade_when": "实际商业发运及客户验收得到证据，或正式批准的贸易安排明确支持制造经济性。",
+          "downgrade_when": "交付延期、融资实际到位或许可范围不足以支撑计划时削弱判断。",
+          "decision_use": "按实际兑现阶段评估系统端竞争，不推算CATL份额。",
+          "source_ids": [
+            "peak-series-b-20261124",
+            "peak-ftz-application-20261124",
+            "peak-sacramento-factory-20260708",
+            "sacramento-peak-factory-20260708"
           ]
         }
       ]

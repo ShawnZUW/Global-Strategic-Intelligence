@@ -1,100 +1,283 @@
 {
   "meta": {
-    "as_of": "2026-11-28",
-    "generated_at": "2026-11-28T08:43:15+08:00",
+    "as_of": "2026-11-29",
+    "generated_at": "2026-11-29T08:47:45+08:00",
     "scope": "面向宁德时代产业投资视角的公开产业观察样本；不代表宁德时代内部口径、实际投资清单或已知业务敞口。",
     "mode": "原始证据核验与产业链因果研究",
-    "update_note": "新增EU—CPTPP预警网络运行条款研究，补录11月26日意大利双边tolling签约；更新11月27日铜铝镍三项同口径价格，锂保留24日。铜价连续反弹削弱短期基价降本证据。钴、镍工艺、负极未获得足以改变结论的新证据。",
+    "update_note": "周末定向核验未确认足以改变核心钴镍、负极结论的24小时新原始披露；补录11月26日ODI配套文本与11月24日Peak钠电融资、FTZ申请，保留真实日期。无新同口径报价，全部价格及历史不变。",
     "research_audit": {
-      "window": "北京时间2026-11-27 08:43至2026-11-28 08:43附近；发布日期无时分时不假定精确24小时，26日资料为背景补录。",
-      "focus": "政府预警机制、双边储能合同、材料价格、钴镍与负极后续",
+      "window": "北京时间2026-11-28 08:47至2026-11-29 08:47；旧披露作为补录。",
+      "focus": "钴镍与负极、ODI报告格式、美国钠电系统本地化、材料价格",
       "checked_sources": [
         {
-          "name": "European Commission",
-          "url": "https://policy.trade.ec.europa.eu/news/eu-launches-supply-chain-early-warning-network-trans-pacific-bloc-2026-11-26_en",
+          "name": "国家发展改革委",
+          "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202611/t20261126_1409103.html",
           "status": "成功",
-          "note": "公告：首次会议预计2027年初"
+          "note": "读取与本次事实相关正文。"
         },
         {
-          "name": "UK government",
-          "url": "https://www.gov.uk/government/publications/cptpp-eu-supply-chain-early-warning-network-terms-of-reference/terms-of-reference-for-the-cptpp-eu-supply-chain-early-warning-network",
+          "name": "国家发展改革委",
+          "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202611/P020261126629490971016.pdf",
           "status": "成功",
-          "note": "第1—7节；自愿、非约束、信息共享、共同主席、保密及复审"
+          "note": "目录及附件20重点页图像与文字核对，年度报告相关正文读取；未全读135页。"
         },
         {
-          "name": "Zelestra",
-          "url": "https://zelestra.energy/en/news/zelestra-statkraft-battery-tolling-agreement-italy",
+          "name": "国家发展改革委",
+          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202610/P020261022317321587480.pdf",
           "status": "成功",
-          "note": "项目规模、八年合同、建设运营与市场优化分工"
+          "note": "读取第49号令相关条款并核对第4页图像，非全条文法律审查。"
         },
         {
-          "name": "Energy-Storage.news",
-          "url": "https://www.energy-storage.news/zelestra-statkraft-8-year-italy-bess-toll-bilateral-market-develops-parallel-macse/",
+          "name": "国家发展改革委",
+          "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202610/t20261022_1408302_ext.html",
           "status": "成功",
-          "note": "市场背景及开发商访谈；项目事实回Zelestra原文，不作为独立项目验证"
+          "note": "读取与本次事实相关正文。"
         },
         {
-          "name": "Cochilco",
-          "url": "https://www.cochilco.cl/web/download/1040/noviembre-2026/17112/rueda-27-11-2026.pdf",
+          "name": "国务院 / 生态环境部",
+          "url": "https://www.mee.gov.cn/zcwj/gwywj/202606/t20260602_1157822.shtml",
           "status": "成功",
-          "note": "PDF第1页，文本与图像核对；铝价日涨跌栏与26、27日实值不一致，采用实值重算"
+          "note": "读取与本次事实相关正文。"
         },
         {
-          "name": "Cochilco日报索引",
-          "url": "https://www.cochilco.cl/web/la-rueda-diaria/",
+          "name": "Peak Energy",
+          "url": "https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million",
           "status": "成功",
-          "note": "已出现27日文件链接；索引搜索缓存可能延迟。"
+          "note": "读取与本次事实相关正文。"
         },
         {
-          "name": "Cochilco 26日PDF",
-          "url": "https://www.cochilco.cl/web/download/1040/noviembre-2026/17106/rueda-26-11-2026.pdf",
+          "name": "Peak Energy",
+          "url": "https://peakenergy.com/news/latest/gigafactory-announcement",
           "status": "成功",
-          "note": "回读图像与文本，确认铝2,975；27日涨跌栏差异不改原始观察。"
+          "note": "读取与本次事实相关正文。"
         },
         {
-          "name": "Terna",
-          "url": "https://www.terna.it/en/media/press-releases/detail/completed-second-macse-auction",
-          "status": "部分 / 受限",
-          "note": "本轮正文未呈现，保留此前核验的招标原值，不重新声称全文核验。"
+          "name": "US Department of Commerce / Foreign-Trade Zones Board",
+          "url": "https://www.federalregister.gov/documents/2026/11/24/2026-23937/foreign-trade-zone-143-application-for-subzone-peak-energy-technologies-inc-sacramento-california",
+          "status": "成功",
+          "note": "正式公布的网页正文，核对立案日期及征求意见；未取得批准。"
+        },
+        {
+          "name": "Sacramento County",
+          "url": "https://www.saccounty.gov/us/en/articles/2026-articles/sacramento-county-welcomes-peak-energy-to-metro-air-park.html",
+          "status": "成功",
+          "note": "读取与本次事实相关正文。"
         },
         {
           "name": "CMOC",
           "url": "https://en.cmoc.com/html/Media/News/",
-          "status": "成功",
-          "note": "列表最新8月20日；未确认实际抢运，列表存在时效局限。"
+          "note": "列表最新8月20日，未确认实际出境。",
+          "status": "成功"
         },
         {
-          "name": "Merdeka Battery Materials",
+          "name": "Merdeka",
           "url": "https://merdekabattery.com/en/investor/announcements/information-disclosure",
-          "status": "成功",
-          "note": "列表最新11月17日；未确认新分矿区许可或实产。"
+          "note": "列表最新11月17日，未确认新许可及实产。",
+          "status": "成功"
         },
         {
           "name": "Syrah",
           "url": "https://www.syrahresources.com.au/news",
-          "status": "成功",
-          "note": "新闻列表最新11月5日；未确认新认证订单。"
+          "note": "新闻列表最新11月5日，未确认新增认证。",
+          "status": "成功"
         },
         {
           "name": "NOVONIX",
           "url": "https://ir.novonixgroup.com/news-events/news-releases",
-          "status": "访问受限",
-          "note": "HTTP 403，不绕过；媒体提及既有PowerCo安排未当新公告。"
+          "note": "本轮可读，最新11月18日访谈，未确认新商业承诺。",
+          "status": "成功"
         },
         {
-          "name": "Albemarle",
-          "url": "https://investors.albemarle.com/news-and-events/news/news-details/2026/Albemarle-Announces-Plans-to-Idle-its-Kemerton-Lithium-Hydroxide-Processing-Plant/default.aspx",
-          "status": "成功",
-          "note": "核对27日媒体线索对应的Kemerton原始决定为2月11日，未证实新的停产决定，不纳入新增。"
+          "name": "Cochilco",
+          "url": "https://www.cochilco.cl/web/la-rueda-diaria/",
+          "note": "索引最新27日，未取得新同口径报价。",
+          "status": "成功"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/africa/congo-halts-cobalt-exports-again-tackle-oversupply-support-prices-industry-2026-11-23/",
+          "note": "仅检索摘要，原通知既有结论不变。",
+          "status": "部分 / 受限"
+        },
+        {
+          "name": "CASRAI",
+          "url": "https://casrai.org/news/ftz-board-peak-energy-technologies-sodium-ion-battery-subzone-143-2026-23937",
+          "note": "28日文章为24日通知线索；不将申请描述成获关税减免。",
+          "status": "成功"
         }
       ],
-      "social": "公开搜索目录账号@benchmarkmin与@catl_official，未取得相关可读原帖；其余未查。",
-      "coverage": "定向核验，非全量136家。独立feed快照2026-11-27T05:20:14Z，41/45源成功，521累计线索，29首次发现（不是已核验当日新增）。",
-      "prices": "26、27日Cochilco PDF图像及文本均核对；铝涨跌栏差异明确保留，实值重算；锂24日旧观察不重复计数。",
-      "limitations": "未取得新钴出口执行/恢复决定、镍分矿种许可及新负极认证订单；部分企业列表滞后，NOVONIX直连403，Terna正文未呈现。未全量查交易所或X。"
+      "social": "公开搜索目录Benchmark和QuantumScape账号，未取得相关可读原帖；其余未检查。",
+      "coverage": "非全量136家；独立feed 2026-11-28T04:56:40Z，40/45成功，528累计线索，15首次发现，非核验新增。",
+      "prices": "Cochilco索引最新11月27日；没有取得更晚同口径数据；原报价日期保留。",
+      "limitations": "未全量检查交易所、政府门户或X；未取得刚果钴实际装运、新镍许可或负极最终认证。未全读ODI附件全部135页。"
     }
   },
   "events": [
+    {
+      "id": "ndrc-odi-report-forms-20261126",
+      "category": "贸易与政策",
+      "title": "对外投资新版配套文本已发布：12月1日施行，投后报告需区分重大不利情况和年度信息",
+      "summary": "11月20日成文、26日公开的发改外资〔2026〕1670号发布23项格式文本，12月1日起施行；附件20列出重大不利情况报告与填报指南，附件21规定年度信息报告结构。指南列示歧视性政策或不公平干预致直接损失至少1亿美元、其他原因至少3亿美元等情形，并非所有报告事项均适用金额门槛。",
+      "impact": "条件性研判：将项目、法人、权益、风险事件及证明材料建立关联，有助于识别需要法律人工复核的报告情形；不代表具体企业已经触发。",
+      "action": "核对第49号令及附件20/21实际适用条件；区分内部预警、法定报告和项目核准备案，按权限处理真实数据。",
+      "entity": "国家发展改革委",
+      "country": "中国及境外投资目的地",
+      "published_at": "2026-11-26",
+      "event_date": "2026-11-20",
+      "priority": "P1",
+      "evidence_level": "官方原文",
+      "source_name": "国家发展改革委",
+      "source_url": "https://www.ndrc.gov.cn/xwdt/tzgg/202611/t20261126_1409103.html",
+      "verified_at": "2026-11-29T08:47:45+08:00",
+      "metrics": [
+        {
+          "label": "配套文本",
+          "value": 23,
+          "unit": "项"
+        },
+        {
+          "label": "生效日",
+          "value": "2026-12-01",
+          "unit": "未来日期"
+        }
+      ],
+      "lat": null,
+      "lon": null,
+      "source_ids": [
+        "ndrc-odi-forms-notice-20261126",
+        "ndrc-odi-forms-20261126",
+        "ndrc-odi-rule-49-20261022",
+        "ndrc-odi-qa-20261022"
+      ],
+      "chain_node_ids": [
+        "li_rock",
+        "ni_ore",
+        "hpal",
+        "cell_assembly",
+        "ess_ac",
+        "hydro_recycle"
+      ],
+      "additional_sources": [
+        {
+          "name": "国家发展改革委",
+          "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202611/P020261126629490971016.pdf"
+        },
+        {
+          "name": "国家发展改革委",
+          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202610/P020261022317321587480.pdf"
+        },
+        {
+          "name": "国家发展改革委",
+          "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202610/t20261022_1408302_ext.html"
+        }
+      ]
+    },
+    {
+      "id": "peak-sodium-series-b-20261124",
+      "category": "竞争与合作",
+      "title": "Peak Energy披露B轮总融资1.57亿美元：资金与钠电系统交付分阶段判断",
+      "summary": "11月24日企业公告披露扩大的B轮融资总额为1.57亿美元，其中1.32亿美元股权融资及2500万美元HSBC债务额度；资金用于制造扩张及2027年商业部署。7月公司宣布萨克拉门托工厂拟年产最多4GWh储能系统，预计2027年第一季度开始生产和发运。",
+      "impact": "条件性研判：北美钠电系统竞争的资本支撑增强；额度不是已提款，系统年产目标不是电芯产量或已交付规模。",
+      "action": "观察实收资金、设备调试、系统交付及客户验收；不从融资额推算成本领先。",
+      "entity": "Peak Energy Technologies",
+      "country": "美国",
+      "published_at": "2026-11-24",
+      "event_date": "2026-11-24",
+      "priority": "P1",
+      "evidence_level": "企业披露",
+      "source_name": "Peak Energy",
+      "source_url": "https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million",
+      "verified_at": "2026-11-29T08:47:45+08:00",
+      "metrics": [
+        {
+          "label": "B轮融资总额",
+          "value": 157,
+          "unit": "百万美元（含债务额度）"
+        },
+        {
+          "label": "股权融资",
+          "value": 132,
+          "unit": "百万美元"
+        },
+        {
+          "label": "债务额度",
+          "value": 25,
+          "unit": "百万美元"
+        }
+      ],
+      "lat": null,
+      "lon": null,
+      "source_ids": [
+        "peak-series-b-20261124",
+        "peak-sacramento-factory-20260708",
+        "sacramento-peak-factory-20260708"
+      ],
+      "chain_node_ids": [
+        "na_cathode",
+        "hard_carbon",
+        "na_cell",
+        "ess_dc",
+        "ess_ac"
+      ],
+      "additional_sources": [
+        {
+          "name": "Peak Energy",
+          "url": "https://peakenergy.com/news/latest/gigafactory-announcement"
+        },
+        {
+          "name": "Sacramento County",
+          "url": "https://www.saccounty.gov/us/en/articles/2026-articles/sacramento-county-welcomes-peak-energy-to-metro-air-park.html"
+        }
+      ]
+    },
+    {
+      "id": "peak-sodium-ftz-application-20261124",
+      "category": "贸易与政策",
+      "title": "Peak Energy美国外贸区子区申请已受理，尚非批准",
+      "summary": "美国外贸区委员会11月24日公布申请通知，11月17日正式立案；拟设子区9.44英亩，生产活动另行公告；公众意见截止2027年1月4日，反驳意见截止1月19日。",
+      "impact": "条件性研判：本地系统制造的贸易制度安排进入可跟踪阶段；不能据此确认已获关税减免、生产活动获批或本地电芯供应。",
+      "action": "跟踪子区决定、生产活动通知及实际批准范围，并区分系统装配和电芯/材料制造。",
+      "entity": "US Foreign-Trade Zones Board / Peak Energy",
+      "country": "美国",
+      "published_at": "2026-11-24",
+      "event_date": "2026-11-17",
+      "priority": "P1",
+      "evidence_level": "官方原文",
+      "source_name": "US Department of Commerce / Foreign-Trade Zones Board",
+      "source_url": "https://www.federalregister.gov/documents/2026/11/24/2026-23937/foreign-trade-zone-143-application-for-subzone-peak-energy-technologies-inc-sacramento-california",
+      "verified_at": "2026-11-29T08:47:45+08:00",
+      "metrics": [
+        {
+          "label": "拟设子区面积",
+          "value": 9.44,
+          "unit": "英亩"
+        }
+      ],
+      "lat": null,
+      "lon": null,
+      "source_ids": [
+        "peak-ftz-application-20261124",
+        "peak-sacramento-factory-20260708",
+        "sacramento-peak-factory-20260708"
+      ],
+      "chain_node_ids": [
+        "na_cathode",
+        "hard_carbon",
+        "na_cell",
+        "ess_dc",
+        "ess_ac"
+      ],
+      "additional_sources": [
+        {
+          "name": "Peak Energy",
+          "url": "https://peakenergy.com/news/latest/gigafactory-announcement"
+        },
+        {
+          "name": "Sacramento County",
+          "url": "https://www.saccounty.gov/us/en/articles/2026-articles/sacramento-county-welcomes-peak-energy-to-metro-air-park.html"
+        }
+      ]
+    },
     {
       "id": "eu-cptpp-early-warning-tor-20261127",
       "category": "贸易与政策",
@@ -2345,16 +2528,16 @@
       "url": "https://www.syrahresources.com.au/news",
       "category": "竞争与合作",
       "status": "成功",
-      "last_checked": "2026-11-27T08:55:08+08:00",
-      "note": "最新新闻11月5日；无新客户认证原文。"
+      "last_checked": "2026-11-29T08:47:45+08:00",
+      "note": "新闻列表最新11月5日，未确认新增认证。"
     },
     {
       "name": "NOVONIX",
       "url": "https://ir.novonixgroup.com/news-events/news-releases",
       "category": "竞争与合作",
       "status": "成功",
-      "last_checked": "2026-11-27T08:55:08+08:00",
-      "note": "最新11月18日访谈条目；本轮未确认最终认证及新约束订单。"
+      "last_checked": "2026-11-29T08:47:45+08:00",
+      "note": "本轮可读，最新11月18日访谈，未确认新商业承诺。"
     },
     {
       "name": "Glencore",
@@ -2441,8 +2624,8 @@
       "url": "https://en.cmoc.com/html/Media/News/",
       "category": "定向研究核验",
       "status": "成功",
-      "last_checked": "2026-11-27T08:55:08+08:00",
-      "note": "英文新闻列表未见本次新出口公告；不等于完整公告扫描。"
+      "last_checked": "2026-11-29T08:47:45+08:00",
+      "note": "列表最新8月20日，未确认实际出境。"
     },
     {
       "name": "Mining.com.au",
@@ -2465,8 +2648,8 @@
       "url": "https://merdekabattery.com/en/investor/announcements/information-disclosure",
       "category": "定向研究核验",
       "status": "成功",
-      "last_checked": "2026-11-27T08:55:08+08:00",
-      "note": "列表最新11月17日；未确认新增分矿区许可与实产。"
+      "last_checked": "2026-11-29T08:47:45+08:00",
+      "note": "列表最新11月17日，未确认新许可及实产。"
     },
     {
       "name": "ESDM",
@@ -2536,6 +2719,111 @@
       "status": "成功",
       "last_checked": "2026-11-28T08:43:15+08:00",
       "note": "PDF第1页，文本与图像核对；铝价日涨跌栏与26、27日实值不一致，采用实值重算"
+    },
+    {
+      "id": "ndrc-odi-forms-notice-20261126",
+      "name": "国家发展改革委 · 对外投资管理办法配套格式文本（2026年版）发布通知",
+      "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202611/t20261126_1409103.html",
+      "category": "贸易与政策",
+      "status": "成功",
+      "last_checked": "2026-11-29T08:47:45+08:00",
+      "note": "读取与本次事实相关正文。"
+    },
+    {
+      "id": "ndrc-odi-forms-20261126",
+      "name": "国家发展改革委 · 2026版配套格式文本及填报指南（重点附件20、21）",
+      "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202611/P020261126629490971016.pdf",
+      "category": "贸易与政策",
+      "status": "成功",
+      "last_checked": "2026-11-29T08:47:45+08:00",
+      "note": "目录及附件20重点页图像与文字核对，年度报告相关正文读取；未全读135页。"
+    },
+    {
+      "id": "ndrc-odi-rule-49-20261022",
+      "name": "国家发展改革委 · 对外投资管理办法（第49号令）",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202610/P020261022317321587480.pdf",
+      "category": "贸易与政策",
+      "status": "成功",
+      "last_checked": "2026-11-29T08:47:45+08:00",
+      "note": "读取第49号令相关条款并核对第4页图像，非全条文法律审查。"
+    },
+    {
+      "id": "ndrc-odi-qa-20261022",
+      "name": "国家发展改革委 · 国家发展改革委有关负责同志就对外投资管理办法答记者问",
+      "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202610/t20261022_1408302_ext.html",
+      "category": "贸易与政策",
+      "status": "成功",
+      "last_checked": "2026-11-29T08:47:45+08:00",
+      "note": "读取与本次事实相关正文。"
+    },
+    {
+      "id": "state-council-odi-837-20260602",
+      "name": "国务院 / 生态环境部 · 国务院关于对外投资的规定（生态环境部转载中国政府网原文）",
+      "url": "https://www.mee.gov.cn/zcwj/gwywj/202606/t20260602_1157822.shtml",
+      "category": "贸易与政策",
+      "status": "成功",
+      "last_checked": "2026-11-29T08:47:45+08:00",
+      "note": "读取与本次事实相关正文。"
+    },
+    {
+      "id": "peak-series-b-20261124",
+      "name": "Peak Energy · Peak Energy Expands Series B Total Financing to $157 Million",
+      "url": "https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million",
+      "category": "竞争与合作",
+      "status": "成功",
+      "last_checked": "2026-11-29T08:47:45+08:00",
+      "note": "读取与本次事实相关正文。"
+    },
+    {
+      "id": "peak-sacramento-factory-20260708",
+      "name": "Peak Energy · Peak Selects Sacramento to Build America's First Sodium-Ion Grid Storage Factory",
+      "url": "https://peakenergy.com/news/latest/gigafactory-announcement",
+      "category": "竞争与合作",
+      "status": "成功",
+      "last_checked": "2026-11-29T08:47:45+08:00",
+      "note": "读取与本次事实相关正文。"
+    },
+    {
+      "id": "peak-ftz-application-20261124",
+      "name": "US Department of Commerce / Foreign-Trade Zones Board · Foreign-Trade Zone 143; Application for Subzone; Peak Energy Technologies Inc.",
+      "url": "https://www.federalregister.gov/documents/2026/11/24/2026-23937/foreign-trade-zone-143-application-for-subzone-peak-energy-technologies-inc-sacramento-california",
+      "category": "竞争与合作",
+      "status": "成功",
+      "last_checked": "2026-11-29T08:47:45+08:00",
+      "note": "正式公布的网页正文，核对立案日期及征求意见；未取得批准。"
+    },
+    {
+      "id": "sacramento-peak-factory-20260708",
+      "name": "Sacramento County · Sacramento County Welcomes Peak Energy to Metro Air Park",
+      "url": "https://www.saccounty.gov/us/en/articles/2026-articles/sacramento-county-welcomes-peak-energy-to-metro-air-park.html",
+      "category": "竞争与合作",
+      "status": "成功",
+      "last_checked": "2026-11-29T08:47:45+08:00",
+      "note": "读取与本次事实相关正文。"
+    },
+    {
+      "name": "Cochilco",
+      "url": "https://www.cochilco.cl/web/la-rueda-diaria/",
+      "category": "公开研究审计",
+      "status": "成功",
+      "last_checked": "2026-11-29T08:47:45+08:00",
+      "note": "索引最新27日，未取得新同口径报价。"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/africa/congo-halts-cobalt-exports-again-tackle-oversupply-support-prices-industry-2026-11-23/",
+      "category": "公开研究审计",
+      "status": "部分 / 受限",
+      "last_checked": "2026-11-29T08:47:45+08:00",
+      "note": "仅检索摘要，原通知既有结论不变。"
+    },
+    {
+      "name": "CASRAI",
+      "url": "https://casrai.org/news/ftz-board-peak-energy-technologies-sodium-ion-battery-subzone-143-2026-23937",
+      "category": "公开研究审计",
+      "status": "成功",
+      "last_checked": "2026-11-29T08:47:45+08:00",
+      "note": "28日文章为24日通知线索；不将申请描述成获关税减免。"
     }
   ],
   "price_history": [
