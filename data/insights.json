@@ -1,15 +1,15 @@
 {
   "meta": {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "title": "CATL产业链决策洞察",
     "scope": "公开产业投资视角；把事实、工程阶段和经营研判分别标识",
     "method": "企业/政府原文与独立研究交叉检查；时间轴保留发生日、披露日、未来目标的区别；不编造内部采购、船货或投资敞口",
-    "insight_count": 17,
-    "source_count": 76,
-    "review_notes": "周末定向核验未确认足以改变核心钴镍、负极结论的24小时新原始披露；补录11月26日ODI配套文本与11月24日Peak钠电融资、FTZ申请，保留真实日期。无新同口径报价，全部价格及历史不变。",
-    "generated_at": "2026-11-29T08:47:45+08:00",
+    "insight_count": 18,
+    "source_count": 79,
+    "review_notes": "11月30日到达刚果钴暂停通知规定生效日，更新阶段而不新增原事件；Syrah 11月29日披露政府交流，未改变认证及订单判断；补录Alpiq 11月26日审批申请。无新同口径报价，价格与历史不变。",
+    "generated_at": "2026-11-30T08:43:47+08:00",
     "editorial_note": "重点议题连接事实、时间线、材料节点、经营问题及判断更新条件；条件为研究规则，不表示已触发自动预警或掌握内部敞口。",
-    "decision_checkpoint_count": 39
+    "decision_checkpoint_count": 41
   },
   "sources": [
     {
@@ -772,6 +772,36 @@
       "url": "https://www.saccounty.gov/us/en/articles/2026-articles/sacramento-county-welcomes-peak-energy-to-metro-air-park.html",
       "type": "地方政府公告",
       "verified_at": "2026-11-29"
+    },
+    {
+      "id": "syrah-vidalia-government-engagement-20261129",
+      "title": "Vidalia in Focus with Louisiana Government Leaders",
+      "publisher": "Syrah Resources",
+      "published_at": "2026-11-29",
+      "url": "https://www.syrahresources.com.au/news/vidalia-in-focus-with-louisiana-government-leaders",
+      "type": "企业披露",
+      "verified_at": "2026-11-30",
+      "note": "官网列表标注11月29日，正文仅称近期，未公开访问具体日期或新增政策承诺。"
+    },
+    {
+      "id": "alpiq-niedergosgen-grid-20260630",
+      "title": "Alpiq advances plans for a 300 MW battery energy storage system in Switzerland",
+      "publisher": "Alpiq",
+      "published_at": "2026-06-30",
+      "url": "https://www.alpiq.com/it/newsroom/media-releases/alpiq-advances-plans-for-a-300-mw-battery-energy-storage-system-in-switzerland",
+      "type": "企业原始公告",
+      "verified_at": "2026-11-30",
+      "note": "并网预协议及项目规划；同一机构与11月公告是两个里程碑，不是独立验证。"
+    },
+    {
+      "id": "alpiq-niedergosgen-permit-20261126",
+      "title": "300 MW battery storage project in Switzerland moves forward",
+      "publisher": "Alpiq",
+      "published_at": "2026-11-26",
+      "url": "https://www.alpiq.com/newsroom/media-releases/300-mw-battery-storage-project-in-switzerland-moves-forward",
+      "type": "企业原始公告",
+      "verified_at": "2026-11-30",
+      "note": "审批申请启动；尚未取得审批决定，未披露设备供货合同。"
     }
   ],
   "insights": [
@@ -997,10 +1027,10 @@
     },
     {
       "id": "drc-cobalt-export-deliverability",
-      "title": "刚果钴出口将再暂停：旧配额与境内库存不能替代已出境的可用料",
+      "title": "刚果钴出口进入规定暂停生效日：旧配额与境内库存不能替代已出境的可用料",
       "thesis": "研判：这轮变化首先改变钴的合法出境条件和交付时间。把矿中钴、溶液留钴、可销售氢氧化钴、出口资格、实际出运和电池级钴盐分开，才能识别三元链真正承压的环节；不能用矿山产量下降直接推算CATL缺料。",
-      "why_now": "ARECOMS于11月23日签署通知，规定11月30日起暂停出口，并明确旧配额不构成豁免。截至11月25日，这是已公布、尚未到生效日的变化；此前企业关于库存可满足配额的判断，不能继续直接当作未来交付保证。",
-      "as_of": "2026-11-25",
+      "why_now": "ARECOMS于11月23日签署通知，规定11月30日起暂停出口。刚果当地已进入11月30日，11月29日规定的出口截止日已过；截至北京时间11月30日08:43，本轮未取得新的延期、恢复决定或实际口岸执行记录。法律时间阶段按原通知更新，实物流执行仍需独立证据。",
+      "as_of": "2026-11-30",
       "categories": [
         "贸易与政策",
         "供需平衡",
@@ -1078,7 +1108,7 @@
           "date": "2026-11-29",
           "track": "通知规定的时间窗口",
           "event": "11月出口操作的最迟完成日；这是通知规定的截止日，不是已完成装运记录。",
-          "stage": "未来截止日",
+          "stage": "通知规定截止日已过；实际完成情况未核验",
           "source_ids": [
             "resource-arecoms-communique-20261123"
           ]
@@ -1087,7 +1117,7 @@
           "date": "2026-11-30",
           "track": "通知规定的生效",
           "event": "暂停出口开始；四个月后的评估并非自动复航日期。",
-          "stage": "已公布的未来生效日",
+          "stage": "已到通知规定生效日；实际执行尚未核验",
           "source_ids": [
             "resource-arecoms-communique-20261123"
           ]
@@ -1217,12 +1247,13 @@
       "decision_checkpoints": [
         {
           "signal": "出口限制持续收紧的风险",
-          "current_reading": "11月23日原件已公布11月30日生效，且旧配额不能豁免；截至11月25日尚未到生效日。",
+          "current_reading": "11月23日原件规定11月30日生效，且旧配额不能豁免；现已到规定生效日，未取得新的延期或恢复决定，也未核验口岸实际执行。政策阶段更新，不把实物流中断标为已确认。",
           "upgrade_when": "暂停按期生效且没有正式恢复决定，或后续决定进一步收紧允许出境的条件。",
           "downgrade_when": "取得正式生效的恢复决定，并能将新条件对应到具体生产商及货物。",
           "decision_use": "调整未来可出境供应情景与合同执行安排；不以四个月评估日承诺复航。",
           "source_ids": [
-            "resource-arecoms-communique-20261123"
+            "resource-arecoms-communique-20261123",
+            "resource-acp-cobalt-20261124"
           ]
         },
         {
@@ -1256,7 +1287,7 @@
         "resource-acp-cobalt-20261124"
       ],
       "claimconfidence": {
-        "facts": "高：监管机构三页签署原件已实际读取（公开媒体镜像）；企业原始报告已读并核对本地渲染。发布日期与未来生效日分开。",
+        "facts": "高：监管机构三页签署原件已实际读取（公开媒体镜像）；企业原始报告已读并核对本地渲染。发布日期与未来生效日分开。 本轮重读官方通讯社正文，更新到规定生效日；实际执行未确认。",
         "analysis": "条件性机制研判：无CATL内部采购、库存、航次及批次质量信息，不估算公司缺口或利润影响。"
       }
     },
@@ -1560,8 +1591,8 @@
       "id": "anode-qualified-supply-execution",
       "title": "海外负极本地化进入兑现关口：加工良率、客户验收与订单现金流决定有效供给",
       "thesis": "研判：天然与人造石墨的海外本地化，应按合格商业交付和持续经营能力评估。Syrah矿端已有实物销售，但Vidalia仍在最终客户认证与爬坡阶段；NOVONIX的客户规格整改、PowerCo合同重谈又显示，技术验收和下游工厂节奏会同时改变可交付吨数。对CATL的合作价值及竞争压力，应随这几道关口的实际兑现逐级调整。",
-      "why_now": "9—10月披露把三个常被合并的状态拆开了：矿端已售出、负极样品在验收、包销条款可随客户计划重写。与此同时，Vidalia满产稳态成本指引上调，说明本地化供应必须同时验证加工效率和经济性。11月25日复核这些节点，有助于避免把历史产能、ISO认证或旧包销数量继续计作当前可用供给。",
-      "as_of": "2026-11-25",
+      "why_now": "9—10月披露把三个常被合并的状态拆开了：矿端已售出、负极样品在验收、包销条款可随客户计划重写。与此同时，Vidalia满产稳态成本指引上调，说明本地化供应必须同时验证加工效率和经济性。11月25日复核这些节点，有助于避免把历史产能、ISO认证或旧包销数量继续计作当前可用供给。 11月29日新披露显示Syrah继续与路易斯安那地方政府讨论AAM投资、扩张及长期政策支持；这增加了对政策环境的观察证据，但没有确认客户认证、订单或生产成本改变。",
+      "as_of": "2026-11-30",
       "categories": [
         "原材料",
         "竞争与合作",
@@ -1590,7 +1621,8 @@
       ],
       "related_event_ids": [
         "syrah-q3-anode-execution-20261029",
-        "novonix-powerco-reset-20261019"
+        "novonix-powerco-reset-20261019",
+        "syrah-vidalia-government-engagement-20261129"
       ],
       "facts": [
         {
@@ -1637,6 +1669,12 @@
           "source_ids": [
             "novonix-q3-qualification-20261030",
             "novonix-amortisation-20261022"
+          ]
+        },
+        {
+          "text": "Syrah于11月29日发布消息称，管理层近期与路易斯安那州及Vidalia地方政府代表交流，涉及既有投资、就业、扩产挑战和本地供应链；公司继续倡导长期政策支持。该公告没有披露新的补贴、认证结果或订单。具体会面日期未披露。",
+          "source_ids": [
+            "syrah-vidalia-government-engagement-20261129"
           ]
         }
       ],
@@ -1694,6 +1732,15 @@
           "stage": "有条件销售目标",
           "source_ids": [
             "novonix-q3-qualification-20261030"
+          ]
+        },
+        {
+          "date": "2026-11-29",
+          "track": "政策与项目经济性",
+          "event": "Syrah发布近期政府交流及政策倡议消息，未披露实际会面日期。",
+          "stage": "企业披露的交流与倡议；不是政府批准",
+          "source_ids": [
+            "syrah-vidalia-government-engagement-20261129"
           ]
         }
       ],
@@ -1763,6 +1810,15 @@
             "novonix-amortisation-20261022",
             "novonix-q3-qualification-20261030"
           ]
+        },
+        {
+          "step": "政策支持与商业兑现分开",
+          "text": "政策环境若形成可执行的税收、融资或采购条件，可能影响海外AAM经济性；本次政府接触本身不改变合格产品交付或现金流假设。",
+          "kind": "条件性经营研判",
+          "source_ids": [
+            "syrah-vidalia-government-engagement-20261129",
+            "syrah-q3-execution-20261029"
+          ]
         }
       ],
       "catl_relevance": [
@@ -1815,12 +1871,23 @@
             "powerco-stthomas-phasing-20260924",
             "novonix-amortisation-20261022"
           ]
+        },
+        {
+          "indicator": "地方及联邦政策支持是否形成正式可执行工具",
+          "interpretation": "政府交流和企业倡议不等于有约束力的政策、资金或采购；仅按原始法规、拨款决定和财报实际确认来更新模型。",
+          "observation_source": "Syrah企业披露及美国政府正式政策或拨款文件",
+          "frequency": "按政策及财报事件",
+          "decision_use": "判断本地化项目的单位经济性与可持续融资情景是否应调整。",
+          "source_ids": [
+            "syrah-vidalia-government-engagement-20261129",
+            "syrah-q3-execution-20261029"
+          ]
         }
       ],
       "decision_checkpoints": [
         {
           "signal": "客户认证转为重复商业交付",
-          "current_reading": "截至已核验季度公告，Vidalia首批销售仍附最终认证条件；NOVONIX仍在处理C样规格与客户审批。ISO 9001已经取得，但不等于材料获批。",
+          "current_reading": "截至已核验季度公告，Vidalia首批销售仍附最终认证条件；NOVONIX仍在处理C样规格与客户审批。ISO 9001已经取得，但不等于材料获批。 11月29日政府交流公告未提供最终客户认证或商业交付新证据，本项维持。",
           "upgrade_when": "研判上调规则：正式披露或客户确认认证通过，随后后续多期经营披露列明商业交付及客户接受；届时分批将相应实际量纳入有效供应情景。",
           "downgrade_when": "研判下调规则：客户测试重新出现实质不符，商业销售目标再次延后，或披露的产出仍主要用于认证和库存而未形成交付。",
           "decision_use": "区分技术观察对象、可进入合作验证的项目与已形成供应竞争的项目。",
@@ -1828,7 +1895,8 @@
             "syrah-q3-execution-20261029",
             "novonix-csample-feedback-20260909",
             "novonix-iso9001-20261008",
-            "novonix-q3-qualification-20261030"
+            "novonix-q3-qualification-20261030",
+            "syrah-vidalia-government-engagement-20261129"
           ]
         },
         {
@@ -1854,6 +1922,17 @@
             "novonix-amortisation-20261022",
             "novonix-q3-qualification-20261030"
           ]
+        },
+        {
+          "signal": "可执行政策支持改善海外AAM经济性的机会",
+          "current_reading": "11月29日Syrah披露与地方政府交流并继续倡导政策支持；未披露新增正式支持工具、资金到账或订单。",
+          "upgrade_when": "正式生效的政策、可执行融资或采购支持明确适用对象，并有后续财务或经营披露证明其对项目经济性的作用。",
+          "downgrade_when": "相关正式支持被撤回、延后或适用条件明确排除项目，或财报证明预期经济性未兑现。",
+          "decision_use": "分别评估政策情景与客户验收、加工效率和现金流，不把政府交流算作有效供给。",
+          "source_ids": [
+            "syrah-vidalia-government-engagement-20261129",
+            "syrah-q3-execution-20261029"
+          ]
         }
       ],
       "management_question": "我们评估的海外石墨项目，究竟已经拿到哪些客户的产品批准、形成多少重复商业交付、以什么实际加工成本运行？如果客户工厂延后，订单与现金能否支撑其穿过这段爬坡期？",
@@ -1865,11 +1944,196 @@
         "novonix-powerco-framework-20261019",
         "novonix-q3-qualification-20261030",
         "powerco-stthomas-phasing-20260924",
-        "novonix-amortisation-20261022"
+        "novonix-amortisation-20261022",
+        "syrah-vidalia-government-engagement-20261129"
       ],
       "claimconfidence": {
         "facts": "高：公司原始季度和重大事项披露；客户工厂日程由PowerCo自己的声明交叉核验。成本为企业指引，测试为企业转述客户结果，均非独立审计测试。",
         "analysis": "机制与条件性经营研判：三项升降级条件是本Dashboard的观察规则，不是已经发生的结果；没有内部良率、报价、库存、客户验收报告或CATL采购敞口。"
+      }
+    },
+    {
+      "id": "swiss-bess-grid-permit-procurement-gates",
+      "title": "瑞士大型储能从并网预协议走向审批申请：项目开发权不等于设备订单",
+      "thesis": "研判：瑞士Alpiq案例把电网接入、项目审批、投资决策及设备采购分成不同阶段。对储能产业投资，既有电力基础设施可能改善项目开发条件，但应按已落实的许可、合同及交付判断有效需求。",
+      "why_now": "11月26日Alpiq原公告确认提交审批申请，11月27日专业媒体报道是发现线索。本轮补录而非过去24小时新事件。6月30日同一公司的原始公告确认此前并网预协议，两个不同里程碑可避免重复累计容量。",
+      "as_of": "2026-11-30",
+      "categories": [
+        "供需平衡",
+        "竞争与合作"
+      ],
+      "category": "欧洲储能 / 项目开发",
+      "tags": [
+        "Alpiq",
+        "瑞士",
+        "BESS",
+        "并网",
+        "审批",
+        "项目阶段"
+      ],
+      "chain_routes": [
+        "ess"
+      ],
+      "chain_node_ids": [
+        "ess_dc",
+        "ess_ac",
+        "grid_users"
+      ],
+      "related_event_ids": [
+        "alpiq-niedergosgen-permit-20261126"
+      ],
+      "facts": [
+        {
+          "text": "6月30日Alpiq披露与Swissgrid签订并网预协议，锁定规划项目300MW接入容量；项目拟位于Gösgen水电站附近。",
+          "source_ids": [
+            "alpiq-niedergosgen-grid-20260630"
+          ]
+        },
+        {
+          "text": "11月26日公司宣布向ESTI提交审批申请，规划功率300MW、容量超过1.2GWh；拟布置72组、每组四个电池集装箱。",
+          "source_ids": [
+            "alpiq-niedergosgen-permit-20261126"
+          ]
+        },
+        {
+          "text": "公司计划2027年1月中旬开展居民说明，获批后2027年开工，目标2029年投运；原文未给出设备供应商、化学体系、最终投资决策或收益率。",
+          "source_ids": [
+            "alpiq-niedergosgen-permit-20261126"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-06-30",
+          "event": "公告并网预协议及规划项目规模。",
+          "stage": "并网开发里程碑",
+          "source_ids": [
+            "alpiq-niedergosgen-grid-20260630"
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "event": "公告提交ESTI规划审批申请。",
+          "stage": "审批程序启动",
+          "source_ids": [
+            "alpiq-niedergosgen-permit-20261126"
+          ]
+        },
+        {
+          "date": "2027-01",
+          "event": "计划居民说明活动。",
+          "stage": "未来计划",
+          "source_ids": [
+            "alpiq-niedergosgen-permit-20261126"
+          ]
+        },
+        {
+          "date": "2027",
+          "event": "计划在获得批准后开工。",
+          "stage": "有条件目标",
+          "source_ids": [
+            "alpiq-niedergosgen-permit-20261126"
+          ]
+        },
+        {
+          "date": "2029",
+          "event": "计划投运。",
+          "stage": "未来目标",
+          "source_ids": [
+            "alpiq-niedergosgen-permit-20261126"
+          ]
+        }
+      ],
+      "effect_chain": [
+        {
+          "step": "接入容量",
+          "text": "并网预协议与现有电力设施降低部分选址及接入不确定性，不等于投运容量。",
+          "kind": "项目机制研判",
+          "source_ids": [
+            "alpiq-niedergosgen-grid-20260630"
+          ]
+        },
+        {
+          "step": "审批与资本",
+          "text": "提交申请后仍有审批和公众沟通，建设支出与采购节奏需结合许可和投资承诺。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "alpiq-niedergosgen-permit-20261126"
+          ]
+        },
+        {
+          "step": "设备及系统",
+          "text": "规划容量超过1.2GWh、功率300MW，名义能量功率比超过4小时；具体电芯、DC侧和PCS配置须依设备采购和设计核实。",
+          "kind": "条件性系统研判",
+          "source_ids": [
+            "alpiq-niedergosgen-permit-20261126"
+          ]
+        },
+        {
+          "step": "投资选择",
+          "text": "跟踪项目从开发权到招采、建设、验收的转化，比较系统交付和长期服务机会，而非将规划容量直接计入订单。",
+          "kind": "条件性决策研判",
+          "source_ids": [
+            "alpiq-niedergosgen-grid-20260630",
+            "alpiq-niedergosgen-permit-20261126"
+          ]
+        }
+      ],
+      "catl_relevance": [
+        {
+          "dimension": "市场开发",
+          "point": "按可核实的项目阶段建立概率情景，而非把申请容量算为已获订单；未确认CATL供货。"
+        },
+        {
+          "dimension": "系统投资",
+          "point": "关注电池舱、PCS、EMS、并网控制与长期可用率之间的交付责任；未取得实际技术方案或合同。"
+        }
+      ],
+      "counterpoint": "并网预协议不能消除审批、融资、采购、施工及收益风险；项目或可延期、变更或取消。没有证据确认该项目设备商或特定化学路线。",
+      "watch_signals": [
+        {
+          "indicator": "ESTI审批决定和建设启动",
+          "interpretation": "审批申请与正式批准、实质开工分层记录；不重复计算同一项目容量。",
+          "observation_source": "ESTI正式决定与Alpiq项目原始公告",
+          "frequency": "项目事件触发复核",
+          "decision_use": "更新项目需求兑现时点。",
+          "source_ids": [
+            "alpiq-niedergosgen-grid-20260630",
+            "alpiq-niedergosgen-permit-20261126"
+          ]
+        },
+        {
+          "indicator": "设备采购合同和商业投运",
+          "interpretation": "核对供应范围、容量、实际验收与投运；未披露合同不推定存在。",
+          "observation_source": "Alpiq及实际设备商正式公告",
+          "frequency": "重大采购及投运事件",
+          "decision_use": "比较系统供货、工程与运维合作价值。",
+          "source_ids": [
+            "alpiq-niedergosgen-permit-20261126"
+          ]
+        }
+      ],
+      "decision_checkpoints": [
+        {
+          "signal": "规划储能需求转为实际可交付设备需求的机会",
+          "current_reading": "已披露并网预协议及审批申请，尚未确认正式许可、设备订单、最终投资决策或实际开工。",
+          "upgrade_when": "正式审批、投资承诺和设备采购合同依次得到原始披露确认，且有实际建设进展。",
+          "downgrade_when": "正式公告显示审批受阻、容量削减、投资决策推迟或项目取消。",
+          "decision_use": "动态调整项目阶段和市场机会情景，不把规划容量等同CATL订单。",
+          "source_ids": [
+            "alpiq-niedergosgen-grid-20260630",
+            "alpiq-niedergosgen-permit-20261126"
+          ]
+        }
+      ],
+      "management_question": "海外储能项目的价值究竟来自设备、接入资源、开发能力还是运营？哪些里程碑足以将规划需求转成可评估的采购机会？",
+      "source_ids": [
+        "alpiq-niedergosgen-grid-20260630",
+        "alpiq-niedergosgen-permit-20261126"
+      ],
+      "claimconfidence": {
+        "facts": "两份不同时点的Alpiq原始公告已读；同一发行主体，并非独立监管确认。媒体报道是发现线索。",
+        "analysis": "条件性项目经济与交付机制，未获内部订单、融资或实际收益数据。"
       }
     },
     {
