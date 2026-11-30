@@ -1,12 +1,12 @@
 {
   "meta": {
-    "as_of": "2026-11-29",
-    "generated_at": "2026-11-29T09:03:27+08:00",
+    "as_of": "2026-11-30",
+    "generated_at": "2026-11-30T08:40:19+08:00",
     "scope": "海外法人治理免费数据POC；10个公开产业测试法人，不代表宁德时代持股；加拿大为非营利行业组织",
-    "mode": "公开原文核验；无数据采购、无成功登记API调用",
-    "update_note": "11月28日历史文件不存在；以11月27日可靠快照比较，不回填未执行数据。10国10实体均取得至少一项资料；本轮发现4组历史事项，包括PLS、Venture权益及回购、加拿大更名；均早于11月27日比较快照。新增Venture秘书与所有权字段属覆盖改善。两组旧待生效事项继续保留。网页来源可能为索引缓存，不宣称实时登记。",
+    "mode": "公开原文核验；无采购、无成功登记API调用",
+    "update_note": "以11月29日可靠快照比较，10国10主体各取得部分字段；同口径可比较部分未发现新增生效变化。新增1组历史董事任免事项，非当日变更；两组未来事项保留。历史公告重读不等于现行登记。",
     "baseline": false,
-    "comparison_status": "11月27日快照可读且与此前latest一致；11月28日快照缺失；部分字段可比，未取得字段不可比",
+    "comparison_status": "11月29日历史快照与latest的blob SHA一致；未取得字段不可比；历史公告重读及部分名单不等同完整现行状态",
     "target_countries": 10,
     "target_entities": 10,
     "successful_countries": 10,
@@ -42,31 +42,74 @@
         "directors": 9,
         "supervisors": 3,
         "executives": 6,
-        "secretary": 3,
-        "capital": 1,
-        "ownership": 4
+        "secretary": 4,
+        "capital": 2,
+        "ownership": 5
       },
-      "current_obtained": 56,
-      "previous_obtained": 63,
+      "current_obtained": 59,
+      "previous_obtained": 65,
       "definition": "累计字段可得率，10实体×10目标类；有可追溯的部分或历史/企业披露值计1，不等同完整或现行官方登记。capital允许明确授权/实缴或企业声明注册资本；证券发行数量单列。当前核验数仅计本次实际读取字段。未复核旧值保留原日期。"
     },
-    "missing_fields": "所有样本仍有未覆盖字段；完整非上市公司股权、法定代表权、现行注册资本及任免披露时差，登记与披露口径仍不同。",
-    "previous_snapshot": "data/governance-history/2026-11-27.json",
-    "newly_discovered_historical_events": 4,
+    "missing_fields": "41个当轮未读取字段单元（含6个历史沿用字段及35个累计缺失字段）；完整股权、资本、法定代表权及人员历史仍不完整。所有样本均待补充。",
+    "previous_snapshot": "data/governance-history/2026-11-29.json",
+    "newly_discovered_historical_events": 1,
     "pending_proposal_events": 2,
     "coverage_completion_events": 0,
-    "source_attempt_count": 43,
+    "source_attempt_count": 44,
     "source_status_counts": {
-      "success": 33,
-      "partial": 3,
-      "unavailable": 7
+      "success": 32,
+      "partial": 4,
+      "unavailable": 8
     },
-    "prior_snapshot_gap": "2026-11-28.json 不存在",
-    "new_field_cells": 2,
+    "prior_snapshot_gap": "2026-11-28.json仍缺失，今日与11月29日比较",
+    "new_field_cells": 0,
     "pending_new_event_count": 0,
-    "observation_started_at": "2026-11-29T09:03:27+08:00"
+    "observation_started_at": "2026-11-30T08:40:19+08:00"
   },
   "events": [
+    {
+      "id": "governance-id-mbma-agm-director-20260623",
+      "category": "法人治理",
+      "title": "印尼 MBMA：补录6月股东会董事任免及任期",
+      "summary": "2026年6月23日年度股东大会第五议案批准Anthony Kartono Tan离任，任命James Nicholas和Ashutosh Srivastava为管理董事（Direksi），自会议结束生效，任期至2027年年度股东大会结束。表决同意99.3582658%（出席且有表决权股份口径）；决议授权办理公证文书、通知司法部并登记新名单。现行AHU备案未取得。",
+      "impact": "历史决议补录，非11月29日后新增变更；企业决议与登记完成不同；不表示宁德时代持股。",
+      "action": "将任免、任期截止、股东会决议、公证及登记回执分别管理；不能因名单首次补全而发出新增任命告警。",
+      "entity": "PT Merdeka Battery Materials Tbk",
+      "country": "印度尼西亚",
+      "published_at": "2026-06-25",
+      "event_date": "2026-06-23",
+      "priority": "P2",
+      "evidence_level": "企业披露",
+      "source_name": "MBMA 2026 AGM决议摘要 第5—6页",
+      "source_url": "https://assets.merdekabattery.com/dist/documents/Ringkasan%20Risalah%20RUPST%20MBMA_2026.pdf",
+      "verified_at": "2026-11-30T08:40:19+08:00",
+      "metrics": [
+        {
+          "label": "第五议案出席有表决权股份同意比例",
+          "value": "99.3582658",
+          "unit": "%"
+        }
+      ],
+      "lat": null,
+      "lon": null,
+      "is_baseline": false,
+      "change_status": "historical_disclosure",
+      "old_value": {
+        "resigning_director": "Anthony Kartono Tan"
+      },
+      "new_value": {
+        "departed": [
+          "Anthony Kartono Tan"
+        ],
+        "appointed": [
+          "James Nicholas",
+          "Ashutosh Srivastava"
+        ],
+        "term_end": "2027年AGM结束",
+        "registry_completion": null
+      },
+      "discovered_at": "2026-11-30"
+    },
     {
       "id": "governance-au-pls-jpm-20261124",
       "category": "法人治理",
@@ -775,433 +818,443 @@
   "prices": [],
   "sources": [
     {
-      "id": "governance-20261129-0",
-      "name": "Companies House 概览",
+      "id": "GB-11227726-20261130-0",
+      "name": "Companies House概览",
       "url": "https://find-and-update.company-information.service.gov.uk/company/11227726",
       "category": "法人治理",
       "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "名称、编号、注册地址、Active与旧值一致",
+      "last_checked": "2026-11-30",
+      "note": "名称、编号、Active、登记地址",
       "country": "英国"
     },
     {
-      "id": "governance-20261129-1",
-      "name": "Companies House 人员",
+      "id": "GB-11227726-20261130-1",
+      "name": "Companies House人员",
       "url": "https://find-and-update.company-information.service.gov.uk/company/11227726/officers",
       "category": "法人治理",
       "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "18条任职、11条离任，6董事及1秘书记录与旧值一致",
+      "last_checked": "2026-11-30",
+      "note": "18条任职记录/11条离任，6名在任董事及1名秘书",
       "country": "英国"
     },
     {
-      "id": "governance-20261129-2",
+      "id": "GB-11227726-20261130-2",
       "name": "Companies House PSC",
       "url": "https://find-and-update.company-information.service.gov.uk/company/11227726/persons-with-significant-control",
       "category": "法人治理",
       "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "Coventry City Council控制范围一致",
+      "last_checked": "2026-11-30",
+      "note": "Coventry City Council股份及表决权均至少75%，有权任免董事",
       "country": "英国"
     },
     {
-      "id": "governance-20261129-3",
-      "name": "Companies House 申报",
+      "id": "GB-11227726-20261130-3",
+      "name": "Companies House申报历史",
       "url": "https://find-and-update.company-information.service.gov.uk/company/11227726/filing-history",
       "category": "法人治理",
       "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "最新可见申报2026-04-21；确认声明附件未取得",
+      "last_checked": "2026-11-30",
+      "note": "4月21日离任申报为当前列表首项",
       "country": "英国"
     },
     {
-      "id": "governance-20261129-4",
+      "id": "GB-11227726-20261130-4",
+      "name": "Companies House CS01确认声明",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/11227726/filing-history/MzUwOTM1MDkzNGFkaXF6a2N4/document?download=0&format=pdf",
+      "category": "法人治理",
+      "status": "unavailable",
+      "last_checked": "2026-11-30",
+      "note": "PDF签名链接重定向失败，工具报500，未取得资本字段",
+      "country": "英国"
+    },
+    {
+      "id": "FR-884638586-20261130-5",
       "name": "法国官方法人目录",
       "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/automotive-cells-company-se-884638586",
       "category": "法人治理",
       "status": "unavailable",
-      "last_checked": "2026-11-29",
-      "note": "无可读正文",
+      "last_checked": "2026-11-30",
+      "note": "正文0行",
       "country": "法国"
     },
     {
-      "id": "governance-20261129-5",
-      "name": "法国官方SIRET页",
-      "url": "https://annuaire-entreprises.data.gouv.fr/etablissement/88463858600054",
-      "category": "法人治理",
-      "status": "unavailable",
-      "last_checked": "2026-11-29",
-      "note": "无可读正文；本轮未确认状态",
-      "country": "法国"
-    },
-    {
-      "id": "governance-20261129-6",
-      "name": "法国企业查询API",
+      "id": "FR-884638586-20261130-6",
+      "name": "法国企业搜索API",
       "url": "https://recherche-entreprises.api.gouv.fr/search?q=884638586",
       "category": "法人治理",
       "status": "unavailable",
-      "last_checked": "2026-11-29",
-      "note": "工具未取得响应；不算成功API",
+      "last_checked": "2026-11-30",
+      "note": "工具不可访问，未取得API响应",
       "country": "法国"
     },
     {
-      "id": "governance-20261129-7",
+      "id": "FR-884638586-20261130-7",
       "name": "ACC法律声明",
       "url": "https://www.acc-emotion.com/terms-conditions",
       "category": "法人治理",
       "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "名称、编号、总部、7400万欧元声明资本一致；非当前RNE摘录",
+      "last_checked": "2026-11-30",
+      "note": "名称、RCS编号、总部、注册资本企业声明",
       "country": "法国"
     },
     {
-      "id": "governance-20261129-8",
-      "name": "ACC CEO任命",
+      "id": "FR-884638586-20261130-8",
+      "name": "ACC CEO任命公告",
       "url": "https://www.acc-emotion.com/stories/acc-appoints-allan-swan-chief-executive-officer-honors-retiring-ceo-yann-vincent-and",
       "category": "法人治理",
       "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "4月30日历史公告重新读取，董事会主席及CEO；非现任完整名单",
+      "last_checked": "2026-11-30",
+      "note": "历史公告确认5月1日CEO交接及董事会主席",
       "country": "法国"
     },
     {
-      "id": "governance-20261129-9",
-      "name": "Handelsregister",
+      "id": "DE-ULM-HRB728059-20261130-9",
+      "name": "德国商业登记门户",
       "url": "https://www.handelsregister.de/rp_web/welcome.do?language=en",
       "category": "法人治理",
       "status": "unavailable",
-      "last_checked": "2026-11-29",
+      "last_checked": "2026-11-30",
       "note": "400 Bad Request",
       "country": "德国"
     },
     {
-      "id": "governance-20261129-10",
-      "name": "VARTA 法律声明",
+      "id": "DE-ULM-HRB728059-20261130-10",
+      "name": "VARTA法律声明",
       "url": "https://www.varta-ag.com/de/impressum",
       "category": "法人治理",
       "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "编号、地址、3名管理董事及监事主席一致",
+      "last_checked": "2026-11-30",
+      "note": "名称、HRB、地址、管理董事及监事主席",
       "country": "德国"
     },
     {
-      "id": "governance-20261129-11",
-      "name": "Brønnøysund 企业登记",
+      "id": "NO-913102436-20261130-11",
+      "name": "Brønnøysund实体登记",
       "url": "https://virksomhet.brreg.no/nb/oppslag/enheter/913102436",
       "category": "法人治理",
       "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "名称、编号、破产状态及地址一致",
+      "last_checked": "2026-11-30",
+      "note": "名称、编号、破产状态、地址",
       "country": "挪威"
     },
     {
-      "id": "governance-20261129-12",
-      "name": "Brønnøysund 角色API",
+      "id": "NO-913102436-20261130-12",
+      "name": "Brønnøysund角色API",
       "url": "https://data.brreg.no/enhetsregisteret/api/enheter/913102436/roller",
       "category": "法人治理",
       "status": "unavailable",
-      "last_checked": "2026-11-29",
-      "note": "工具无法读取API",
+      "last_checked": "2026-11-30",
+      "note": "工具无法访问，未取得API响应",
       "country": "挪威"
     },
     {
-      "id": "governance-20261129-13",
-      "name": "Corporations Canada",
+      "id": "CA-11188917-20261130-13",
+      "name": "Corporations Canada联邦登记",
       "url": "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=11188917&lang=eng",
       "category": "法人治理",
       "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "名称、编号、状态、地址及5董事一致；名称历史显示2020-09-30更名；2024至2026申报Filed",
+      "last_checked": "2026-11-30",
+      "note": "名称、编号、地址、状态、5名董事及年度申报；未保存个人地址",
       "country": "加拿大"
     },
     {
-      "id": "governance-20261129-14",
-      "name": "Companies Register",
+      "id": "NZ-NZBN9429037705305-20261130-14",
+      "name": "NZ Companies Register",
       "url": "https://app.companiesoffice.govt.nz/companies/app/ui/pages/companies/936901",
       "category": "法人治理",
       "status": "unavailable",
-      "last_checked": "2026-11-29",
-      "note": "工具不能取得主体详情",
+      "last_checked": "2026-11-30",
+      "note": "主体详情无法访问",
       "country": "新西兰"
     },
     {
-      "id": "governance-20261129-15",
-      "name": "Mercury 董事会",
+      "id": "NZ-NZBN9429037705305-20261130-15",
+      "name": "Mercury董事会",
       "url": "https://www.mercury.co.nz/investors/board-of-directors",
       "category": "法人治理",
       "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "8正式董事及Future Director分列",
+      "last_checked": "2026-11-30",
+      "note": "8名正式董事；Future Director不计入",
       "country": "新西兰"
     },
     {
-      "id": "governance-20261129-16",
-      "name": "Mercury 高管",
+      "id": "NZ-NZBN9429037705305-20261130-16",
+      "name": "Mercury高管",
       "url": "https://www.mercury.co.nz/investors/executive-leadership",
       "category": "法人治理",
       "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "8名高管及职称与旧值一致",
+      "last_checked": "2026-11-30",
+      "note": "8名高管",
       "country": "新西兰"
     },
     {
-      "id": "governance-20261129-17",
-      "name": "Mercury 投资者中心",
+      "id": "NZ-NZBN9429037705305-20261130-17",
+      "name": "Mercury投资者中心",
       "url": "https://www.mercury.co.nz/investors",
       "category": "法人治理",
       "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "Crown法定51%股权说明一致",
+      "last_checked": "2026-11-30",
+      "note": "Crown法定51%股权说明",
       "country": "新西兰"
     },
     {
-      "id": "governance-20261129-18",
-      "name": "NZX Mercury主体页",
-      "url": "https://www.nzx.com/instruments/MCY",
-      "category": "法人治理",
-      "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "公司联系地址与旧值一致；交易状态不等于工商存续；列出证券数量，不作注册资本",
-      "country": "新西兰"
-    },
-    {
-      "id": "governance-20261129-19",
-      "name": "NZX 高管变更公告",
-      "url": "https://www.nzx.com/announcements/483522",
-      "category": "法人治理",
-      "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "此前公告的交易所版本；页面日期显示11月11日，企业官网为11月12日",
-      "country": "新西兰"
-    },
-    {
-      "id": "governance-20261129-20",
-      "name": "Mercury 高管变更公告",
+      "id": "NZ-NZBN9429037705305-20261130-18",
+      "name": "Mercury高管任命公告",
       "url": "https://www.mercury.co.nz/investors/news/2026-nov-executive-leadership-team-changes",
       "category": "法人治理",
       "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "12月5日及2027年3月8日未来任命未到生效日",
+      "last_checked": "2026-11-30",
+      "note": "12月5日和2027年3月8日任命仍为未来计划",
       "country": "新西兰"
     },
     {
-      "id": "governance-20261129-21",
-      "name": "ABR 历史登记",
+      "id": "NZ-NZBN9429037705305-20261130-19",
+      "name": "NZX董事任命",
+      "url": "https://www.nzx.com/announcements/477917",
+      "category": "法人治理",
+      "status": "success",
+      "last_checked": "2026-11-30",
+      "note": "8月16日公告9月1日任命及历史秘书署名",
+      "country": "新西兰"
+    },
+    {
+      "id": "AU-112425788-20261130-20",
+      "name": "ABR历史登记",
       "url": "https://abr.business.gov.au/AbnHistory/View?id=95112425788",
       "category": "法人治理",
       "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "名称、ABN及Active一致；ACN由ABN及旧证据关联",
+      "last_checked": "2026-11-30",
+      "note": "名称、ACN/ABN、ABN Active；非ASIC证明",
       "country": "澳大利亚"
     },
     {
-      "id": "governance-20261129-22",
-      "name": "ASIC登记入口",
+      "id": "AU-112425788-20261130-21",
+      "name": "ASIC公司登记说明",
       "url": "https://www.asic.gov.au/online-services/search-asic-registers/company-and-organisation-registers",
       "category": "法人治理",
       "status": "partial",
-      "last_checked": "2026-11-29",
-      "note": "只读入口与产品说明，未取得实体摘录",
+      "last_checked": "2026-11-30",
+      "note": "仅服务入口及说明，未查询主体摘录",
       "country": "澳大利亚"
     },
     {
-      "id": "governance-20261129-23",
-      "name": "PLS 董事与管理层",
+      "id": "AU-112425788-20261130-22",
+      "name": "PLS董事及高管",
       "url": "https://www.pls.com/about/leadership",
       "category": "法人治理",
       "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "6董事、6高管与旧值一致",
+      "last_checked": "2026-11-30",
+      "note": "6董事、6高管",
       "country": "澳大利亚"
     },
     {
-      "id": "governance-20261129-24",
+      "id": "AU-112425788-20261130-23",
       "name": "PLS ASX公告列表",
       "url": "https://www.pls.com/invest/asx-announcements",
       "category": "法人治理",
       "status": "partial",
-      "last_checked": "2026-11-29",
-      "note": "列表动态内容未读到；另查投资者中心",
+      "last_checked": "2026-11-30",
+      "note": "打开正文仅框架；索引列表日期与投资者首页略有差异",
       "country": "澳大利亚"
     },
     {
-      "id": "governance-20261129-25",
-      "name": "PLS 官网",
-      "url": "https://www.pls.com/",
-      "category": "法人治理",
-      "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "最新公告列表显示11月27日重大权益申报",
-      "country": "澳大利亚"
-    },
-    {
-      "id": "governance-20261129-26",
-      "name": "PLS 投资者中心",
+      "id": "AU-112425788-20261130-24",
+      "name": "PLS投资者中心",
       "url": "https://www.pls.com/invest",
       "category": "法人治理",
       "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "列示11月27日Form 604及前期公告",
+      "last_checked": "2026-11-30",
+      "note": "最新显示11月27日权益公告；未见后续标题",
       "country": "澳大利亚"
     },
     {
-      "id": "governance-20261129-27",
+      "id": "AU-112425788-20261130-25",
+      "name": "PLS总部地址",
+      "url": "https://www.pls.com/contact",
+      "category": "法人治理",
+      "status": "success",
+      "last_checked": "2026-11-30",
+      "note": "总部办公地址",
+      "country": "澳大利亚"
+    },
+    {
+      "id": "AU-112425788-20261130-26",
       "name": "PLS JPMorgan Form 604",
       "url": "https://www.pls.com/storage/announcements/change-in-substantial-holding-2026-11-27.pdf",
       "category": "法人治理",
       "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "首次直开失败，公开索引原件再次打开成功并查看第1页图像；11月24日变更，6.21%至7.45%",
+      "last_checked": "2026-11-30",
+      "note": "第1页截图确认24日7.45%投票权，与已知相同",
       "country": "澳大利亚"
     },
     {
-      "id": "governance-20261129-28",
+      "id": "AU-112425788-20261130-27",
+      "name": "PLS AGM结果",
+      "url": "https://www.pls.com/storage/announcements/results-of-2026-agm-2026-11-24.pdf",
+      "category": "法人治理",
+      "status": "unavailable",
+      "last_checked": "2026-11-30",
+      "note": "工具不可访问，秘书沿用旧证据",
+      "country": "澳大利亚"
+    },
+    {
+      "id": "SG-198402886H-20261130-28",
       "name": "ACRA Bizfile",
       "url": "https://www.bizfile.gov.sg/",
       "category": "法人治理",
       "status": "unavailable",
-      "last_checked": "2026-11-29",
-      "note": "仅JavaScript提示，未取得主体",
+      "last_checked": "2026-11-30",
+      "note": "仅JavaScript提示",
       "country": "新加坡"
     },
     {
-      "id": "governance-20261129-29",
-      "name": "Venture 董事会",
+      "id": "SG-198402886H-20261130-29",
+      "name": "Venture董事会",
       "url": "https://www.venture.com.sg/board-of-directors/",
       "category": "法人治理",
       "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "11名董事及公司地址与旧值一致",
+      "last_checked": "2026-11-30",
+      "note": "11名董事及公司地址",
       "country": "新加坡"
     },
     {
-      "id": "governance-20261129-30",
-      "name": "Venture 高管",
+      "id": "SG-198402886H-20261130-30",
+      "name": "Venture高管",
       "url": "https://www.venture.com.sg/key-management-executives/",
       "category": "法人治理",
       "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "3名高管及地址与旧值一致",
+      "last_checked": "2026-11-30",
+      "note": "3名高管",
       "country": "新加坡"
     },
     {
-      "id": "governance-20261129-31",
-      "name": "Venture SGX Filings",
+      "id": "SG-198402886H-20261130-31",
+      "name": "Venture公司概览",
+      "url": "https://www.venture.com.sg/about/",
+      "category": "法人治理",
+      "status": "success",
+      "last_checked": "2026-11-30",
+      "note": "企业原始概览",
+      "country": "新加坡"
+    },
+    {
+      "id": "SG-198402886H-20261130-32",
+      "name": "Venture SGX公告列表",
       "url": "https://venture.listedcompany.com/newsroom.html",
       "category": "法人治理",
       "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "发现11月28日重大权益披露及11月25/26日回购",
+      "last_checked": "2026-11-30",
+      "note": "最新显示11月28日权益披露",
       "country": "新加坡"
     },
     {
-      "id": "governance-20261129-32",
-      "name": "Venture 11月28日重大权益公告",
+      "id": "SG-198402886H-20261130-33",
+      "name": "Venture SGX公告SG261128OTHR0J4T",
       "url": "https://venture.listedcompany.com/news.html/id/2636729",
       "category": "法人治理",
       "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "SG261128OTHR0J4T，披露日及秘书署名",
+      "last_checked": "2026-11-30",
+      "note": "11月28日披露、公司秘书署名",
       "country": "新加坡"
     },
     {
-      "id": "governance-20261129-33",
+      "id": "SG-198402886H-20261130-34",
       "name": "Venture Vanguard Form 3",
       "url": "https://venture.listedcompany.com/newsroom/20261128_134944_V03_FF559ZHPCSEPAF0X.3.pdf",
       "category": "法人治理",
       "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "截图第4、5、6页确认11月23日视同权益变化4.285%至5.101%，直接权益0",
+      "last_checked": "2026-11-30",
+      "note": "第5、6页截图确认视同权益5.101%、直接权益0，与旧值一致",
       "country": "新加坡"
     },
     {
-      "id": "governance-20261129-34",
-      "name": "Venture 11月26日回购公告",
-      "url": "https://venture.listedcompany.com/news.html/id/2636480",
-      "category": "法人治理",
-      "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "25,000股回购注销，注销后不含库存股286,787,527，库存股1,340,000",
-      "country": "新加坡"
-    },
-    {
-      "id": "governance-20261129-35",
-      "name": "Venture 11月25日回购公告",
-      "url": "https://venture.listedcompany.com/news.html/id/2636292",
-      "category": "法人治理",
-      "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "40,000股回购注销，注销后不含库存股286,812,527，库存股1,340,000",
-      "country": "新加坡"
-    },
-    {
-      "id": "governance-20261129-36",
+      "id": "JP-6120001235593-20261130-35",
       "name": "METI gBizINFO",
       "url": "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=6120001235593",
       "category": "法人治理",
       "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "法人番号、名称、地址一致；资本空白",
+      "last_checked": "2026-11-30",
+      "note": "名称、法人番号、总部",
       "country": "日本"
     },
     {
-      "id": "governance-20261129-37",
-      "name": "Panasonic Energy 会社概要",
+      "id": "JP-6120001235593-20261130-36",
+      "name": "Panasonic Energy役员",
       "url": "https://www.panasonic.com/jp/energy/company/profile.html",
       "category": "法人治理",
       "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "4董事、3监察役、12执行役员一致",
+      "last_checked": "2026-11-30",
+      "note": "4董事、3监察役、12执行役员",
       "country": "日本"
     },
     {
-      "id": "governance-20261129-38",
-      "name": "AHU",
+      "id": "ID-AHU-0145851-2019-20261130-37",
+      "name": "AHU法人检索",
       "url": "https://ahu.go.id/profil-pt",
       "category": "法人治理",
       "status": "partial",
-      "last_checked": "2026-11-29",
-      "note": "仅检索表单，未取得主体profile",
+      "last_checked": "2026-11-30",
+      "note": "仅检索表单，无主体profile",
       "country": "印度尼西亚"
     },
     {
-      "id": "governance-20261129-39",
-      "name": "MBMA 董监高",
+      "id": "ID-AHU-0145851-2019-20261130-38",
+      "name": "MBMA管理董事及监事",
       "url": "https://merdekabattery.com/en/company/board-of-directors",
       "category": "法人治理",
       "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "4管理董事、3监事及公司地址一致；子公司高管排除",
+      "last_checked": "2026-11-30",
+      "note": "4管理董事、3监事、总部",
       "country": "印度尼西亚"
     },
     {
-      "id": "governance-20261129-40",
-      "name": "MBMA 公司秘书",
+      "id": "ID-AHU-0145851-2019-20261130-39",
+      "name": "MBMA公司秘书",
       "url": "https://merdekabattery.com/en/sustainability/corporate-governance/corporate-secretary",
       "category": "法人治理",
       "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "秘书及任命函日期一致",
+      "last_checked": "2026-11-30",
+      "note": "秘书任命函日期及角色",
       "country": "印度尼西亚"
     },
     {
-      "id": "governance-20261129-41",
-      "name": "MBMA 信息披露",
-      "url": "https://merdekabattery.com/en/investor/announcements/information-disclosure",
+      "id": "ID-AHU-0145851-2019-20261130-40",
+      "name": "MBMA股东结构网页",
+      "url": "https://merdekabattery.com/en/company/ownership",
       "category": "法人治理",
-      "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "最新列示11月17日增资补充公告；未重新读取附件",
+      "status": "partial",
+      "last_checked": "2026-11-30",
+      "note": "只有标题，无可读股权表",
       "country": "印度尼西亚"
     },
     {
-      "id": "governance-20261129-42",
-      "name": "MBMA 股东会",
+      "id": "ID-AHU-0145851-2019-20261130-41",
+      "name": "MBMA股东会公告目录",
       "url": "https://merdekabattery.com/en/investor/general-meeting-of-shareholders",
       "category": "法人治理",
       "status": "success",
-      "last_checked": "2026-11-29",
-      "note": "最新列示11月19日委托书及12月8日会议通知；未见会议决议",
+      "last_checked": "2026-11-30",
+      "note": "12月8日股东会及历史AGM公告",
+      "country": "印度尼西亚"
+    },
+    {
+      "id": "ID-AHU-0145851-2019-20261130-42",
+      "name": "MBMA 6月23日AGM决议",
+      "url": "https://assets.merdekabattery.com/dist/documents/Ringkasan%20Risalah%20RUPST%20MBMA_2026.pdf",
+      "category": "法人治理",
+      "status": "success",
+      "last_checked": "2026-11-30",
+      "note": "第1、5、6页截图核验董事离任、任命、任期及登记授权",
+      "country": "印度尼西亚"
+    },
+    {
+      "id": "ID-AHU-0145851-2019-20261130-43",
+      "name": "MBMA 11月17日增资补充公告",
+      "url": "https://assets.merdekabattery.com/dist/documents/186.%20OJK_Penyesuaian%20KI_PMTHMETD%20II%20MBMA%202026.pdf",
+      "category": "法人治理",
+      "status": "success",
+      "last_checked": "2026-11-30",
+      "note": "第14页截图确认增资前资本及股权；拟议值非生效",
       "country": "印度尼西亚"
     }
   ],
@@ -1227,17 +1280,18 @@
       ],
       "ownership": "Coventry City Council：PSC，股份及投票权均≥75%，有权任免董事；非全量股东表",
       "registry_result": "success",
-      "note": "登记基本、人员及PSC网页复核；非实时API，未取得现行资本及全量股东。",
+      "note": "Companies House网页所载6名在任董事、秘书及PSC一致；申报列表最近仍为4月21日；确认声明附件重定向失败，资本未取。",
       "action": "后续按人员角色及任免日期比较；核对完整股本申报。",
       "jurisdiction": "英国",
       "identifier": "11227726",
-      "observed_at": "2026-11-29",
+      "observed_at": "2026-11-30",
       "sample_only": true,
       "source_urls": [
         "https://find-and-update.company-information.service.gov.uk/company/11227726",
         "https://find-and-update.company-information.service.gov.uk/company/11227726/officers",
         "https://find-and-update.company-information.service.gov.uk/company/11227726/persons-with-significant-control",
-        "https://find-and-update.company-information.service.gov.uk/company/11227726/filing-history"
+        "https://find-and-update.company-information.service.gov.uk/company/11227726/filing-history",
+        "https://find-and-update.company-information.service.gov.uk/company/11227726/filing-history/MzUwOTM1MDkzNGFkaXF6a2N4/document?download=0&format=pdf"
       ],
       "field_coverage": {
         "legal_name": true,
@@ -1251,7 +1305,7 @@
         "capital": false,
         "ownership": true
       },
-      "previous_observed_at": "2026-11-27",
+      "previous_observed_at": "2026-11-29",
       "current_check_fields": {
         "legal_name": true,
         "identifier": true,
@@ -1265,13 +1319,13 @@
         "ownership": true
       },
       "field_last_observed": {
-        "legal_name": "2026-11-29",
-        "identifier": "2026-11-29",
-        "status": "2026-11-29",
-        "address": "2026-11-29",
-        "directors": "2026-11-29",
-        "secretary": "2026-11-29",
-        "ownership": "2026-11-29"
+        "legal_name": "2026-11-30",
+        "identifier": "2026-11-30",
+        "status": "2026-11-30",
+        "address": "2026-11-30",
+        "directors": "2026-11-30",
+        "secretary": "2026-11-30",
+        "ownership": "2026-11-30"
       },
       "newly_obtained_fields": [],
       "carried_forward_fields": [],
@@ -1323,11 +1377,11 @@
       "number_type": "SIREN（法人）",
       "status": "en activité（官方索引）",
       "registry_result": "fallback",
-      "note": "登记目录和API均未取得；企业法律声明及历史任命公告重读，不证明目前RNE状态。",
+      "note": "企业法律声明、4月30日任命公告重新读取；资本7400万欧元为企业声明，董事会主席及CEO来自历史公告；RNE现行登记状态未核验。",
       "action": "优先核验RNE摘录与现行代表人；不要把分支机构地址当法人总部。",
       "jurisdiction": "法国",
       "identifier": "884638586",
-      "observed_at": "2026-11-29",
+      "observed_at": "2026-11-30",
       "sample_only": true,
       "source_urls": [
         "https://annuaire-entreprises.data.gouv.fr/etablissement/88463858600054",
@@ -1348,7 +1402,7 @@
         "capital": true,
         "ownership": false
       },
-      "previous_observed_at": "2026-11-27",
+      "previous_observed_at": "2026-11-29",
       "current_check_fields": {
         "legal_name": true,
         "identifier": true,
@@ -1362,19 +1416,19 @@
         "ownership": false
       },
       "field_last_observed": {
-        "legal_name": "2026-11-29",
-        "identifier": "2026-11-29",
+        "legal_name": "2026-11-30",
+        "identifier": "2026-11-30",
         "status": "2026-11-27",
-        "address": "2026-11-29",
-        "directors": "2026-11-29",
-        "executives": "2026-11-29",
-        "capital": "2026-11-29"
+        "address": "2026-11-30",
+        "directors": "2026-11-30",
+        "executives": "2026-11-30",
+        "capital": "2026-11-30"
       },
       "newly_obtained_fields": [],
       "carried_forward_fields": [
         "status"
       ],
-      "previous_registry_result": "partial",
+      "previous_registry_result": "fallback",
       "address": "140 avenue d’Aquitaine, 33520 Bruges",
       "address_type": "企业法律声明所列总部；登记未核验",
       "directors": [
@@ -1406,11 +1460,11 @@
         "Sebastian Rudow（CTRO）"
       ],
       "registry_result": "fallback",
-      "note": "企业法律声明一致；登记门户400，资本、所有权和完整监事未核验。",
+      "note": "德文法律声明的3名管理董事及监事主席与前次一致；非现行登记摘录。",
       "action": "取得现行登记摘录前，勿将公司自述当代表权的法律证明。",
       "jurisdiction": "德国",
       "identifier": "HRB 728059",
-      "observed_at": "2026-11-29",
+      "observed_at": "2026-11-30",
       "sample_only": true,
       "source_urls": [
         "https://www.varta-ag.com/en/imprint",
@@ -1429,7 +1483,7 @@
         "capital": false,
         "ownership": false
       },
-      "previous_observed_at": "2026-11-27",
+      "previous_observed_at": "2026-11-29",
       "current_check_fields": {
         "legal_name": true,
         "identifier": true,
@@ -1443,12 +1497,12 @@
         "ownership": false
       },
       "field_last_observed": {
-        "legal_name": "2026-11-29",
-        "identifier": "2026-11-29",
-        "address": "2026-11-29",
-        "directors": "2026-11-29",
-        "supervisors": "2026-11-29",
-        "executives": "2026-11-29"
+        "legal_name": "2026-11-30",
+        "identifier": "2026-11-30",
+        "address": "2026-11-30",
+        "directors": "2026-11-30",
+        "supervisors": "2026-11-30",
+        "executives": "2026-11-30"
       },
       "newly_obtained_fields": [],
       "carried_forward_fields": [],
@@ -1463,7 +1517,7 @@
       "address": "Kristian Birkelands trasé 6, 4849 Arendal",
       "address_type": "forretningsadresse",
       "registry_result": "partial",
-      "note": "破产状态及地址一致；角色API仍未取得。",
+      "note": "登记页仍显示2026-05-06破产、关联破产财团编号及原地址；角色API无响应。",
       "action": "核验破产财团及资产处置权限；如有实际敞口，再核对债权申报与合同。",
       "historical": {
         "old_value": null,
@@ -1473,7 +1527,7 @@
       },
       "jurisdiction": "挪威",
       "identifier": "913102436",
-      "observed_at": "2026-11-29",
+      "observed_at": "2026-11-30",
       "sample_only": true,
       "source_urls": [
         "https://virksomhet.brreg.no/nb/oppslag/enheter/913102436",
@@ -1493,7 +1547,7 @@
         "capital": false,
         "ownership": false
       },
-      "previous_observed_at": "2026-11-27",
+      "previous_observed_at": "2026-11-29",
       "current_check_fields": {
         "legal_name": true,
         "identifier": true,
@@ -1507,10 +1561,10 @@
         "ownership": false
       },
       "field_last_observed": {
-        "legal_name": "2026-11-29",
-        "identifier": "2026-11-29",
-        "status": "2026-11-29",
-        "address": "2026-11-29"
+        "legal_name": "2026-11-30",
+        "identifier": "2026-11-30",
+        "status": "2026-11-30",
+        "address": "2026-11-30"
       },
       "newly_obtained_fields": [],
       "carried_forward_fields": [],
@@ -1532,11 +1586,11 @@
         "Mitchell Smith"
       ],
       "registry_result": "success",
-      "note": "联邦非营利法人5董事一致；补录2020年更名历史；省级及股本口径不适用。",
+      "note": "联邦登记Active、5名董事一致，2024—2026年度申报均Filed；通用逾期提示不能替代具体申报状态。",
       "action": "以法人编号锁定同一主体；监测申报与董事变动，另行测试省级公司。",
       "jurisdiction": "加拿大",
       "identifier": "1118891-7",
-      "observed_at": "2026-11-29",
+      "observed_at": "2026-11-30",
       "sample_only": true,
       "source_urls": [
         "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=11188917&lang=eng"
@@ -1553,7 +1607,7 @@
         "capital": false,
         "ownership": false
       },
-      "previous_observed_at": "2026-11-27",
+      "previous_observed_at": "2026-11-29",
       "current_check_fields": {
         "legal_name": true,
         "identifier": true,
@@ -1567,11 +1621,11 @@
         "ownership": false
       },
       "field_last_observed": {
-        "legal_name": "2026-11-29",
-        "identifier": "2026-11-29",
-        "status": "2026-11-29",
-        "address": "2026-11-29",
-        "directors": "2026-11-29"
+        "legal_name": "2026-11-30",
+        "identifier": "2026-11-30",
+        "status": "2026-11-30",
+        "address": "2026-11-30",
+        "directors": "2026-11-30"
       },
       "newly_obtained_fields": [],
       "carried_forward_fields": [],
@@ -1606,10 +1660,10 @@
       ],
       "ownership": "公司IR披露Crown持股51%；非完整股东表",
       "registry_result": "fallback",
-      "note": "董事及高管、Crown法定股权说明一致；NZX联系地址补证但非现行登记；NZBN和秘书旧值沿用。",
+      "note": "官网8名董事和8名高管与前次一致；Future Director无决策权；8月16日NZX公告历史秘书署名重读；Crown法定51%说明一致，非实时完整名册。",
       "action": "取得免费登记摘录，核验当前地址、任职生效日期及股权；不将董事观察员算作法定董事。",
       "jurisdiction": "新西兰",
-      "observed_at": "2026-11-29",
+      "observed_at": "2026-11-30",
       "sample_only": true,
       "source_urls": [
         "https://www.ea.govt.nz/documents/5169/Mercury_NZ_Limited_-_27_May_Audit_report.pdf",
@@ -1636,32 +1690,32 @@
         "capital": false,
         "ownership": true
       },
-      "previous_observed_at": "2026-11-27",
+      "previous_observed_at": "2026-11-29",
       "current_check_fields": {
         "legal_name": true,
         "identifier": false,
         "status": false,
-        "address": true,
+        "address": false,
         "directors": true,
         "supervisors": false,
         "executives": true,
-        "secretary": false,
+        "secretary": true,
         "capital": false,
         "ownership": true
       },
       "field_last_observed": {
-        "legal_name": "2026-11-29",
+        "legal_name": "2026-11-30",
         "identifier": "2026-11-26",
         "address": "2026-11-29",
-        "directors": "2026-11-29",
-        "executives": "2026-11-29",
-        "secretary": "2026-11-27",
-        "ownership": "2026-11-29"
+        "directors": "2026-11-30",
+        "executives": "2026-11-30",
+        "secretary": "2026-11-30",
+        "ownership": "2026-11-30"
       },
       "newly_obtained_fields": [],
       "carried_forward_fields": [
         "identifier",
-        "secretary"
+        "address"
       ],
       "previous_registry_result": "fallback",
       "executives": [
@@ -1694,7 +1748,7 @@
       "number_type": "ACN；ABN 95112425788",
       "status": "ABN Active（非ASIC现行状态证明）",
       "registry_result": "partial",
-      "note": "ABR税务身份及公司披露可读；JPMorgan新披露为基线前事实，其他权益旧值未重核；ASIC摘录未取得。",
+      "note": "ABR名称和税务状态、官网地址及6董事6高管一致；JPMorgan既有权益原件重读，其他权益沿用；秘书公告附件不可访问；ASIC主体摘录未取。",
       "action": "名称变化按ACN关联历史，董事补充上市公司披露；正式登记状态需ASIC核对。",
       "historical": {
         "old_value": "PILBARA MINERALS LIMITED",
@@ -1704,7 +1758,7 @@
       },
       "jurisdiction": "澳大利亚",
       "identifier": "112425788",
-      "observed_at": "2026-11-29",
+      "observed_at": "2026-11-30",
       "sample_only": true,
       "source_urls": [
         "https://abr.business.gov.au/AbnHistory/View?id=95112425788",
@@ -1717,7 +1771,8 @@
         "https://www.pls.com/invest/asx-announcements",
         "https://www.pls.com/",
         "https://www.pls.com/invest",
-        "https://www.pls.com/storage/announcements/change-in-substantial-holding-2026-11-27.pdf"
+        "https://www.pls.com/storage/announcements/change-in-substantial-holding-2026-11-27.pdf",
+        "https://www.pls.com/contact"
       ],
       "field_coverage": {
         "legal_name": true,
@@ -1731,12 +1786,12 @@
         "capital": false,
         "ownership": true
       },
-      "previous_observed_at": "2026-11-27",
+      "previous_observed_at": "2026-11-29",
       "current_check_fields": {
         "legal_name": true,
         "identifier": true,
         "status": true,
-        "address": false,
+        "address": true,
         "directors": true,
         "supervisors": false,
         "executives": true,
@@ -1745,18 +1800,17 @@
         "ownership": true
       },
       "field_last_observed": {
-        "legal_name": "2026-11-29",
-        "identifier": "2026-11-29",
-        "status": "2026-11-29",
-        "address": "2026-11-27",
-        "directors": "2026-11-29",
-        "executives": "2026-11-29",
+        "legal_name": "2026-11-30",
+        "identifier": "2026-11-30",
+        "status": "2026-11-30",
+        "address": "2026-11-30",
+        "directors": "2026-11-30",
+        "executives": "2026-11-30",
         "secretary": "2026-11-27",
-        "ownership": "2026-11-29"
+        "ownership": "2026-11-30"
       },
       "newly_obtained_fields": [],
       "carried_forward_fields": [
-        "address",
         "secretary"
       ],
       "previous_registry_result": "partial",
@@ -1816,11 +1870,11 @@
         "Anthea Ng（CFO）"
       ],
       "registry_result": "fallback",
-      "note": "官网董事与高管一致，SGX公告首次取得秘书及权益；ACRA未取得，回购注销不作为注册资本金额。",
+      "note": "11名董事、3名高管一致；11月28日披露秘书及Vanguard视同权益原件复核；未见更新公告，ACRA主体登记未取得。",
       "action": "核对ACRA基础记录；私营公司完整董监高可能需要付费Business Profile。",
       "jurisdiction": "新加坡",
       "identifier": "198402886H",
-      "observed_at": "2026-11-29",
+      "observed_at": "2026-11-30",
       "sample_only": true,
       "source_urls": [
         "https://links.sgx.com/FileOpen/VCL-Press%20Release-Changes%20to%20Executive%20Leadership%20and%20Corporate%20Structure-5%20Nov%202021.ashx?App=Announcement&FileID=689681",
@@ -1846,7 +1900,7 @@
         "capital": false,
         "ownership": true
       },
-      "previous_observed_at": "2026-11-27",
+      "previous_observed_at": "2026-11-29",
       "current_check_fields": {
         "legal_name": true,
         "identifier": false,
@@ -1860,18 +1914,15 @@
         "ownership": true
       },
       "field_last_observed": {
-        "legal_name": "2026-11-29",
+        "legal_name": "2026-11-30",
         "identifier": "2026-11-26",
-        "address": "2026-11-29",
-        "directors": "2026-11-29",
-        "executives": "2026-11-29",
-        "secretary": "2026-11-29",
-        "ownership": "2026-11-29"
+        "address": "2026-11-30",
+        "directors": "2026-11-30",
+        "executives": "2026-11-30",
+        "secretary": "2026-11-30",
+        "ownership": "2026-11-30"
       },
-      "newly_obtained_fields": [
-        "secretary",
-        "ownership"
-      ],
+      "newly_obtained_fields": [],
       "carried_forward_fields": [
         "identifier"
       ],
@@ -1920,11 +1971,11 @@
         "中雄 三郎（CLO）"
       ],
       "registry_result": "success",
-      "note": "法人番号及公司役员一致；不等于商事登记；资本、股权未取。",
+      "note": "gBizINFO基础法人信息和企业4董事、3监察役、12执行役员一致；非商事登记；资本栏空白。",
       "action": "分别监测代表取締役与执行役员；商事登记与官网口径不可混用。",
       "jurisdiction": "日本",
       "identifier": "6120001235593",
-      "observed_at": "2026-11-29",
+      "observed_at": "2026-11-30",
       "sample_only": true,
       "source_urls": [
         "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=6120001235593",
@@ -1942,7 +1993,7 @@
         "capital": false,
         "ownership": false
       },
-      "previous_observed_at": "2026-11-27",
+      "previous_observed_at": "2026-11-29",
       "current_check_fields": {
         "legal_name": true,
         "identifier": true,
@@ -1956,12 +2007,12 @@
         "ownership": false
       },
       "field_last_observed": {
-        "legal_name": "2026-11-29",
-        "identifier": "2026-11-29",
-        "address": "2026-11-29",
-        "directors": "2026-11-29",
-        "supervisors": "2026-11-29",
-        "executives": "2026-11-29"
+        "legal_name": "2026-11-30",
+        "identifier": "2026-11-30",
+        "address": "2026-11-30",
+        "directors": "2026-11-30",
+        "supervisors": "2026-11-30",
+        "executives": "2026-11-30"
       },
       "newly_obtained_fields": [],
       "carried_forward_fields": [],
@@ -1989,11 +2040,11 @@
         "Teddy Nuryanto Oetomo（董事会任命函2025-03-28）"
       ],
       "registry_result": "fallback",
-      "note": "4董事3监事及秘书一致；公告列表未见增资结果；AHU未取得，资本/股权旧值未重读。",
+      "note": "企业现任名单与前次一致；首次补录6月23日AGM董事任免及任期，非本轮新增；11月17日资本/股东表重读，12月8日拟议增资仍待审议；AHU未取得主体。",
       "action": "通过AHU最新profile核对任命及章程备案，企业公告不能替代登记证明。",
       "jurisdiction": "印度尼西亚",
       "identifier": "AHU-0145851.AH.01.11.TAHUN 2019",
-      "observed_at": "2026-11-29",
+      "observed_at": "2026-11-30",
       "sample_only": true,
       "source_urls": [
         "https://assets.merdekabattery.com/dist/documents/MBM_2023%20-%20Annual%20Report%20%28opt%29.pdf",
@@ -2003,7 +2054,9 @@
         "https://assets.merdekabattery.com/dist/documents/186.%20OJK_Penyesuaian%20KI_PMTHMETD%20II%20MBMA%202026.pdf",
         "https://assets.merdekabattery.com/dist/documents/180.%20Pemanggilan%20RUPSLB%20MBMA_2026.pdf",
         "https://merdekabattery.com/en/investor/announcements/information-disclosure",
-        "https://merdekabattery.com/en/investor/general-meeting-of-shareholders"
+        "https://merdekabattery.com/en/investor/general-meeting-of-shareholders",
+        "https://merdekabattery.com/en/company/ownership",
+        "https://assets.merdekabattery.com/dist/documents/Ringkasan%20Risalah%20RUPST%20MBMA_2026.pdf"
       ],
       "field_coverage": {
         "legal_name": true,
@@ -2017,7 +2070,7 @@
         "capital": true,
         "ownership": true
       },
-      "previous_observed_at": "2026-11-27",
+      "previous_observed_at": "2026-11-29",
       "current_check_fields": {
         "legal_name": true,
         "identifier": false,
@@ -2027,24 +2080,22 @@
         "supervisors": true,
         "executives": false,
         "secretary": true,
-        "capital": false,
-        "ownership": false
+        "capital": true,
+        "ownership": true
       },
       "field_last_observed": {
-        "legal_name": "2026-11-29",
+        "legal_name": "2026-11-30",
         "identifier": "2026-11-26",
-        "address": "2026-11-29",
-        "directors": "2026-11-29",
-        "supervisors": "2026-11-29",
-        "secretary": "2026-11-29",
-        "capital": "2026-11-27",
-        "ownership": "2026-11-27"
+        "address": "2026-11-30",
+        "directors": "2026-11-30",
+        "supervisors": "2026-11-30",
+        "secretary": "2026-11-30",
+        "capital": "2026-11-30",
+        "ownership": "2026-11-30"
       },
       "newly_obtained_fields": [],
       "carried_forward_fields": [
-        "identifier",
-        "capital",
-        "ownership"
+        "identifier"
       ],
       "previous_registry_result": "fallback",
       "capital": "2026-11-17披露增资前基准：授权资本IDR43,000,000,000,000；已发行实缴资本IDR10,799,541,990,000；107,995,419,900股，每股面值IDR100；非最新AHU摘录",
@@ -2054,6 +2105,21 @@
         "max_new_shares": 10799541990,
         "proforma_major_holder_pct": 45.5,
         "condition": "独立股东批准及实际发行"
+      },
+      "director_appointment_evidence": {
+        "effective_date": "2026-06-23",
+        "published_at": "2026-06-25",
+        "departed": [
+          "Anthony Kartono Tan"
+        ],
+        "appointed": [
+          "James Nicholas",
+          "Ashutosh Srivastava"
+        ],
+        "term_end": "2027年AGM结束",
+        "registry_completion": null,
+        "source_url": "https://assets.merdekabattery.com/dist/documents/Ringkasan%20Risalah%20RUPST%20MBMA_2026.pdf",
+        "observed_at": "2026-11-30"
       }
     }
   ]
