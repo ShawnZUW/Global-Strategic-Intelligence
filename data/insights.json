@@ -1,15 +1,15 @@
 {
   "meta": {
-    "as_of": "2026-11-30",
+    "as_of": "2026-12-01",
     "title": "CATL产业链决策洞察",
     "scope": "公开产业投资视角；把事实、工程阶段和经营研判分别标识",
     "method": "企业/政府原文与独立研究交叉检查；时间轴保留发生日、披露日、未来目标的区别；不编造内部采购、船货或投资敞口",
-    "insight_count": 18,
-    "source_count": 79,
-    "review_notes": "11月30日到达刚果钴暂停通知规定生效日，更新阶段而不新增原事件；Syrah 11月29日披露政府交流，未改变认证及订单判断；补录Alpiq 11月26日审批申请。无新同口径报价，价格与历史不变。",
-    "generated_at": "2026-11-30T08:43:47+08:00",
+    "insight_count": 19,
+    "source_count": 83,
+    "review_notes": "11月30日远景披露德国Stadorf开工（此前合作非新订单）；Cochilco新增3个同口径价格观察；ODI到达规定施行日，更新旧事件。钴实际出境、印尼镍及海外负极认证无新增原始证据，维持判断。",
+    "generated_at": "2026-12-01T08:41:17+08:00",
     "editorial_note": "重点议题连接事实、时间线、材料节点、经营问题及判断更新条件；条件为研究规则，不表示已触发自动预警或掌握内部敞口。",
-    "decision_checkpoint_count": 41
+    "decision_checkpoint_count": 43
   },
   "sources": [
     {
@@ -802,16 +802,262 @@
       "type": "企业原始公告",
       "verified_at": "2026-11-30",
       "note": "审批申请启动；尚未取得审批决定，未披露设备供货合同。"
+    },
+    {
+      "id": "cochilco-daily-20261130",
+      "title": "Cochilco La Rueda 2026-11-30",
+      "publisher": "Cochilco",
+      "url": "https://www.cochilco.cl/web/download/1040/noviembre-2026/17117/rueda-30-11-2026.pdf",
+      "published_at": "2026-11-30",
+      "type": "政府数据原件；PDF文本及页面图像核对",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "envision-stadorf-groundbreaking-20261130",
+      "title": "Envision Energy: Stadorf construction begins",
+      "publisher": "远景能源（PR Newswire企业原始通稿）",
+      "url": "https://www.prnewswire.co.uk/news-releases/envision-energy-to-supply-gen-8-battery-systems-for-elements-greens-400mw--1-6-gwh-stadorf-bess-project-as-construction-begins-302952613.html",
+      "published_at": "2026-11-30",
+      "type": "企业披露；13:18 GMT",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "elements-green-stadorf-grid-20261116",
+      "title": "Elements Green signs grid connection agreement with TenneT Germany",
+      "publisher": "Elements Green",
+      "url": "https://elementsgreen.com/news/elements-green-signs-grid-connection-agreement-with-tennet-germany-for-1-6-gwh-stadorf-battery-storage-project/",
+      "published_at": "2026-11-16",
+      "type": "项目开发商原始披露",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "elements-green-envision-stadorf-20260629",
+      "title": "Elements Green and Envision Energy partner on 1,600MWh Stadorf BESS",
+      "publisher": "Elements Green",
+      "url": "https://elementsgreen.com/news/elements-green-and-envision-energy-partner-on-1600mwh-stadorf-bess-scaling-future-energy-systems-in-germany/",
+      "published_at": "2026-06-29",
+      "type": "项目开发商原始披露；6月25日活动",
+      "verified_at": "2026-12-01"
     }
   ],
   "insights": [
     {
+      "id": "germany-stadorf-bess-competitive-delivery",
+      "title": "德国Stadorf储能进入建设：远景系统合作由项目管道向交付兑现推进",
+      "category": "储能 / 竞争与交付",
+      "thesis": "研判：远景在德国的1.6GWh项目由公开合作、并网协议进入建设，增强其欧洲大型储能项目执行的可观察性。尚无投运或验收证据，不能据此推算实际利润或CATL丢失订单。",
+      "why_now": "11月30日21:18北京时间，远景原始通稿披露开工；这是6月合作公告之后的新里程碑，不是新增1.6GWh订单。",
+      "as_of": "2026-12-01",
+      "categories": [
+        "竞争与合作",
+        "供需平衡"
+      ],
+      "tags": [
+        "德国",
+        "储能",
+        "远景",
+        "并网",
+        "项目交付"
+      ],
+      "chain_routes": [
+        "ess"
+      ],
+      "chain_node_ids": [
+        "formation",
+        "ess_dc",
+        "ess_ac",
+        "grid_users"
+      ],
+      "related_event_ids": [
+        "envision-stadorf-groundbreaking-20261130"
+      ],
+      "facts": [
+        {
+          "text": "开发商6月29日公开6月25日合作，系统采用Gen 8平台，设计4小时。",
+          "source_ids": [
+            "elements-green-envision-stadorf-20260629"
+          ]
+        },
+        {
+          "text": "开发商11月16日披露TenneT并网协议；10月已签接入建设协议，两者组成接入合同框架。",
+          "source_ids": [
+            "elements-green-stadorf-grid-20261116"
+          ]
+        },
+        {
+          "text": "11月30日远景通稿称项目开工，PROMERGON为总包，后续包括场地、电气基础设施、系统安装与测试；2028年初为计划调试。",
+          "source_ids": [
+            "envision-stadorf-groundbreaking-20261130"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-06-25",
+          "event": "合作于展会宣布，6月29日开发商公开",
+          "stage": "已披露合作",
+          "source_ids": [
+            "elements-green-envision-stadorf-20260629"
+          ]
+        },
+        {
+          "date": "2026-10",
+          "event": "签署接入建设协议",
+          "stage": "开发商11月披露的历史阶段",
+          "source_ids": [
+            "elements-green-stadorf-grid-20261116"
+          ]
+        },
+        {
+          "date": "2026-11-16",
+          "event": "开发商公开并网协议",
+          "stage": "已披露签约",
+          "source_ids": [
+            "elements-green-stadorf-grid-20261116"
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "event": "远景公开开工",
+          "stage": "企业披露建设开始",
+          "source_ids": [
+            "envision-stadorf-groundbreaking-20261130"
+          ]
+        },
+        {
+          "date": "2028年初",
+          "event": "计划调试",
+          "stage": "未来目标",
+          "source_ids": [
+            "envision-stadorf-groundbreaking-20261130"
+          ]
+        }
+      ],
+      "effect_chain": [
+        {
+          "step": "项目资源",
+          "text": "并网合同使项目接入路径更具体，但不等于实际送电。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "elements-green-stadorf-grid-20261116"
+          ]
+        },
+        {
+          "step": "系统合作",
+          "text": "开发商与系统商、总包形成分工；竞争不仅取决于电芯价格，还取决于当地工程与系统集成。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "elements-green-envision-stadorf-20260629",
+            "envision-stadorf-groundbreaking-20261130"
+          ]
+        },
+        {
+          "step": "建设到验收",
+          "text": "设备交付、安装、测试、并网和验收决定项目是否最终成为可运行资产。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "envision-stadorf-groundbreaking-20261130"
+          ]
+        },
+        {
+          "step": "产业投资",
+          "text": "比较海外开发合作和本地工程能力如何支持重复项目落地，避免把规划容量重复计为订单。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "elements-green-stadorf-grid-20261116",
+            "envision-stadorf-groundbreaking-20261130"
+          ]
+        }
+      ],
+      "material_exposure": [
+        {
+          "material": "储能电池舱、完整储能系统",
+          "mechanism": "工程部署需要符合项目规格的电芯及系统、并网集成和安全保障。",
+          "boundary": "公告未给出电芯化学配方、采购数量或单位成本；不直接外推锂盐或石墨需求。",
+          "source_ids": [
+            "elements-green-envision-stadorf-20260629",
+            "envision-stadorf-groundbreaking-20261130"
+          ]
+        }
+      ],
+      "catl_relevance": [
+        {
+          "dimension": "竞对",
+          "point": "将远景作为系统级交付能力观察样本，区分已宣布合作和建设里程碑。"
+        },
+        {
+          "dimension": "海外生态",
+          "point": "研究开发商、总包、电网接入与系统交付之间的责任和能力边界。"
+        }
+      ],
+      "counterpoint": "开工不等于项目按期投运；供应商通稿中的性能表述并非独立测试，未公开合同价格、项目收益率或CATL参与情况。",
+      "watch_signals": [
+        {
+          "indicator": "设备安装、并网测试与商业验收",
+          "interpretation": "若进度由建设走到验收，增强系统交付判断。",
+          "observation_source": "Elements Green、远景及TenneT项目公开文件",
+          "frequency": "按重大里程碑；月度复核",
+          "decision_use": "比较竞对项目执行能力",
+          "source_ids": [
+            "envision-stadorf-groundbreaking-20261130",
+            "elements-green-stadorf-grid-20261116"
+          ]
+        },
+        {
+          "indicator": "后续德国项目是否复制同一合作模式",
+          "interpretation": "独立项目的正式签约及建设比同一项目多次公告更能说明复制性。",
+          "observation_source": "开发商和系统供应商原始披露",
+          "frequency": "按事件",
+          "decision_use": "研究当地合作伙伴与进入模式",
+          "source_ids": [
+            "elements-green-envision-stadorf-20260629",
+            "elements-green-stadorf-grid-20261116"
+          ]
+        }
+      ],
+      "decision_checkpoints": [
+        {
+          "signal": "远景德国大型储能实际交付能力",
+          "current_reading": "1.6GWh项目已披露开工，尚未取得安装验收或投运记录。",
+          "upgrade_when": "取得系统安装、并网测试和验收的具体公开证据。",
+          "downgrade_when": "公开披露延误、取消或未能满足验收要求。",
+          "decision_use": "区分竞对项目执行与规划容量，评估系统级能力。",
+          "source_ids": [
+            "envision-stadorf-groundbreaking-20261130",
+            "elements-green-stadorf-grid-20261116"
+          ]
+        },
+        {
+          "signal": "本地开发及工程合作的可复制性",
+          "current_reading": "项目已披露开发商、总包和系统商分工；单一项目不能证明规模复制。",
+          "upgrade_when": "不同项目取得独立并网、建设和交付证据。",
+          "downgrade_when": "后续项目停留在框架合作或出现持续执行障碍。",
+          "decision_use": "研究海外生态合作及项目资源价值。",
+          "source_ids": [
+            "elements-green-envision-stadorf-20260629",
+            "elements-green-stadorf-grid-20261116",
+            "envision-stadorf-groundbreaking-20261130"
+          ]
+        }
+      ],
+      "management_question": "在欧洲储能项目竞争中，系统产品、并网工程、开发资源和履约保障分别由谁承担？哪些能力可以通过合作补足？",
+      "source_ids": [
+        "envision-stadorf-groundbreaking-20261130",
+        "elements-green-stadorf-grid-20261116",
+        "elements-green-envision-stadorf-20260629"
+      ],
+      "claimconfidence": {
+        "facts": "企业原始通稿与开发商不同阶段公告；非独立性能验证。",
+        "analysis": "条件性产业竞争研判，未掌握内部订单和成本。"
+      }
+    },
+    {
       "id": "china-odi-reporting-2026-investment-lifecycle",
-      "title": "对外投资新办法即将施行：投后重大不利情况与年度报告可转化为证据和流程要求",
+      "title": "对外投资新办法到达正式施行日：投后报告进入新版规则口径",
       "category": "对外投资 / 合规与风险",
-      "thesis": "研判：12月1日起的制度及配套表单将境外投资全生命周期事项具体化。产业投资应把项目法律主体、资金与权益、风险事件、财务影响及实际处置分开记录；外部舆情是识别线索，不能直接认定法定报告已触发。",
-      "why_now": "11月26日发改委发布2026版配套文本，距12月1日实施仅数日；本轮补录此前遗漏的原文，不计为29日新规。",
-      "as_of": "2026-11-29",
+      "thesis": "研判：按已公布规则，12月1日起适用新版管理办法与配套文本；重大不利情况与年度报告应分别管理。外部舆情只是线索，不能直接认定法定报告触发。",
+      "why_now": "本轮重读发改委11月26日通知与10月22日解读，确认12月1日规定施行日已到；非新增政策文件。未独立检查申报系统实际切换情况。",
+      "as_of": "2026-12-01",
       "categories": [
         "贸易与政策",
         "法人治理",
@@ -904,7 +1150,7 @@
         {
           "date": "2026-12-01",
           "event": "新办法及配套文本开始施行",
-          "stage": "未来生效日",
+          "stage": "已到规定施行日",
           "source_ids": [
             "ndrc-odi-forms-notice-20261126",
             "ndrc-odi-rule-49-20261022"
@@ -990,8 +1236,8 @@
       "decision_checkpoints": [
         {
           "signal": "境外投资报告流程具体化的确定性",
-          "current_reading": "配套文本已发布，12月1日未来施行；已可建立规则与表单字段映射。",
-          "upgrade_when": "新办法按期施行并取得进一步明确的公开操作说明。",
+          "current_reading": "已到新办法及配套文本规定的12月1日施行日；2017年办法与2018年配套文本按已公布规则同步废止。实际网络系统操作未核验。",
+          "upgrade_when": "后续取得新规实施后的公开操作指引或正式表单更新，增强执行口径确定性。",
           "downgrade_when": "正式延期或修订相关规则时按新版本重新判断。",
           "decision_use": "区分制度适用、实际事件和报告执行，设计证据审核流程。",
           "source_ids": [
@@ -3098,10 +3344,10 @@
     },
     {
       "id": "copper-price-foil-conversion-working-capital",
-      "title": "铜价连续两次反弹怎样进入电池成本：金属基价、加工费与定价时点需分开",
-      "thesis": "研判：25日回落后，26、27日铜现金参考价连续反弹，27日已高于24日观察值。短期金属降价的证据进一步削弱；实际采购仍取决于加工费、规格与合同窗口，不能从四个交易日推断长期趋势或电池总成本。",
-      "why_now": "27日Cochilco LME现金铜参考价12,311.5美元/吨，较26日+2.90%，较24日+2.30%。这改变四日净方向，不证明持续短缺；铝、镍亦保留各自实值及口径。",
-      "as_of": "2026-11-28",
+      "title": "铜价反弹后回落：金属基价、加工费与定价窗口决定铜箔成本传导",
+      "thesis": "研判：11月30日铜现金参考价较27日回落1.09%，仍高于24日。五个交易日不构成持续降价或短缺证据；实际采购还取决于加工费、规格与合同窗口。",
+      "why_now": "11月30日Cochilco日报恢复可读，铜12,177美元/吨；铝与镍同日参考价也回落。",
+      "as_of": "2026-12-01",
       "categories": [
         "原材料",
         "供需平衡"
@@ -3134,7 +3380,8 @@
         "cochilco-metals-daily-20261125",
         "jiayuan-copper-foil-pricing-20260421",
         "cochilco-metals-daily-20261126",
-        "cochilco-metals-daily-20261127"
+        "cochilco-metals-daily-20261127",
+        "cochilco-metals-daily-20261130"
       ],
       "facts": [
         {
@@ -3170,6 +3417,13 @@
             "cochilco-daily-20261127",
             "cochilco-daily-20261126",
             "cochilco-daily-20261124"
+          ]
+        },
+        {
+          "text": "11月30日铜12,177、铝2,929、镍15,720美元/吨；对27日分别回落1.09%、1.81%、0.16%。南美FOB碳酸锂观察日期仍为11月24日。",
+          "source_ids": [
+            "cochilco-daily-20261130",
+            "cochilco-daily-20261127"
           ]
         }
       ],
@@ -3216,6 +3470,14 @@
           "stage": "实际报价观察；非长期趋势",
           "source_ids": [
             "cochilco-daily-20261127"
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "event": "铜价回落至12,177美元/吨",
+          "stage": "实际报价观察",
+          "source_ids": [
+            "cochilco-daily-20261130"
           ]
         }
       ],
@@ -3308,7 +3570,8 @@
           "source_ids": [
             "cochilco-daily-20261125",
             "cochilco-daily-20261126",
-            "cochilco-daily-20261127"
+            "cochilco-daily-20261127",
+            "cochilco-daily-20261130"
           ]
         },
         {
@@ -3339,7 +3602,8 @@
         "cochilco-daily-20261125",
         "jiayuan-annual-2025",
         "cochilco-daily-20261126",
-        "cochilco-daily-20261127"
+        "cochilco-daily-20261127",
+        "cochilco-daily-20261130"
       ],
       "claimconfidence": {
         "facts": "高：政府公开价格汇编与上市公司原始年报；价格保留真实观察日",
@@ -3348,8 +3612,8 @@
       "decision_checkpoints": [
         {
           "signal": "金属降价传到合格铜箔采购成本",
-          "current_reading": "11月24日12,035、25日11,703、26日11,965、27日12,311.5美元/吨。此前短期基价下降依据进一步削弱；实际采购降本还须核对加工费与合同窗口。",
-          "upgrade_when": "金属价格变化持续，且实际适用品种的加工费和采购定价窗口支持传导，才增强箔材成本下降的判断。",
+          "current_reading": "11月30日12,177美元/吨，较27日回落1.09%，仍高于24日12,035。短期持续降价未获证据，采购降本仍需加工费与合同窗口支持。",
+          "upgrade_when": "金属基价持续下降，且实际适用品种的加工费与合同定价窗口支持降价传导。",
           "downgrade_when": "加工费、产品结构、定价时差或认证要求抵消金属降价时，削弱直接降本判断。",
           "decision_use": "分别观察金属基价、加工价值与采购时间窗口；采购端结论还需内部合同。",
           "source_ids": [
@@ -3357,7 +3621,8 @@
             "cochilco-daily-20261125",
             "jiayuan-annual-2025",
             "cochilco-daily-20261126",
-            "cochilco-daily-20261127"
+            "cochilco-daily-20261127",
+            "cochilco-daily-20261130"
           ]
         },
         {
