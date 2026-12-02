@@ -1,15 +1,15 @@
 {
   "meta": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "title": "CATL产业链决策洞察",
     "scope": "公开产业投资视角；把事实、工程阶段和经营研判分别标识",
     "method": "企业/政府原文与独立研究交叉检查；时间轴保留发生日、披露日、未来目标的区别；不编造内部采购、船货或投资敞口",
-    "insight_count": 19,
-    "source_count": 83,
-    "review_notes": "11月30日远景披露德国Stadorf开工（此前合作非新订单）；Cochilco新增3个同口径价格观察；ODI到达规定施行日，更新旧事件。钴实际出境、印尼镍及海外负极认证无新增原始证据，维持判断。",
-    "generated_at": "2026-12-01T08:41:17+08:00",
+    "insight_count": 20,
+    "source_count": 87,
+    "review_notes": "12月1日Cochilco四个新日期报价（铜、铝、镍、南美FOB锂）；三星SDI无负极钠金属电池为企业研发披露，论文未读取；回溯补录11月30日CIP墨西哥光储融资关闭及8月基线，组合容量口径有差异。钴实际出境、印尼新许可和海外负极新认证未获原始证据。",
+    "generated_at": "2026-12-02T08:49:04+08:00",
     "editorial_note": "重点议题连接事实、时间线、材料节点、经营问题及判断更新条件；条件为研究规则，不表示已触发自动预警或掌握内部敞口。",
-    "decision_checkpoint_count": 43
+    "decision_checkpoint_count": 46
   },
   "sources": [
     {
@@ -838,9 +838,250 @@
       "published_at": "2026-06-29",
       "type": "项目开发商原始披露；6月25日活动",
       "verified_at": "2026-12-01"
+    },
+    {
+      "id": "cochilco-daily-20261201",
+      "title": "La Rueda 01-12-2026",
+      "publisher": "Cochilco",
+      "published_at": "2026-12-01",
+      "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17119/rueda-01-12-2026.pdf",
+      "type": "政府公开行情汇编",
+      "verified_at": "2026-12-02",
+      "note": "原始日报第1页文字与图像核对；碳酸锂观察日明确为12月1日。"
+    },
+    {
+      "id": "sdi-sodium-metal-coating-20261201",
+      "title": "Samsung SDI Finds Key to Extending Sodium-Metal Battery Life",
+      "publisher": "Samsung SDI",
+      "published_at": "2026-12-01",
+      "url": "https://www.samsungsdi.com/sdi-now/sdi-news/5142.html",
+      "type": "企业原始披露",
+      "verified_at": "2026-12-02",
+      "note": "公司研究披露；论文11月26日发表为公司所述；期刊原文访问403，未独立确认实验参数。"
+    },
+    {
+      "id": "cip-la-alegria-financial-close-20261130",
+      "title": "La Alegría Solar financial close",
+      "publisher": "CIP",
+      "published_at": "2026-11-30",
+      "url": "https://www.cip.com/copenhagen-infrastructure-partners-p-s/r/copenhagen-infrastructure-partners-reaches-financial-close-on-la-alegria-solar--mexico-s-largest-sol,c4430666?nfiid=3392",
+      "type": "企业原始披露",
+      "verified_at": "2026-12-02",
+      "note": "项目方原始公告；无精确发布时刻，作为回溯补录；组合投资包含光伏及储能。"
+    },
+    {
+      "id": "cip-la-esperanza-financial-close-20260806",
+      "title": "La Esperanza Solar financial close and construction",
+      "publisher": "CIP",
+      "published_at": "2026-08-06",
+      "url": "https://www.cip.com/copenhagen-infrastructure-partners-p-s/r/copenhagen-infrastructure-partners-reaches-financial-close-and-starts-construction-on-its-first-proj,c4390472?nfiid=3204",
+      "type": "企业原始披露",
+      "verified_at": "2026-12-02",
+      "note": "同一机构不同项目与不同时间原始公告；不是独立机构复核。"
     }
   ],
   "insights": [
+    {
+      "id": "mexico-hybrid-storage-project-bankability",
+      "title": "墨西哥光储项目融资关闭：长期购电合同与资本配置把开发管道推向建设",
+      "category": "储能 / 拉美 / 项目融资",
+      "thesis": "条件性研判：CIP两个坎佩切项目已分别披露融资关闭，长期PPA、政策规划和多家银行债务支持形成项目实施条件。设备交付与现金流兑现仍须后续证据；组合投资不是电池设备投资。",
+      "why_now": "12月1日行业媒体线索指向11月30日CIP原始公告；本轮作为回溯补录，并核对8月项目基线发现容量口径差异。",
+      "as_of": "2026-12-02",
+      "categories": [
+        "竞争与合作",
+        "供需平衡"
+      ],
+      "tags": [
+        "光储",
+        "项目融资",
+        "墨西哥",
+        "PPA",
+        "资本配置"
+      ],
+      "chain_routes": [
+        "ess"
+      ],
+      "chain_node_ids": [
+        "ess_dc",
+        "ess_ac",
+        "grid_users"
+      ],
+      "related_event_ids": [
+        "cip-la-alegria-financial-close-20261130",
+        "cip-la-esperanza-financial-close-20260806"
+      ],
+      "source_ids": [
+        "cip-la-alegria-financial-close-20261130",
+        "cip-la-esperanza-financial-close-20260806"
+      ],
+      "facts": [
+        {
+          "text": "11月30日CIP披露La Alegría已融资关闭且建设中：864MWdc光伏，313MW/1501MWh储能，计划2028年商运。",
+          "source_ids": [
+            "cip-la-alegria-financial-close-20261130"
+          ]
+        },
+        {
+          "text": "该项目约9.90亿美元债务额度由五家银行提供；股权由基金提供，Profuturo共同投资仍为预期。两项目合计投资约15亿美元，不是储能设备采购额。",
+          "source_ids": [
+            "cip-la-alegria-financial-close-20261130"
+          ]
+        },
+        {
+          "text": "8月6日La Esperanza公告为420MWdc光伏、150MW/750MWh储能；两项目均获项目方披露长期PPA支持。",
+          "source_ids": [
+            "cip-la-alegria-financial-close-20261130",
+            "cip-la-esperanza-financial-close-20260806"
+          ]
+        },
+        {
+          "text": "11月组合463MW/2315MWh与两份单项目历史规格相加2251MWh相差64MWh。未取得项目方说明，不反推单项目容量或重复累计。",
+          "source_ids": [
+            "cip-la-alegria-financial-close-20261130",
+            "cip-la-esperanza-financial-close-20260806"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-08-06",
+          "event": "La Esperanza披露FID、融资关闭及建设",
+          "stage": "已披露投资与建设节点",
+          "source_ids": [
+            "cip-la-esperanza-financial-close-20260806"
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "event": "La Alegría披露融资关闭、已开工及组合投资",
+          "stage": "项目方披露；不代表贷款全额提款",
+          "source_ids": [
+            "cip-la-alegria-financial-close-20261130"
+          ]
+        },
+        {
+          "date": "2028",
+          "event": "La Alegría计划商运",
+          "stage": "未来目标",
+          "source_ids": [
+            "cip-la-alegria-financial-close-20261130"
+          ]
+        }
+      ],
+      "effect_chain": [
+        {
+          "step": "长期收入框架",
+          "text": "PPA可能提高项目现金流可预测性，但费率、调度与违约责任未公开。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "cip-la-alegria-financial-close-20261130",
+            "cip-la-esperanza-financial-close-20260806"
+          ]
+        },
+        {
+          "step": "资本与建设",
+          "text": "融资关闭和施工表明开发成熟度提升；实际提款及工期取决于条件。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "cip-la-alegria-financial-close-20261130",
+            "cip-la-esperanza-financial-close-20260806"
+          ]
+        },
+        {
+          "step": "系统供货",
+          "text": "系统设计、可用容量、质保及并网验收可能影响项目融资和采购选择；未披露具体供应商。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "cip-la-alegria-financial-close-20261130"
+          ]
+        },
+        {
+          "step": "产业投资",
+          "text": "以当地开发商、资本方、承购方和系统商分工判断潜在合作价值，而不是以全部光储资本开支推算电池订单。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "cip-la-alegria-financial-close-20261130",
+            "cip-la-esperanza-financial-close-20260806"
+          ]
+        }
+      ],
+      "catl_relevance": [
+        {
+          "dimension": "资本",
+          "point": "比较有长期收入框架的项目与纯市场化项目的可融资性，并研究系统性能担保如何支持授信。"
+        },
+        {
+          "dimension": "市场",
+          "point": "沿项目融资关闭、采购、建设、验收跟踪真实商机；不假定CATL供货。"
+        }
+      ],
+      "counterpoint": "PPA实际条款、项目资本结构与采购未公开；融资关闭并不能证明无建设风险、实际利润或供应商已锁定。容量差异在项目方澄清前不得合并为确定单体规格。",
+      "watch_signals": [
+        {
+          "indicator": "项目实际采购与设备验收",
+          "interpretation": "确认设备和系统范围后才判断供货机会；项目规划容量不等于订单。",
+          "observation_source": "CIP及项目业主、设备方原始公告",
+          "frequency": "每周及重大事件",
+          "decision_use": "判断当地合作与系统交付机会",
+          "source_ids": [
+            "cip-la-alegria-financial-close-20261130",
+            "cip-la-esperanza-financial-close-20260806"
+          ]
+        },
+        {
+          "indicator": "容量口径及PPA/融资执行",
+          "interpretation": "核对项目规格、提款、商运以及合同收入适用范围。",
+          "observation_source": "CIP项目公告及公开融资文件",
+          "frequency": "按事件及季度",
+          "decision_use": "评估项目可融资性与风险分配",
+          "source_ids": [
+            "cip-la-alegria-financial-close-20261130",
+            "cip-la-esperanza-financial-close-20260806"
+          ]
+        }
+      ],
+      "management_question": "海外光储机会中，哪些风险由开发商、购电方和金融机构承担，哪些需要储能系统供应商提供性能保障？",
+      "claimconfidence": {
+        "facts": "项目方两份不同日期原始公告；同一发布机构，不是独立融资验证。",
+        "analysis": "项目可融资性与系统需求为条件性研判，不推算CATL实际订单或IRR。"
+      },
+      "material_exposure": [
+        {
+          "material": "DC电池舱与AC储能系统",
+          "mechanism": "规划容量通过实际设备规格、性能保障及并网要求形成系统需求。",
+          "boundary": "公告未披露具体化学体系或设备商；不得换算锂、石墨需求。",
+          "source_ids": [
+            "cip-la-alegria-financial-close-20261130",
+            "cip-la-esperanza-financial-close-20260806"
+          ]
+        }
+      ],
+      "decision_checkpoints": [
+        {
+          "signal": "光储项目融资与建设兑现能力",
+          "current_reading": "两项目分别披露融资关闭；La Alegría已开工，2028年为商运目标。",
+          "upgrade_when": "后续提款、实际工程和商业验收证据增强项目落地判断。",
+          "downgrade_when": "融资条件无法满足、工期延期或收入安排变化削弱兑现判断。",
+          "decision_use": "区分开发管道与可执行项目，评价合作与系统供应机会。",
+          "source_ids": [
+            "cip-la-alegria-financial-close-20261130",
+            "cip-la-esperanza-financial-close-20260806"
+          ]
+        },
+        {
+          "signal": "项目组合规模可比性",
+          "current_reading": "11月组合2315MWh与8月及11月两单项目披露相加2251MWh相差64MWh。",
+          "upgrade_when": "项目方以同一口径披露两项目最新容量与范围后增强可比性判断。",
+          "downgrade_when": "不同时间的容量口径继续无法对齐时削弱组合规模的可比性。",
+          "decision_use": "避免设备需求和项目管道重复计量。",
+          "source_ids": [
+            "cip-la-alegria-financial-close-20261130",
+            "cip-la-esperanza-financial-close-20260806"
+          ]
+        }
+      ]
+    },
     {
       "id": "germany-stadorf-bess-competitive-delivery",
       "title": "德国Stadorf储能进入建设：远景系统合作由项目管道向交付兑现推进",
@@ -3344,10 +3585,10 @@
     },
     {
       "id": "copper-price-foil-conversion-working-capital",
-      "title": "铜价反弹后回落：金属基价、加工费与定价窗口决定铜箔成本传导",
-      "thesis": "研判：11月30日铜现金参考价较27日回落1.09%，仍高于24日。五个交易日不构成持续降价或短缺证据；实际采购还取决于加工费、规格与合同窗口。",
-      "why_now": "11月30日Cochilco日报恢复可读，铜12,177美元/吨；铝与镍同日参考价也回落。",
-      "as_of": "2026-12-01",
+      "title": "铜价再次反弹、交易所库存继续增加：基价与加工费共同决定铜箔成本",
+      "thesis": "研判：12月1日LME铜现金参考价回升至12,292美元/吨，仍高于11月24日；LME开盘库存同步增加，六个交易日不足以确定趋势或短缺。实际采购还取决于加工费、规格与合同窗口。",
+      "why_now": "12月1日Cochilco日报显示铜镍上涨、铝回落；南美FOB碳酸锂明确更新观察日期但数值不变。",
+      "as_of": "2026-12-02",
       "categories": [
         "原材料",
         "供需平衡"
@@ -3381,7 +3622,8 @@
         "jiayuan-copper-foil-pricing-20260421",
         "cochilco-metals-daily-20261126",
         "cochilco-metals-daily-20261127",
-        "cochilco-metals-daily-20261130"
+        "cochilco-metals-daily-20261130",
+        "cochilco-metals-daily-20261201"
       ],
       "facts": [
         {
@@ -3424,6 +3666,13 @@
           "source_ids": [
             "cochilco-daily-20261130",
             "cochilco-daily-20261127"
+          ]
+        },
+        {
+          "text": "12月1日铜12292、铝2905、镍16030美元/吨，较11月30日分别+0.94%、−0.82%、+1.97%；LME铜开盘库存352275吨，增加6100吨。南美FOB碳酸锂14.95美元/公斤，观察日期12月1日。",
+          "source_ids": [
+            "cochilco-daily-20261201",
+            "cochilco-daily-20261130"
           ]
         }
       ],
@@ -3478,6 +3727,14 @@
           "stage": "实际报价观察",
           "source_ids": [
             "cochilco-daily-20261130"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "event": "铜现金参考价回升至12292美元/吨，LME开盘库存增加",
+          "stage": "日度观察；不是全球供需证明",
+          "source_ids": [
+            "cochilco-daily-20261201"
           ]
         }
       ],
@@ -3571,7 +3828,8 @@
             "cochilco-daily-20261125",
             "cochilco-daily-20261126",
             "cochilco-daily-20261127",
-            "cochilco-daily-20261130"
+            "cochilco-daily-20261130",
+            "cochilco-daily-20261201"
           ]
         },
         {
@@ -3603,7 +3861,8 @@
         "jiayuan-annual-2025",
         "cochilco-daily-20261126",
         "cochilco-daily-20261127",
-        "cochilco-daily-20261130"
+        "cochilco-daily-20261130",
+        "cochilco-daily-20261201"
       ],
       "claimconfidence": {
         "facts": "高：政府公开价格汇编与上市公司原始年报；价格保留真实观察日",
@@ -3612,7 +3871,7 @@
       "decision_checkpoints": [
         {
           "signal": "金属降价传到合格铜箔采购成本",
-          "current_reading": "11月30日12,177美元/吨，较27日回落1.09%，仍高于24日12,035。短期持续降价未获证据，采购降本仍需加工费与合同窗口支持。",
+          "current_reading": "12月1日12,292美元/吨，较11月30日上涨0.94%，仍高于11月24日；持续降价判断无支持，库存上升不直接证明全球供给过剩。",
           "upgrade_when": "金属基价持续下降，且实际适用品种的加工费与合同定价窗口支持降价传导。",
           "downgrade_when": "加工费、产品结构、定价时差或认证要求抵消金属降价时，削弱直接降本判断。",
           "decision_use": "分别观察金属基价、加工价值与采购时间窗口；采购端结论还需内部合同。",
@@ -3622,7 +3881,8 @@
             "jiayuan-annual-2025",
             "cochilco-daily-20261126",
             "cochilco-daily-20261127",
-            "cochilco-daily-20261130"
+            "cochilco-daily-20261130",
+            "cochilco-daily-20261201"
           ]
         },
         {
@@ -3641,9 +3901,9 @@
       "id": "sodium-material-system-economics",
       "title": "钠电改变锂、石墨与铜箔需求，竞争力最终落在硬碳、合格制造和系统效率",
       "category": "钠电 / 材料替代 / 储能",
-      "thesis": "研判：钠电把部分资源风险转移到硬碳、专用材料与制造控制。CATL的材料投资应同时看被替代环节和新瓶颈；同口径项目全寿命成本与客户验收，比钠盐单价更能判断替代速度。 补充：美国Peak Energy融资与外贸区申请显示竞争者推进本地系统制造，但产能、提款、关税待遇和客户交付仍需分别核实。",
-      "why_now": "CATL已把工程化进展、储能产品平台和欧洲合作目标分别披露。接近此前公布的2026年底节点，应把观察从技术发布推进到合格供货、实际项目采用和应用条件。 11月24日的两份披露由本轮回溯补录，说明钠电竞争同时涉及资本与贸易制度，不是29日新事件。",
-      "as_of": "2026-11-29",
+      "thesis": "研判：钠电把部分资源风险转移到硬碳、专用材料与制造控制。CATL的材料投资应同时看被替代环节和新瓶颈；同口径项目全寿命成本与客户验收，比钠盐单价更能判断替代速度。 补充：美国Peak Energy融资与外贸区申请显示竞争者推进本地系统制造，但产能、提款、关税待遇和客户交付仍需分别核实。 三星SDI企业研发披露提示另一种无负极钠金属路线；若后续验证成立，硬碳并非所有钠体系的必要物料。",
+      "why_now": "CATL已把工程化进展、储能产品平台和欧洲合作目标分别披露。接近此前公布的2026年底节点，应把观察从技术发布推进到合格供货、实际项目采用和应用条件。 11月24日的两份披露由本轮回溯补录，说明钠电竞争同时涉及资本与贸易制度，不是29日新事件。 12月1日新增三星SDI公司披露；尚未取得论文全文，不扩大性能结论。",
+      "as_of": "2026-12-02",
       "categories": [
         "技术突破",
         "供需平衡",
@@ -3678,7 +3938,8 @@
         "catl-tener-sodium-launch-20260622",
         "catl-intilion-mou-20261027",
         "peak-sodium-series-b-20261124",
-        "peak-sodium-ftz-application-20261124"
+        "peak-sodium-ftz-application-20261124",
+        "samsung-sdi-anode-free-sodium-20261201"
       ],
       "facts": [
         {
@@ -3723,6 +3984,12 @@
           "text": "FTZ委员会11月24日公开萨克拉门托子区申请，11月17日立案，拟设9.44英亩，生产活动另行公告；意见截止2027年1月4日。申请不等于批准。",
           "source_ids": [
             "peak-ftz-application-20261124"
+          ]
+        },
+        {
+          "text": "三星SDI 12月1日公告称，含氟硅烷自组装界面层改善钠沉积，实验循环寿命较传统集流体约18倍；其称论文11月26日发表。本轮论文访问403，未独立核实样品测试条件。",
+          "source_ids": [
+            "sdi-sodium-metal-coating-20261201"
           ]
         }
       ],
@@ -3797,6 +4064,14 @@
             "peak-series-b-20261124",
             "peak-ftz-application-20261124"
           ]
+        },
+        {
+          "date": "2026-12-01",
+          "event": "三星SDI披露无负极钠金属电池表面涂层研究",
+          "stage": "企业研发披露；非商业量产",
+          "source_ids": [
+            "sdi-sodium-metal-coating-20261201"
+          ]
         }
       ],
       "material_exposure": [
@@ -3844,6 +4119,15 @@
             "tech-catl-tener-sodium-20260622",
             "tech-na-cost-nature-20250113"
           ]
+        },
+        {
+          "material": "无负极钠金属路线：集流体界面与硬碳",
+          "mechanism": "充电时钠在集流体沉积；若未来商业化，可能减少该路线预制负极活性材料需求，增加界面与电解质验证价值。",
+          "boundary": "不同于常规硬碳钠离子电芯；不能推算现有硬碳需求减量或宣称所有钠电采用相同集流体。",
+          "source_ids": [
+            "sdi-sodium-metal-coating-20261201",
+            "tech-na-cell-characterization-20250401"
+          ]
         }
       ],
       "effect_chain": [
@@ -3890,6 +4174,14 @@
             "peak-series-b-20261124",
             "peak-ftz-application-20261124",
             "peak-sacramento-factory-20260708"
+          ]
+        },
+        {
+          "step": "替代路线",
+          "text": "无负极钠金属设计在潜在体积质量收益与界面稳定性、制造一致性之间形成新权衡；公司实验相对寿命不能证明商业优势。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "sdi-sodium-metal-coating-20261201"
           ]
         }
       ],
@@ -3967,6 +4259,16 @@
             "peak-ftz-application-20261124",
             "peak-sacramento-factory-20260708"
           ]
+        },
+        {
+          "indicator": "无负极钠金属电芯同条件循环及规模制造",
+          "interpretation": "独立复核、寿命和良率需同时支持，不能从相对倍数推出商业循环次数。",
+          "observation_source": "Samsung SDI公告、公开可读论文及产品验证文件",
+          "frequency": "按论文与产品事件",
+          "decision_use": "比较硬碳和界面工程两种技术选项",
+          "source_ids": [
+            "sdi-sodium-metal-coating-20261201"
+          ]
         }
       ],
       "management_question": "我们要通过钠电解决的是锂资源风险、某类工况性能，还是项目全寿命成本？当前最限制商业化的环节是硬碳、合格制造、系统适配还是客户采用？",
@@ -3979,10 +4281,11 @@
         "peak-series-b-20261124",
         "peak-sacramento-factory-20260708",
         "peak-ftz-application-20261124",
-        "sacramento-peak-factory-20260708"
+        "sacramento-peak-factory-20260708",
+        "sdi-sodium-metal-coating-20261201"
       ],
       "claimconfidence": {
-        "facts": "高：CATL原始公告、开放原始论文；产品性能与里程碑分别保留企业披露和实验样品口径 Peak企业融资与工厂目标为企业披露，县政府与FTZ通知分别支持项目存在及申请阶段。",
+        "facts": "高：CATL原始公告、开放原始论文；产品性能与里程碑分别保留企业披露和实验样品口径 Peak企业融资与工厂目标为企业披露，县政府与FTZ通知分别支持项目存在及申请阶段。；三星SDI新数据仅为企业披露，未读论文全文，不计独立验证。",
         "analysis": "材料替换与商业化路径研判；不估计未披露成本、供应份额或实际订单转化率"
       },
       "decision_checkpoints": [
@@ -4020,6 +4323,17 @@
             "peak-ftz-application-20261124",
             "peak-sacramento-factory-20260708",
             "sacramento-peak-factory-20260708"
+          ]
+        },
+        {
+          "signal": "无负极钠金属路线商业替代能力",
+          "current_reading": "公司披露界面涂层实验相对寿命改善约18倍；论文原文未取得，没有量产或客户验收证据。",
+          "upgrade_when": "同工况完整测试与重复验证、规模制造及客户验收支持可用能量和寿命优势时增强判断。",
+          "downgrade_when": "实际制造难度、寿命、能量效率或成本不支持目标工况时削弱判断。",
+          "decision_use": "保留硬碳与界面材料两条观察路径，不以实验倍数推算材料采购替代。",
+          "source_ids": [
+            "sdi-sodium-metal-coating-20261201",
+            "tech-na-cell-characterization-20250401"
           ]
         }
       ]
