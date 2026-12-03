@@ -1,15 +1,15 @@
 {
   "meta": {
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "title": "CATL产业链决策洞察",
     "scope": "公开产业投资视角；把事实、工程阶段和经营研判分别标识",
     "method": "企业/政府原文与独立研究交叉检查；时间轴保留发生日、披露日、未来目标的区别；不编造内部采购、船货或投资敞口",
-    "insight_count": 20,
-    "source_count": 87,
-    "review_notes": "12月1日Cochilco四个新日期报价（铜、铝、镍、南美FOB锂）；三星SDI无负极钠金属电池为企业研发披露，论文未读取；回溯补录11月30日CIP墨西哥光储融资关闭及8月基线，组合容量口径有差异。钴实际出境、印尼新许可和海外负极新认证未获原始证据。",
-    "generated_at": "2026-12-02T08:49:04+08:00",
+    "insight_count": 21,
+    "source_count": 94,
+    "review_notes": "12月2日澳洲CIS第9轮公布约6.5GWh配套储能，仍须签CISA；补录12月1日BNEF年度价格调查（公开摘要，实际同比），更新12月2日铜铝镍三个同口径报价；锂仍为12月1日。钴、印尼镍、海外负极未取得足以改变实际交付判断的新原始证据。",
+    "generated_at": "2026-12-03T08:40:30+08:00",
     "editorial_note": "重点议题连接事实、时间线、材料节点、经营问题及判断更新条件；条件为研究规则，不表示已触发自动预警或掌握内部敞口。",
-    "decision_checkpoint_count": 46
+    "decision_checkpoint_count": 49
   },
   "sources": [
     {
@@ -878,9 +878,300 @@
       "type": "企业原始披露",
       "verified_at": "2026-12-02",
       "note": "同一机构不同项目与不同时间原始公告；不是独立机构复核。"
+    },
+    {
+      "id": "au-cis9-ministers-20261202",
+      "title": "CIS Tender 9 results",
+      "publisher": "Australian DCCEEW ministers",
+      "published_at": "2026-12-02",
+      "url": "https://minister.dcceew.gov.au/wilson/media-releases/joint-media-release-17-new-renewables-projects-power-25-million-homes",
+      "type": "政府原始公告",
+      "verified_at": "2026-12-03",
+      "note": "已读项目表，容量为选择阶段；不是实际装机。"
+    },
+    {
+      "id": "au-cis-closed-tenders-20261202",
+      "title": "Closed CIS tenders",
+      "publisher": "DCCEEW",
+      "published_at": "2026-12-02",
+      "url": "https://www.dcceew.gov.au/energy/renewable/capacity-investment-scheme/closed-cis-tenders",
+      "type": "政府原始页面",
+      "verified_at": "2026-12-03",
+      "note": "公开索引内容可读，直连失败；明确仍须签署CISA。"
+    },
+    {
+      "id": "edify-cis9-20261202",
+      "title": "Edify CIS support for Ronald’s Ridge and Callide",
+      "publisher": "Edify Energy",
+      "published_at": "2026-12-02",
+      "url": "https://edifyenergy.com/capacity-investment-scheme/edify-energy-secures-capacity-investment-scheme-support-for-ronalds-ridge-and-callide-projects-as-earlier-supported-projects-move-into-construction/",
+      "type": "企业原始披露",
+      "verified_at": "2026-12-03",
+      "note": "公开索引正文可读，直连失败；公司披露设计与阶段。"
+    },
+    {
+      "id": "edify-financial-close-20260813",
+      "title": "Ganymirra and Majors Creek financial close",
+      "publisher": "Edify Energy",
+      "published_at": "2026-08-13",
+      "url": "https://edifyenergy.com/renewable-energy/edify-secures-financial-close-on-ganymirra-and-majors-creek/",
+      "type": "企业原始披露",
+      "verified_at": "2026-12-03",
+      "note": "已读正文；早期项目阶段基线。"
+    },
+    {
+      "id": "bnef-battery-price-survey-20261201",
+      "title": "2026 Battery Price Survey public release",
+      "publisher": "BloombergNEF",
+      "published_at": "2026-12-01",
+      "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/",
+      "type": "专业研究原始摘要",
+      "verified_at": "2026-12-03",
+      "note": "只读公开新闻稿；完整付费报告未读取。"
+    },
+    {
+      "id": "bnef-battery-price-survey-20251209",
+      "title": "2025 Battery Price Survey public release",
+      "publisher": "BloombergNEF",
+      "published_at": "2025-12-09",
+      "url": "https://about.bnef.com/insights/clean-transport/lithium-ion-battery-pack-prices-fall-to-108-per-kilowatt-hour-despite-rising-metal-prices-bloombergnef/",
+      "type": "专业研究原始摘要",
+      "verified_at": "2026-12-03",
+      "note": "2025原始公布口径，非2026同比统一基期；完整报告未读取。"
+    },
+    {
+      "id": "cochilco-daily-20261202",
+      "title": "Cochilco La Rueda 2026-12-02",
+      "publisher": "Cochilco",
+      "published_at": "2026-12-02",
+      "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17120/rueda-02-12-2026.pdf",
+      "type": "政府价格汇编",
+      "verified_at": "2026-12-03",
+      "note": "已核对PDF文字和图像；锂观察日仍12月1日。"
     }
   ],
   "insights": [
+    {
+      "id": "battery-price-survey-market-segmentation-2026",
+      "title": "电池包年度价格反弹：储能需求与区域政策使价格和成本分化",
+      "category": "电池价格 / 储能 / 技术替代",
+      "thesis": "BNEF 12月1日调查显示2026年电池包实际同比上升5%，储能电池架上升23%；全球均价掩盖不同应用、地区及化学体系。产业投资应将系统收入、材料与制造成本、区域准入及价格分别评价。",
+      "why_now": "12月2日行业采集线索指向12月1日BNEF原始摘要，作为近期补录；12月2日澳洲CIS结果提供独立市场需求案例，不是全球价格上涨的因果证明。",
+      "as_of": "2026-12-03",
+      "categories": [
+        "原材料",
+        "供需平衡",
+        "竞争与合作"
+      ],
+      "tags": [
+        "BNEF",
+        "电池价格",
+        "储能",
+        "钠电",
+        "区域政策"
+      ],
+      "chain_routes": [
+        "lfp",
+        "nmc",
+        "ess",
+        "sodium"
+      ],
+      "chain_node_ids": [
+        "lfp",
+        "nmc",
+        "na_cell",
+        "hard_carbon",
+        "ess_dc",
+        "ess_ac",
+        "ev_pack"
+      ],
+      "related_event_ids": [
+        "bnef-battery-pack-price-survey-20261201",
+        "australia-cis9-hybrid-awards-20261202"
+      ],
+      "source_ids": [
+        "bnef-battery-price-survey-20261201",
+        "bnef-battery-price-survey-20251209",
+        "au-cis9-ministers-20261202"
+      ],
+      "facts": [
+        {
+          "text": "2026年调查的全球销量加权电池包均价117美元/kWh，实际同比+5%；储能电池架89美元/kWh、+23%。",
+          "source_ids": [
+            "bnef-battery-price-survey-20261201"
+          ]
+        },
+        {
+          "text": "同一调查中LFP包/电芯分别88/58美元/kWh；中国钠电电芯80美元/kWh。不同样本地区和配置，不能直接视为配对BOM。",
+          "source_ids": [
+            "bnef-battery-price-survey-20261201"
+          ]
+        },
+        {
+          "text": "中国、北美和欧洲电池包均价分别88、145、130美元/kWh；实际同比方向分别为+2%、+16%、−4%。",
+          "source_ids": [
+            "bnef-battery-price-survey-20261201"
+          ]
+        },
+        {
+          "text": "2025年原始公告为108美元/kWh；2026年报告采用实际同比，不能以117/108−1替代其5%同比。完整调价方法及样本未读取。",
+          "source_ids": [
+            "bnef-battery-price-survey-20261201",
+            "bnef-battery-price-survey-20251209"
+          ]
+        },
+        {
+          "text": "澳大利亚12月2日CIS结果公布约6.5GWh配套储能，属于区域项目需求信号，非实际采购量。",
+          "source_ids": [
+            "au-cis9-ministers-20261202"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2025-12-09",
+          "event": "BNEF 2025年调查公布108美元/kWh及年度下降",
+          "stage": "历史发布口径",
+          "source_ids": [
+            "bnef-battery-price-survey-20251209"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "event": "2026年调查披露实际同比反弹及储能价格分化",
+          "stage": "年度研究公开摘要",
+          "source_ids": [
+            "bnef-battery-price-survey-20261201"
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "event": "澳大利亚公布CIS第9轮项目选择结果",
+          "stage": "独立区域需求信号",
+          "source_ids": [
+            "au-cis9-ministers-20261202"
+          ]
+        }
+      ],
+      "effect_chain": [
+        {
+          "step": "需求与供应",
+          "text": "BNEF将部分LFP电芯供应紧张与储能需求及材料成本联系起来；澳洲项目选择是区域需求例证。",
+          "kind": "研究披露及条件性研判",
+          "source_ids": [
+            "bnef-battery-price-survey-20261201",
+            "au-cis9-ministers-20261202"
+          ]
+        },
+        {
+          "step": "价格分层",
+          "text": "地域贸易成本、本地化、应用及化学体系不同，形成不同市场价格；不能用全球均价定单个项目。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "bnef-battery-price-survey-20261201",
+            "bnef-battery-price-survey-20251209"
+          ]
+        },
+        {
+          "step": "投资价值",
+          "text": "若储能需求与可交付产品紧张持续，合格制造和交付能力可能具备价值；若竞争加剧或成本上升，售价上涨未必形成利润。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "bnef-battery-price-survey-20261201",
+            "bnef-battery-price-survey-20251209",
+            "au-cis9-ministers-20261202"
+          ]
+        }
+      ],
+      "catl_relevance": [
+        {
+          "dimension": "成本与市场",
+          "point": "分别比较电芯、包、储能架及AC系统报价；用地区和应用匹配采购与竞争数据。"
+        },
+        {
+          "dimension": "技术",
+          "point": "钠电价格已进入公开调查，但当前样本不支持其全面低于LFP；应按性能、寿命与系统工况比较。"
+        },
+        {
+          "dimension": "资本",
+          "point": "把价格回升与供应紧张、实际产能利用率、合同传导和现金流分别验证，不从行业均价推算CATL利润。"
+        }
+      ],
+      "counterpoint": "年度调查是样本均价，完整方法和合同未公开；实际同比不宜跨版本原始名义数值计算。钠电中国电芯与全球LFP样本非严格同地区同规格；储能架不等于完整BESS交付价。",
+      "watch_signals": [
+        {
+          "indicator": "储能电池架与分应用价格的后续同口径调查",
+          "interpretation": "若需求持续而供给扩张不足，价格压力可能维持；须区分成本与价格。",
+          "observation_source": "BNEF公开年度调查摘要和正式项目披露",
+          "frequency": "年度及重大项目披露",
+          "decision_use": "按应用和地区评估供给及系统竞争。",
+          "source_ids": [
+            "bnef-battery-price-survey-20261201",
+            "bnef-battery-price-survey-20251209",
+            "au-cis9-ministers-20261202"
+          ]
+        },
+        {
+          "indicator": "同区域同规格钠电与LFP电芯价格和合格交付",
+          "interpretation": "验证钠电成本竞争力，不把不同地域调查样本作为直接采购报价。",
+          "observation_source": "BNEF公开调查与制造商原始披露",
+          "frequency": "季度跟踪企业公告；年度调查",
+          "decision_use": "判断技术替代的经济性及材料投资价值。",
+          "source_ids": [
+            "bnef-battery-price-survey-20261201"
+          ]
+        }
+      ],
+      "management_question": "是否按地区、应用、化学体系和交付边界建立可比较价格基准，并将材料成本、加工费、售价、实际交付与现金周转分别评价？",
+      "claimconfidence": {
+        "facts": "高：BNEF公开研究摘要及澳洲政府原始公告；完整商业报告和样本未读取。",
+        "analysis": "条件性产业判断，不代表CATL报价、毛利、订单或已知采购关系。"
+      },
+      "material_exposure": [
+        {
+          "material": "LFP与钠电电芯",
+          "mechanism": "储能需求可能影响LFP供应与价格；钠电替代需验证硬碳、钠盐与系统经济性。",
+          "boundary": "调查非同地区同规格配对；不从价格计算材料用量。",
+          "source_ids": [
+            "bnef-battery-price-survey-20261201",
+            "au-cis9-ministers-20261202"
+          ]
+        },
+        {
+          "material": "储能电池架与系统",
+          "mechanism": "电池架价格可能影响系统成本，但PCS、EMS、工程、服务和合同条件另计。",
+          "boundary": "电池架不是AC侧完整项目价格。",
+          "source_ids": [
+            "bnef-battery-price-survey-20261201",
+            "bnef-battery-price-survey-20251209"
+          ]
+        }
+      ],
+      "decision_checkpoints": [
+        {
+          "signal": "储能电池价格上行压力持续性",
+          "current_reading": "BNEF年度储能架均价89美元/kWh，实际同比+23%；区域CIS项目入选提供需求线索。",
+          "upgrade_when": "同口径后续价格持续上升、合格供给紧张且需求转为实际采购，增强上行判断。",
+          "downgrade_when": "有效供给扩张、材料成本下降或需求转弱导致同口径价格回落，削弱判断。",
+          "decision_use": "分别研究产能利用、材料成本和采购合同传导。",
+          "source_ids": [
+            "bnef-battery-price-survey-20261201",
+            "bnef-battery-price-survey-20251209",
+            "au-cis9-ministers-20261202"
+          ]
+        },
+        {
+          "signal": "钠电相对LFP商业价格竞争力",
+          "current_reading": "调查首次披露中国钠电电芯80美元/kWh；LFP电芯均价58美元/kWh，样本地区与规格未配对。",
+          "upgrade_when": "同地区同工况、同质量责任的合格钠电交付成本接近或低于LFP，且订单持续，增强竞争力判断。",
+          "downgrade_when": "同口径成本差距扩大或寿命与交付不达标，削弱竞争力判断。",
+          "decision_use": "筛选需进一步验证的钠电材料和系统工艺。",
+          "source_ids": [
+            "bnef-battery-price-survey-20261201"
+          ]
+        }
+      ]
+    },
     {
       "id": "mexico-hybrid-storage-project-bankability",
       "title": "墨西哥光储项目融资关闭：长期购电合同与资本配置把开发管道推向建设",
@@ -2855,9 +3146,9 @@
     },
     {
       "id": "australia-storage-fid-dispatch-economics",
-      "title": "澳洲储能投资加速，但储能本身也会改变电价：大储项目和户储渠道应分开估值",
-      "thesis": "研判：CER新报告同时确认大储FID规模扩张和家用电池安装需求；AEMO早期运营统计显示储能参与率上升可压低晚峰价格。对产业投资而言，设备需求与电站收入不是同一变量，需将订单兑现、时段收益、系统责任和渠道经济性拆开。",
-      "why_now": "11月26日CER首次在该季度报告中展示大储项目进度追踪，并上调全年家用电池预测；为观察市场阶段、需求和调度反馈提供可用官方数据。",
+      "title": "澳洲储能：CIS新增6.5GWh项目管道，FID、订单与电网收益须分别评估",
+      "thesis": "条件性研判：CIS第9轮选择约6.5GWh配套储能，增加可追踪的项目管道；早期FID与投运仍属于不同阶段。储能渗透率及合同结构会改变项目收益，不从入选容量推算设备订单。",
+      "why_now": "12月2日政府公布CIS第9轮名单；Edify两个光储项目各800MWh，提供具体开发商及系统设计线索。此前CER与AEMO的FID及运行基线继续有效。",
       "timeline": [
         {
           "date": "2026-10-23",
@@ -2881,6 +3172,15 @@
           "stage": "新报告披露",
           "source_ids": [
             "cer-qcmr-q3-20261126"
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "event": "第9轮CIS公布入选项目，其中七个光储项目约6.5GWh",
+          "stage": "入选；仍须签署CISA",
+          "source_ids": [
+            "au-cis9-ministers-20261202",
+            "au-cis-closed-tenders-20261202"
           ]
         }
       ],
@@ -2907,6 +3207,27 @@
           "text": "CEC报告H1已投运大型电池2.3GW/7.1GWh，属于不同阶段统计，不应与CER FID直接相加。",
           "source_ids": [
             "cec-h1-storage-20261026"
+          ]
+        },
+        {
+          "text": "政府12月2日公告选出17个项目、5.4GW新能源发电；七个配套储能项目表列6514MWh（约6.5GWh）。选择阶段仍须签署CISA。",
+          "source_ids": [
+            "au-cis9-ministers-20261202",
+            "au-cis-closed-tenders-20261202"
+          ]
+        },
+        {
+          "text": "Edify Callide及Ronald’s Ridge合计1600MWh；公司公开索引正文描述400MW储能、480MWp光伏、反向DC耦合和构网逆变器。政府表列光伏注册容量合计400MW，不能与MWp混同。",
+          "source_ids": [
+            "au-cis9-ministers-20261202",
+            "edify-cis9-20261202"
+          ]
+        },
+        {
+          "text": "Edify 8月13日公告Ganymirra与Majors Creek 1200MWh融资关闭，早期项目与本轮入选项目不同；开发商相同不代表设备供应商相同。",
+          "source_ids": [
+            "edify-financial-close-20260813",
+            "edify-cis9-20261202"
           ]
         }
       ],
@@ -2946,6 +3267,17 @@
             "cer-qcmr-q3-20261126",
             "aemo-qed-q3-20261023"
           ]
+        },
+        {
+          "step": "项目转化",
+          "text": "收入支持可改善项目可融资性；随后需签约、资本落实、系统采购、施工及验收。反向DC耦合与构网要求可能增加工程集成价值。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "au-cis9-ministers-20261202",
+            "au-cis-closed-tenders-20261202",
+            "edify-cis9-20261202",
+            "edify-financial-close-20260813"
+          ]
         }
       ],
       "catl_relevance": [
@@ -2962,7 +3294,7 @@
           "point": "项目股权投资需要现金流与合同收益证据；电芯或系统供货则需按验收、担保与收款责任评价。"
         }
       ],
-      "counterpoint": "批发均价下降并不等于每个电站套利收入下降；区域、小时级价差、辅助服务、容量或其他合同收入可不同。未披露电池化学配方、供应商及项目现金流，不推算CATL份额、利润或锂盐吨数。",
+      "counterpoint": "批发均价下降并不等于每个电站套利收入下降；区域、小时级价差、辅助服务、容量或其他合同收入可不同。未披露电池化学配方、供应商及项目现金流，不推算CATL份额、利润或锂盐吨数。 CIS入选不等于新增FID；与此前CER统计或未来设备合同可能重叠，不加总。",
       "watch_signals": [
         {
           "indicator": "已FID项目的系统采购、施工及投运节点",
@@ -2994,13 +3326,30 @@
           "source_ids": [
             "cer-qcmr-q3-20261126"
           ]
+        },
+        {
+          "indicator": "CIS第9轮项目CISA、FID及设备采购",
+          "interpretation": "验证政策入选转化为可执行合同及设备需求，而非重复累计规模。",
+          "observation_source": "DCCEEW及Edify等开发商公告",
+          "frequency": "按月及项目里程碑",
+          "decision_use": "按成熟度筛选合作和交付入口。",
+          "source_ids": [
+            "au-cis9-ministers-20261202",
+            "au-cis-closed-tenders-20261202",
+            "edify-cis9-20261202",
+            "edify-financial-close-20260813"
+          ]
         }
       ],
       "management_question": "澳洲大储的20GWh FID与户储获批量分别对应何种可追踪采购入口？在电池参与调度改变收益曲线时，系统方案及投资收益模型是否采用实际分时价格和合同边界？",
       "source_ids": [
         "cer-qcmr-q3-20261126",
         "aemo-qed-q3-20261023",
-        "cec-h1-storage-20261026"
+        "cec-h1-storage-20261026",
+        "au-cis9-ministers-20261202",
+        "au-cis-closed-tenders-20261202",
+        "edify-cis9-20261202",
+        "edify-financial-close-20260813"
       ],
       "claimconfidence": {
         "facts": "高：CER监管报告网页摘要、AEMO运行披露及CEC行业协会投运统计；不同阶段不相加。",
@@ -3028,9 +3377,10 @@
         "mine_ci_users"
       ],
       "related_event_ids": [
-        "australia-cer-storage-pipeline-20261126"
+        "australia-cer-storage-pipeline-20261126",
+        "australia-cis9-hybrid-awards-20261202"
       ],
-      "as_of": "2026-11-27",
+      "as_of": "2026-12-03",
       "material_exposure": [
         {
           "material": "储能电芯 / 直流舱",
@@ -3072,6 +3422,19 @@
           "source_ids": [
             "aemo-qed-q3-20261023",
             "cer-qcmr-q3-20261126"
+          ]
+        },
+        {
+          "signal": "CIS第9轮入选项目转化为可执行设备需求的确定性",
+          "current_reading": "政府选择约6.5GWh，Edify两个项目合计1.6GWh；仍需签CISA，未取得本轮采购合同。",
+          "upgrade_when": "取得正式CISA、FID及具有约束力的采购和交付里程碑，增强兑现判断。",
+          "downgrade_when": "签约未完成、融资推迟、项目取消或缩量，削弱兑现判断。",
+          "decision_use": "以项目ID分阶段管理市场机会，不把入选容量当订单。",
+          "source_ids": [
+            "au-cis9-ministers-20261202",
+            "au-cis-closed-tenders-20261202",
+            "edify-cis9-20261202",
+            "edify-financial-close-20260813"
           ]
         }
       ]
@@ -3585,10 +3948,10 @@
     },
     {
       "id": "copper-price-foil-conversion-working-capital",
-      "title": "铜价再次反弹、交易所库存继续增加：基价与加工费共同决定铜箔成本",
-      "thesis": "研判：12月1日LME铜现金参考价回升至12,292美元/吨，仍高于11月24日；LME开盘库存同步增加，六个交易日不足以确定趋势或短缺。实际采购还取决于加工费、规格与合同窗口。",
-      "why_now": "12月1日Cochilco日报显示铜镍上涨、铝回落；南美FOB碳酸锂明确更新观察日期但数值不变。",
-      "as_of": "2026-12-02",
+      "title": "铜价微升、镍回落：同口径基价与加工费共同决定成本",
+      "thesis": "研判：12月2日铜现金参考价12296.5美元/吨，较12月1日微升0.04%，仍高于11月24日；LME开盘库存352375吨。价格与库存变化不足以证明长期缺口，实际采购仍取决于加工费、规格与合同窗口。",
+      "why_now": "12月2日Cochilco日报新增铜铝镍三项日度观察；锂报价仍为12月1日。",
+      "as_of": "2026-12-03",
       "categories": [
         "原材料",
         "供需平衡"
@@ -3623,7 +3986,8 @@
         "cochilco-metals-daily-20261126",
         "cochilco-metals-daily-20261127",
         "cochilco-metals-daily-20261130",
-        "cochilco-metals-daily-20261201"
+        "cochilco-metals-daily-20261201",
+        "cochilco-metals-daily-20261202"
       ],
       "facts": [
         {
@@ -3673,6 +4037,13 @@
           "source_ids": [
             "cochilco-daily-20261201",
             "cochilco-daily-20261130"
+          ]
+        },
+        {
+          "text": "12月2日铜12296.5、铝2961、镍15650美元/吨；同口径实值较12月1日分别+0.04%、+1.93%、−2.37%。LME铜开盘库存352375吨，较前日增加100吨。锂观察仍12月1日。",
+          "source_ids": [
+            "cochilco-daily-20261202",
+            "cochilco-daily-20261201"
           ]
         }
       ],
@@ -3735,6 +4106,14 @@
           "stage": "日度观察；不是全球供需证明",
           "source_ids": [
             "cochilco-daily-20261201"
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "event": "铜微升至12296.5美元/吨，铝上涨、镍回落",
+          "stage": "日度观察",
+          "source_ids": [
+            "cochilco-daily-20261202"
           ]
         }
       ],
@@ -3829,7 +4208,8 @@
             "cochilco-daily-20261126",
             "cochilco-daily-20261127",
             "cochilco-daily-20261130",
-            "cochilco-daily-20261201"
+            "cochilco-daily-20261201",
+            "cochilco-daily-20261202"
           ]
         },
         {
@@ -3862,7 +4242,8 @@
         "cochilco-daily-20261126",
         "cochilco-daily-20261127",
         "cochilco-daily-20261130",
-        "cochilco-daily-20261201"
+        "cochilco-daily-20261201",
+        "cochilco-daily-20261202"
       ],
       "claimconfidence": {
         "facts": "高：政府公开价格汇编与上市公司原始年报；价格保留真实观察日",
@@ -3871,7 +4252,7 @@
       "decision_checkpoints": [
         {
           "signal": "金属降价传到合格铜箔采购成本",
-          "current_reading": "12月1日12,292美元/吨，较11月30日上涨0.94%，仍高于11月24日；持续降价判断无支持，库存上升不直接证明全球供给过剩。",
+          "current_reading": "12月2日铜12296.5美元/吨，较前日微升0.04%，高于11月24日；持续降价依据不足。库存增加不证明全球供给过剩。",
           "upgrade_when": "金属基价持续下降，且实际适用品种的加工费与合同定价窗口支持降价传导。",
           "downgrade_when": "加工费、产品结构、定价时差或认证要求抵消金属降价时，削弱直接降本判断。",
           "decision_use": "分别观察金属基价、加工价值与采购时间窗口；采购端结论还需内部合同。",
@@ -3882,7 +4263,8 @@
             "cochilco-daily-20261126",
             "cochilco-daily-20261127",
             "cochilco-daily-20261130",
-            "cochilco-daily-20261201"
+            "cochilco-daily-20261201",
+            "cochilco-daily-20261202"
           ]
         },
         {
