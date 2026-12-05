@@ -1,136 +1,183 @@
 {
   "meta": {
-    "as_of": "2026-12-04",
-    "generated_at": "2026-12-04T08:21:11+08:00",
+    "as_of": "2026-12-05",
+    "generated_at": "2026-12-05T08:46:54+08:00",
     "scope": "面向宁德时代产业投资视角的公开产业观察样本；不代表宁德时代内部口径、实际投资清单或已知业务敞口。",
     "mode": "原始证据核验与产业链因果研究",
-    "update_note": "12月3日巴西MME/EPE后续披露首轮A类储能招标约2173MW可用功率及本地化要求，B类仍待12月4日举行；补录12月1日Factorial联合开发协议为公司事实（不是新订单），新增12月3日铜铝镍三项观察。钴、印尼镍与海外负极未取得足以改变原判断的新证据。",
+    "update_note": "12月4日巴西B类临时招标结果824.244MW、24项均列LFP，两轮合计约2997MW；资格审核及正式合同尚未完成。更新铜铝镍12月4日三个报价，锂观察仍为12月1日。既有钴、镍、负极未获得足以改变判断的新增原始证据。",
     "research_audit": {
-      "window": "北京时间12月3日08:21至12月4日08:21；实际发生及披露时间分别保留，价格文件无时刻不保证严格24小时。",
-      "focus": "巴西储能招标、本地化准入、原料价格及既有材料议题",
+      "window": "北京时间12月4日08:46至12月5日08:46；A类资格说明为窗口前披露的阶段背景，价格文件未标具体发布时刻。",
+      "focus": "巴西B类招标及资格审核、金属价格、钴镍负极重点后续",
       "checked_sources": [
         {
-          "name": "ANEEL：首轮储能容量招标结果",
-          "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/leilao-de-sistemas-de-armazenamento-negocia-mais-de-2-17-mil-mw-em-baterias-para-reforcar-o-abastecimento-de-energia-no-brasil",
+          "name": "ANEEL：B类储能招标结果及后续资格审核",
+          "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/leilao-de-baterias-realizado-hoje-contrata-824-mw-em-baterias-e-preve-r-5-51-bilhoes-em-investimentos",
           "status": "成功",
-          "note": "已读正文；当地20:57，公开结果；不代表投运。"
+          "note": "当地12月4日16:03公布；两轮均为临时结果，须资格审核、正式确认及合同签署。"
         },
         {
-          "name": "MME：巴西首轮电池储能招标与本地产业投资",
-          "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/primeiro-leilao-de-baterias-do-brasil-impulsiona-a-industria-nacional-com-r-14-9-bilhoes-em-investimentos",
+          "name": "CCEE：第二轮储能容量招标及两轮合计结果",
+          "url": "https://www.ccee.org.br/-/7-leilao-de-reserva-de-capacidade-contrata-824-mw-em-baterias-e-preve-r-5-51-bilhoes-em-investimentos",
           "status": "成功",
-          "note": "已读正文；当地12:42发布，北京时间12月3日23:42；是12月2日招标的后续披露，不重复计事件。"
+          "note": "当地15:06发布，17:08更新；与ANEEL同一招标，不重复计事件。"
         },
         {
-          "name": "EPE：巴西首轮储能招标及电网规划背景",
-          "url": "https://www.epe.gov.br/pt/imprensa/noticias/brasil-realiza-primeiro-leilao-de-armazenamento-de-energia-em-baterias-2026",
+          "name": "CCEE：B类项目逐项与汇总临时结果原表",
+          "url": "https://www.ccee.org.br/documents/80415/37727269/resumo_vendedor_7LRCAP.pdf/2e0bd307-e604-49c2-6eb9-19017d9f11cb",
           "status": "成功",
-          "note": "已读正文；2173MW为合同可用功率，规划预测不是已装机。"
+          "note": "核对两页原表图像，24项均列LFP；安装功率、注入功率、合同可用功率分列。含一项异常低报价，不解释其原因。"
         },
         {
-          "name": "ANEEL：12月2日及4日储能容量招标安排",
-          "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-realiza-leiloes-de-reserva-de-capacidade-para-armazenamento-de-energia-nos-dias-2-e-4-de-dezembro",
+          "name": "ANEEL：A类资格审核阶段及结果公布安排",
+          "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/nota-a-imprensa-leilao-de-reserva-de-capacidade-para-armazenamento-de-energia-do-dia-2-12",
           "status": "成功",
-          "note": "已读正文；A/B产品区别、15年合同期限和供电起始日。"
+          "note": "当地12月3日16:43公布，北京时间12月4日03:43；A类资格审核结果计划2027年3月8日公布。"
         },
         {
-          "name": "CCEE：首轮储能招标结果",
-          "url": "https://www.ccee.org.br/-/leilao-de-sistemas-de-armazenamento-negocia-mais-de-2-17-mil-mw-em-baterias-para-reforcar-o-abastecimento-de-energia-no-brasil",
+          "name": "Cochilco La Rueda 2026-12-04",
+          "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17140/rueda-04-12-2026.pdf",
           "status": "成功",
-          "note": "已读正文；与MME及ANEEL的公告为同一招标事件。"
-        },
-        {
-          "name": "Cochilco La Rueda 2026-12-03",
-          "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17124/rueda-03-12-2026.pdf",
-          "status": "成功",
-          "note": "已核对PDF文字及第一页图像；锂观察仍为12月1日。"
-        },
-        {
-          "name": "Factorial与未具名车企签署Solstice联合开发协议",
-          "url": "https://factorialenergy.com/press-releases/factorial-signs-joint-development-agreement-with-top-10-global-automaker-to-advance-solstice-all-solid-state-battery-technology/",
-          "status": "成功",
-          "note": "已读正文；是开发与验证协议，不是量产采购；450Wh/kg为设计潜力。"
+          "note": "核对PDF文字及第一页图像；铜、铝、镍为12月4日LME现金参考价，锂仍12月1日。"
         },
         {
           "name": "Cochilco日报索引",
           "url": "https://www.cochilco.cl/web/la-rueda-diaria/",
           "status": "成功",
-          "note": "12月3日报价PDF已链接。"
+          "note": "12月4日报价文件可读。"
         },
         {
-          "name": "Syrah公告",
+          "name": "Syrah新闻入口",
           "url": "https://www.syrahresources.com.au/news",
           "status": "成功",
-          "note": "最新可见11月29日，未取得新客户验收。"
+          "note": "可读，未取得足以改变客户认证判断的新原始证据。"
         },
         {
-          "name": "NOVONIX公告",
+          "name": "NOVONIX新闻入口",
           "url": "https://ir.novonixgroup.com/news-events/news-releases",
-          "status": "成功",
-          "note": "最新可见11月18日访谈，未取得新采购承诺。"
+          "status": "访问失败",
+          "note": "直连失败；不能确认无新披露。"
         },
         {
           "name": "Merdeka信息披露",
           "url": "https://merdekabattery.com/en/investor/announcements/information-disclosure",
           "status": "成功",
-          "note": "最新可见11月17日；未获得新增矿区许可及实产。"
+          "note": "入口可读；未取得新增许可或实产证据。"
         },
         {
-          "name": "ACP钴出口通知",
+          "name": "ACP钴出口旧公告",
           "url": "https://acp.cd/economie/la-rdc-suspend-la-commercialisation-du-cobalt-des-le-30-novembre-2026/",
           "status": "成功",
-          "note": "复核11月24日旧公告；未取得新恢复决定。"
+          "note": "旧公告可读；检索未取得新恢复决定，实际出境未知。"
         },
         {
-          "name": "EPE储能招标入口",
-          "url": "https://www.epe.gov.br/pt/leiloes-de-energia/leiloes/leilao-de-reserva-de-capacidade-na-forma-de-potencia-armazenamento-2026",
-          "status": "成功",
-          "note": "已读规划及技术文件索引，未读所有附件。"
-        },
-        {
-          "name": "pv magazine巴西招标线索",
-          "url": "https://www.pv-magazine.com/2026/12/03/brazils-first-battery-capacity-auction-awards-2-17-gw-at-53-58-discount/",
-          "status": "成功",
-          "note": "回官方核验；媒体披露的逐项目排名与收入调整未完成原表直连复核，不纳入结论。"
-        },
-        {
-          "name": "Group14 AIDC线索",
-          "url": "https://www.energy-storage.news/us-startup-group14-positions-silicon-carbon-composite-anodes-for-ai-data-centre-stationary-bess-applications/",
-          "status": "成功",
-          "note": "读到专业媒体，未完成新商业承诺原文核验，不纳入结论。"
-        },
-        {
-          "name": "CCEE招标汇总表",
-          "url": "https://leilaopublico.ccee.org.br/LRCAP/ResumoVendedor.aspx?q=YrUpM5RudAUlfRVreOncbA%3D%3D",
+          "name": "MME第二轮招标",
+          "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/com-alta-competitividade-leilao-de-baterias-contrata-3-gw-e-garante-r-20-bilhoes-em-investimentos/",
           "status": "部分可读",
-          "note": "公开索引提供临时结果的精确数值；直连失败。未将未复核的逐项目或收入数字作为结论。"
+          "note": "公开索引可读，直连失败；主结论采用ANEEL及CCEE。"
         },
         {
-          "name": "CCEE招标逐项目表",
-          "url": "https://leilaopublico.ccee.org.br/LRCAP/RelatorioFinal.aspx?q=YrUpM5RudAUlfRVreOncbA%3D%3D",
+          "name": "菲律宾ERC储能规则公告",
+          "url": "https://erc.gov.ph/Press-Singular/85420",
           "status": "部分可读",
-          "note": "索引仅部分项目记录，直连失败；未外推全部化学体系。"
+          "note": "公开索引可读，直连失败；12月1日披露，媒体12月4日报道。"
         },
         {
-          "name": "在线JSON",
-          "url": "https://shawnzuw.github.io/Global-Strategic-Intelligence/data/latest.json",
-          "status": "访问失败",
-          "note": "发布前直连失败。"
-        },
-        {
-          "name": "在线Dashboard",
-          "url": "https://shawnzuw.github.io/Global-Strategic-Intelligence/",
-          "status": "访问失败",
-          "note": "发布前直连失败。"
+          "name": "菲律宾ERC第41号决议",
+          "url": "https://www.erc.gov.ph/Files/Render/issuance/49866#page=4",
+          "status": "部分可读",
+          "note": "PDF解析文本可读，页面图像未取得，未完成核验，不纳入结论。"
         }
       ],
-      "social": "公开索引查询Benchmark X账号，未取得相关可读原帖；其他目录账号未查。",
-      "coverage": "未全量扫描136家。独立feed 2026-12-03T22:18:22Z，41/45成功，612累计线索，53首次发现；不等于新事实。",
-      "prices": "三个同口径日度新观察；锂报价保留12月1日。",
-      "limitations": "CCEE两张结果明细表公开索引部分可读、直连失败；未确认具体采购、BNDES实际项目认证或交付。Factorial只有企业原文，作为事实补录，不更新深度技术判断。"
+      "social": "公开索引检索Benchmark账号相关钴消息，未取得可读相关原帖；其他账号未检查。",
+      "coverage": "目录136家未全量检查；独立feed最近2026-12-04T11:40:17Z，40/45成功、619累计线索、14首次发现。",
+      "prices": "新增三个12月4日观察；保留12月1日锂价。",
+      "limitations": "菲律宾ERC规则公告直连与原件图像核验不完整，只保留研究线索。NOVONIX直连失败；没有实际采购、出境或库存证据。"
     }
   },
   "events": [
+    {
+      "id": "brazil-storage-auction-b-20261204",
+      "category": "贸易与政策",
+      "title": "巴西B类储能招标公布临时结果：824.244MW，24个LFP项目",
+      "summary": "12月4日B类无设备国籍限制的招标结束。CCEE原表列24个项目、13个中标者，合同可用功率824.244MW、安装功率1058.358MW、注入功率1001.407MW，技术均列LFP。预计投资55.1239亿BRL，平均中标报价738168.36 BRL/MW/年，较上限折扣53.28%。ANEEL两轮汇总约2997MW、93个项目、预计投资204.3亿BRL；均为临时结果，尚须资格审核及正式合同程序。",
+      "impact": "条件性研判：A/B规则使本地系统装配、测试及开放设备供应形成两类机会；B类LFP项目表支持按LFP及系统环节开展研究，但没有设备商、采购量或CATL订单证据。两轮报价差异不能单独归因于本地化。",
+      "action": "跟踪ANEEL资格审核、正式确认、保证金、许可和合同；A类资格结果计划2027年3月8日公布。比较系统全寿命成本、不同场址和区位参数，不将MW换算成电芯GWh。",
+      "entity": "ANEEL / CCEE / MME",
+      "country": "巴西",
+      "published_at": "2026-12-04",
+      "event_date": "2026-12-04",
+      "priority": "P0",
+      "evidence_level": "官方原文",
+      "source_name": "ANEEL / CCEE",
+      "source_url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/leilao-de-baterias-realizado-hoje-contrata-824-mw-em-baterias-e-preve-r-5-51-bilhoes-em-investimentos",
+      "verified_at": "2026-12-05T08:46:54+08:00",
+      "metrics": [
+        {
+          "label": "合同可用功率",
+          "value": 824.244,
+          "unit": "MW"
+        },
+        {
+          "label": "安装功率（临时结果）",
+          "value": 1058.358,
+          "unit": "MW"
+        },
+        {
+          "label": "注入功率（临时结果）",
+          "value": 1001.407,
+          "unit": "MW"
+        },
+        {
+          "label": "项目数",
+          "value": 24,
+          "unit": "个"
+        },
+        {
+          "label": "中标者",
+          "value": 13,
+          "unit": "个"
+        },
+        {
+          "label": "预计项目投资",
+          "value": 5.51239057,
+          "unit": "十亿BRL"
+        },
+        {
+          "label": "容量中标均价",
+          "value": 738168.36,
+          "unit": "BRL/MW/年"
+        },
+        {
+          "label": "较价格上限折扣",
+          "value": 53.28,
+          "unit": "%"
+        },
+        {
+          "label": "两轮合计可用功率（约）",
+          "value": 2997,
+          "unit": "MW"
+        },
+        {
+          "label": "两轮合计项目数",
+          "value": 93,
+          "unit": "个"
+        }
+      ],
+      "lat": null,
+      "lon": null,
+      "source_ids": [
+        "brazil-aneel-storage-b-20261204",
+        "brazil-ccee-storage-b-20261204",
+        "brazil-ccee-storage-b-table-20261204",
+        "brazil-aneel-qualification-20261203"
+      ],
+      "chain_node_ids": [
+        "lfp",
+        "ess_dc",
+        "ess_ac",
+        "grid_users"
+      ]
+    },
     {
       "id": "cochilco-metals-daily-20261203",
       "category": "原材料",
@@ -223,9 +270,9 @@
       "id": "brazil-storage-auction-a-20261202",
       "category": "贸易与政策",
       "title": "巴西首次储能容量招标：2173MW可用功率与本地化要求",
-      "summary": "12月2日举行A类招标，12月3日MME和EPE发布后续说明。69个项目、17家企业、9州，合同可用功率约2173MW，预计投资149.1亿巴西雷亚尔；平均中标报价81.703万雷亚尔/MW/年，较上限低53.58%。本地机电装配、测试、技术及工程团队参与须按BNDES/Finame认证要求落实。合同15年，计划2028年8月1日起供电；12月4日B类无设备国籍限制的招标仍待举行。",
+      "summary": "12月2日举行A类招标，12月3日MME和EPE发布后续说明。69个项目、17家企业、9州，合同可用功率约2173MW，预计投资149.1亿巴西雷亚尔；平均中标报价81.703万雷亚尔/MW/年，较上限低53.58%。本地机电装配、测试、技术及工程团队参与须按BNDES/Finame认证要求落实。合同15年，计划2028年8月1日起供电；该轮公布时B类尚未举行；12月4日B类结果另见独立事件。两轮均为临时结果，资格审核和正式合同仍待完成。",
       "impact": "条件性研判：同一市场内区分本地化准入与无设备国籍限制的项目池，有助评估本地系统装配、工程及认证合作的价值。容量报价非电芯采购价，MW非MWh，不能直接推算CATL份额。",
-      "action": "跟踪B类结果、两类规则的实际认证条件、后续合同确认、融资与设备采购，不将中标容量算作交付。",
+      "action": "跟踪A类资格审核（计划2027年3月8日公布）、认证、正式合同、融资及采购；B类结果另见12月4日事件。",
       "entity": "MME / ANEEL / CCEE / EPE",
       "country": "巴西",
       "published_at": "2026-12-03",
@@ -279,7 +326,9 @@
         "brazil-aneel-storage-award-20261202",
         "brazil-epe-storage-planning-20261203",
         "brazil-aneel-auction-rules-20261125",
-        "brazil-ccee-storage-result-20261202"
+        "brazil-ccee-storage-result-20261202",
+        "brazil-aneel-storage-b-20261204",
+        "brazil-aneel-qualification-20261203"
       ],
       "chain_node_ids": [
         "ess_dc",
@@ -2556,18 +2605,18 @@
   "prices": [
     {
       "material": "铜 · LME现货",
-      "value": 12276.5,
+      "value": 12106.5,
       "unit": "美元/吨",
-      "date": "2026-12-03",
-      "change_pct": -0.16,
-      "comparison_basis": "按12月2日与12月3日同口径LME现金参考价实值重算；非盘中行情。",
-      "source_name": "Cochilco La Rueda 2026-12-03",
-      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17124/rueda-03-12-2026.pdf",
-      "source_id": "cochilco-daily-20261203",
-      "source_doc_date": "2026-12-03",
-      "comparison_date": "2026-12-02",
+      "date": "2026-12-04",
+      "change_pct": -1.38,
+      "comparison_basis": "按12月3日与12月4日同口径LME现金参考价实值重算；非盘中行情。",
+      "source_name": "Cochilco La Rueda 2026-12-04",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17140/rueda-04-12-2026.pdf",
+      "source_id": "cochilco-daily-20261204",
+      "source_doc_date": "2026-12-04",
+      "comparison_date": "2026-12-03",
       "series_id": "copper-lme-cash",
-      "verified_at": "2026-12-04T08:21:11+08:00",
+      "verified_at": "2026-12-05T08:46:54+08:00",
       "market_basis": "LME现货金属铜；Cochilco公开汇编，非盘中行情。",
       "cost_transmission": "铜金属基价 → 铜箔基价；实际采购还叠加加工费、规格及定价窗口。材料厂营运资金和库存敞口可能与金属价格同向变化。",
       "related_insight_id": "copper-price-foil-conversion-working-capital",
@@ -2579,18 +2628,18 @@
     },
     {
       "material": "铝 · LME现货",
-      "value": 2910.5,
+      "value": 2997.5,
       "unit": "美元/吨",
-      "date": "2026-12-03",
-      "change_pct": -1.71,
-      "comparison_basis": "按12月2日与12月3日同口径LME现金参考价实值重算；非盘中行情。",
-      "source_name": "Cochilco La Rueda 2026-12-03",
-      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17124/rueda-03-12-2026.pdf",
-      "source_id": "cochilco-daily-20261203",
-      "source_doc_date": "2026-12-03",
-      "comparison_date": "2026-12-02",
+      "date": "2026-12-04",
+      "change_pct": 2.99,
+      "comparison_basis": "按12月3日与12月4日同口径LME现金参考价实值重算；非盘中行情。",
+      "source_name": "Cochilco La Rueda 2026-12-04",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17140/rueda-04-12-2026.pdf",
+      "source_id": "cochilco-daily-20261204",
+      "source_doc_date": "2026-12-04",
+      "comparison_date": "2026-12-03",
       "series_id": "aluminium-lme-cash",
-      "verified_at": "2026-12-04T08:21:11+08:00",
+      "verified_at": "2026-12-05T08:46:54+08:00",
       "market_basis": "LME现货金属铝；不能直接当作电池铝箔或结构件报价。",
       "cost_transmission": "铝金属基价 → 适用集流体、壳体与结构件成本；电池级质量、表面处理、加工费与采购周期决定实际传导。",
       "chain_route": "lfp",
@@ -2603,18 +2652,18 @@
     },
     {
       "material": "镍 · LME现货",
-      "value": 15625,
+      "value": 15430,
       "unit": "美元/吨",
-      "date": "2026-12-03",
-      "change_pct": -0.16,
-      "comparison_basis": "按12月2日与12月3日同口径LME现金参考价实值重算；非盘中行情。",
-      "source_name": "Cochilco La Rueda 2026-12-03",
-      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17124/rueda-03-12-2026.pdf",
-      "source_id": "cochilco-daily-20261203",
-      "source_doc_date": "2026-12-03",
-      "comparison_date": "2026-12-02",
+      "date": "2026-12-04",
+      "change_pct": -1.25,
+      "comparison_basis": "按12月3日与12月4日同口径LME现金参考价实值重算；非盘中行情。",
+      "source_name": "Cochilco La Rueda 2026-12-04",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17140/rueda-04-12-2026.pdf",
+      "source_id": "cochilco-daily-20261204",
+      "source_doc_date": "2026-12-04",
+      "comparison_date": "2026-12-03",
       "series_id": "nickel-lme-cash",
-      "verified_at": "2026-12-04T08:21:11+08:00",
+      "verified_at": "2026-12-05T08:46:54+08:00",
       "market_basis": "LME现货金属镍；与MHP、镍铁或电池级硫酸镍规格不同。",
       "cost_transmission": "镍市场变化需经中间品计价、杂质控制和硫酸盐转化传到三元前驱体；不能把金属镍报价直接作为NMC原料采购价。",
       "related_insight_id": "eu-indonesia-three-chains",
@@ -3173,20 +3222,20 @@
       "note": "11月17日发布的半月HMA为不同监管参考口径，不替换现有LME现金价；本次未查得新RKAB决定。"
     },
     {
-      "name": "Syrah公告",
+      "name": "Syrah新闻入口",
       "url": "https://www.syrahresources.com.au/news",
       "category": "定向研究核验",
       "status": "成功",
-      "last_checked": "2026-12-04T08:21:11+08:00",
-      "note": "最新可见11月29日，未取得新客户验收。"
+      "last_checked": "2026-12-05T08:46:54+08:00",
+      "note": "可读，未取得足以改变客户认证判断的新原始证据。"
     },
     {
-      "name": "NOVONIX公告",
+      "name": "NOVONIX新闻入口",
       "url": "https://ir.novonixgroup.com/news-events/news-releases",
       "category": "定向研究核验",
-      "status": "成功",
-      "last_checked": "2026-12-04T08:21:11+08:00",
-      "note": "最新可见11月18日访谈，未取得新采购承诺。"
+      "status": "访问失败",
+      "last_checked": "2026-12-05T08:46:54+08:00",
+      "note": "直连失败；不能确认无新披露。"
     },
     {
       "name": "Glencore",
@@ -3297,8 +3346,8 @@
       "url": "https://merdekabattery.com/en/investor/announcements/information-disclosure",
       "category": "定向研究核验",
       "status": "成功",
-      "last_checked": "2026-12-04T08:21:11+08:00",
-      "note": "最新可见11月17日；未获得新增矿区许可及实产。"
+      "last_checked": "2026-12-05T08:46:54+08:00",
+      "note": "入口可读；未取得新增许可或实产证据。"
     },
     {
       "name": "ESDM",
@@ -3455,8 +3504,8 @@
       "url": "https://www.cochilco.cl/web/la-rueda-diaria/",
       "category": "定向研究核验",
       "status": "成功",
-      "last_checked": "2026-12-04T08:21:11+08:00",
-      "note": "12月3日报价PDF已链接。"
+      "last_checked": "2026-12-05T08:46:54+08:00",
+      "note": "12月4日报价文件可读。"
     },
     {
       "name": "Reuters",
@@ -3792,6 +3841,128 @@
       "status": "访问失败",
       "last_checked": "2026-12-04T08:21:11+08:00",
       "note": "发布前直连失败。"
+    },
+    {
+      "id": "brazil-aneel-storage-b-20261204",
+      "title": "ANEEL：B类储能招标结果及后续资格审核",
+      "publisher": "ANEEL",
+      "published_at": "2026-12-04",
+      "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/leilao-de-baterias-realizado-hoje-contrata-824-mw-em-baterias-e-preve-r-5-51-bilhoes-em-investimentos",
+      "type": "官方原文",
+      "verified_at": "2026-12-05",
+      "note": "当地12月4日16:03公布；两轮均为临时结果，须资格审核、正式确认及合同签署。"
+    },
+    {
+      "id": "brazil-ccee-storage-b-20261204",
+      "title": "CCEE：第二轮储能容量招标及两轮合计结果",
+      "publisher": "CCEE",
+      "published_at": "2026-12-04",
+      "url": "https://www.ccee.org.br/-/7-leilao-de-reserva-de-capacidade-contrata-824-mw-em-baterias-e-preve-r-5-51-bilhoes-em-investimentos",
+      "type": "官方原文",
+      "verified_at": "2026-12-05",
+      "note": "当地15:06发布，17:08更新；与ANEEL同一招标，不重复计事件。"
+    },
+    {
+      "id": "brazil-ccee-storage-b-table-20261204",
+      "title": "CCEE：B类项目逐项与汇总临时结果原表",
+      "publisher": "CCEE",
+      "published_at": "2026-12-04",
+      "url": "https://www.ccee.org.br/documents/80415/37727269/resumo_vendedor_7LRCAP.pdf/2e0bd307-e604-49c2-6eb9-19017d9f11cb",
+      "type": "官方原文",
+      "verified_at": "2026-12-05",
+      "note": "核对两页原表图像，24项均列LFP；安装功率、注入功率、合同可用功率分列。含一项异常低报价，不解释其原因。"
+    },
+    {
+      "id": "brazil-aneel-qualification-20261203",
+      "title": "ANEEL：A类资格审核阶段及结果公布安排",
+      "publisher": "ANEEL",
+      "published_at": "2026-12-03",
+      "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/nota-a-imprensa-leilao-de-reserva-de-capacidade-para-armazenamento-de-energia-do-dia-2-12",
+      "type": "官方原文",
+      "verified_at": "2026-12-05",
+      "note": "当地12月3日16:43公布，北京时间12月4日03:43；A类资格审核结果计划2027年3月8日公布。"
+    },
+    {
+      "id": "cochilco-daily-20261204",
+      "title": "Cochilco La Rueda 2026-12-04",
+      "publisher": "Cochilco",
+      "published_at": "2026-12-04",
+      "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17140/rueda-04-12-2026.pdf",
+      "type": "政府价格汇编",
+      "verified_at": "2026-12-05",
+      "note": "核对PDF文字及第一页图像；铜、铝、镍为12月4日LME现金参考价，锂仍12月1日。"
+    },
+    {
+      "name": "ANEEL：B类储能招标结果及后续资格审核",
+      "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/leilao-de-baterias-realizado-hoje-contrata-824-mw-em-baterias-e-preve-r-5-51-bilhoes-em-investimentos",
+      "status": "成功",
+      "note": "当地12月4日16:03公布；两轮均为临时结果，须资格审核、正式确认及合同签署。",
+      "category": "定向研究核验",
+      "last_checked": "2026-12-05T08:46:54+08:00"
+    },
+    {
+      "name": "CCEE：第二轮储能容量招标及两轮合计结果",
+      "url": "https://www.ccee.org.br/-/7-leilao-de-reserva-de-capacidade-contrata-824-mw-em-baterias-e-preve-r-5-51-bilhoes-em-investimentos",
+      "status": "成功",
+      "note": "当地15:06发布，17:08更新；与ANEEL同一招标，不重复计事件。",
+      "category": "定向研究核验",
+      "last_checked": "2026-12-05T08:46:54+08:00"
+    },
+    {
+      "name": "CCEE：B类项目逐项与汇总临时结果原表",
+      "url": "https://www.ccee.org.br/documents/80415/37727269/resumo_vendedor_7LRCAP.pdf/2e0bd307-e604-49c2-6eb9-19017d9f11cb",
+      "status": "成功",
+      "note": "核对两页原表图像，24项均列LFP；安装功率、注入功率、合同可用功率分列。含一项异常低报价，不解释其原因。",
+      "category": "定向研究核验",
+      "last_checked": "2026-12-05T08:46:54+08:00"
+    },
+    {
+      "name": "ANEEL：A类资格审核阶段及结果公布安排",
+      "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/nota-a-imprensa-leilao-de-reserva-de-capacidade-para-armazenamento-de-energia-do-dia-2-12",
+      "status": "成功",
+      "note": "当地12月3日16:43公布，北京时间12月4日03:43；A类资格审核结果计划2027年3月8日公布。",
+      "category": "定向研究核验",
+      "last_checked": "2026-12-05T08:46:54+08:00"
+    },
+    {
+      "name": "Cochilco La Rueda 2026-12-04",
+      "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17140/rueda-04-12-2026.pdf",
+      "status": "成功",
+      "note": "核对PDF文字及第一页图像；铜、铝、镍为12月4日LME现金参考价，锂仍12月1日。",
+      "category": "定向研究核验",
+      "last_checked": "2026-12-05T08:46:54+08:00"
+    },
+    {
+      "name": "ACP钴出口旧公告",
+      "url": "https://acp.cd/economie/la-rdc-suspend-la-commercialisation-du-cobalt-des-le-30-novembre-2026/",
+      "status": "成功",
+      "note": "旧公告可读；检索未取得新恢复决定，实际出境未知。",
+      "category": "定向研究核验",
+      "last_checked": "2026-12-05T08:46:54+08:00"
+    },
+    {
+      "name": "MME第二轮招标",
+      "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/com-alta-competitividade-leilao-de-baterias-contrata-3-gw-e-garante-r-20-bilhoes-em-investimentos/",
+      "status": "部分可读",
+      "note": "公开索引可读，直连失败；主结论采用ANEEL及CCEE。",
+      "category": "定向研究核验",
+      "last_checked": "2026-12-05T08:46:54+08:00"
+    },
+    {
+      "name": "菲律宾ERC储能规则公告",
+      "url": "https://erc.gov.ph/Press-Singular/85420",
+      "status": "部分可读",
+      "note": "公开索引可读，直连失败；12月1日披露，媒体12月4日报道。",
+      "category": "定向研究核验",
+      "last_checked": "2026-12-05T08:46:54+08:00"
+    },
+    {
+      "name": "菲律宾ERC第41号决议",
+      "url": "https://www.erc.gov.ph/Files/Render/issuance/49866#page=4",
+      "status": "部分可读",
+      "note": "PDF解析文本可读，页面图像未取得，未完成核验，不纳入结论。",
+      "category": "定向研究核验",
+      "last_checked": "2026-12-05T08:46:54+08:00"
     }
   ],
   "price_history": [
@@ -4350,6 +4521,77 @@
       "comparison_date": "2026-12-02",
       "series_id": "nickel-lme-cash",
       "verified_at": "2026-12-04T08:21:11+08:00",
+      "market_basis": "LME现货金属镍；与MHP、镍铁或电池级硫酸镍规格不同。",
+      "cost_transmission": "镍市场变化需经中间品计价、杂质控制和硫酸盐转化传到三元前驱体；不能把金属镍报价直接作为NMC原料采购价。",
+      "related_insight_id": "eu-indonesia-three-chains",
+      "chain_route": "nmc",
+      "chain_node_ids": [
+        "ncm_salts",
+        "hpal",
+        "pcam"
+      ]
+    },
+    {
+      "material": "铜 · LME现货",
+      "value": 12106.5,
+      "unit": "美元/吨",
+      "date": "2026-12-04",
+      "change_pct": -1.38,
+      "comparison_basis": "按12月3日与12月4日同口径LME现金参考价实值重算；非盘中行情。",
+      "source_name": "Cochilco La Rueda 2026-12-04",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17140/rueda-04-12-2026.pdf",
+      "source_id": "cochilco-daily-20261204",
+      "source_doc_date": "2026-12-04",
+      "comparison_date": "2026-12-03",
+      "series_id": "copper-lme-cash",
+      "verified_at": "2026-12-05T08:46:54+08:00",
+      "market_basis": "LME现货金属铜；Cochilco公开汇编，非盘中行情。",
+      "cost_transmission": "铜金属基价 → 铜箔基价；实际采购还叠加加工费、规格及定价窗口。材料厂营运资金和库存敞口可能与金属价格同向变化。",
+      "related_insight_id": "copper-price-foil-conversion-working-capital",
+      "chain_route": "lfp",
+      "chain_node_ids": [
+        "collectors",
+        "cu_al_feed"
+      ]
+    },
+    {
+      "material": "铝 · LME现货",
+      "value": 2997.5,
+      "unit": "美元/吨",
+      "date": "2026-12-04",
+      "change_pct": 2.99,
+      "comparison_basis": "按12月3日与12月4日同口径LME现金参考价实值重算；非盘中行情。",
+      "source_name": "Cochilco La Rueda 2026-12-04",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17140/rueda-04-12-2026.pdf",
+      "source_id": "cochilco-daily-20261204",
+      "source_doc_date": "2026-12-04",
+      "comparison_date": "2026-12-03",
+      "series_id": "aluminium-lme-cash",
+      "verified_at": "2026-12-05T08:46:54+08:00",
+      "market_basis": "LME现货金属铝；不能直接当作电池铝箔或结构件报价。",
+      "cost_transmission": "铝金属基价 → 适用集流体、壳体与结构件成本；电池级质量、表面处理、加工费与采购周期决定实际传导。",
+      "chain_route": "lfp",
+      "chain_node_ids": [
+        "collectors",
+        "cu_al_feed",
+        "ev_pack"
+      ],
+      "related_insight_id": "copper-price-foil-conversion-working-capital"
+    },
+    {
+      "material": "镍 · LME现货",
+      "value": 15430,
+      "unit": "美元/吨",
+      "date": "2026-12-04",
+      "change_pct": -1.25,
+      "comparison_basis": "按12月3日与12月4日同口径LME现金参考价实值重算；非盘中行情。",
+      "source_name": "Cochilco La Rueda 2026-12-04",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17140/rueda-04-12-2026.pdf",
+      "source_id": "cochilco-daily-20261204",
+      "source_doc_date": "2026-12-04",
+      "comparison_date": "2026-12-03",
+      "series_id": "nickel-lme-cash",
+      "verified_at": "2026-12-05T08:46:54+08:00",
       "market_basis": "LME现货金属镍；与MHP、镍铁或电池级硫酸镍规格不同。",
       "cost_transmission": "镍市场变化需经中间品计价、杂质控制和硫酸盐转化传到三元前驱体；不能把金属镍报价直接作为NMC原料采购价。",
       "related_insight_id": "eu-indonesia-three-chains",

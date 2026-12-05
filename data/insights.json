@@ -1,13 +1,13 @@
 {
   "meta": {
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-05",
     "title": "CATL产业链决策洞察",
     "scope": "公开产业投资视角；把事实、工程阶段和经营研判分别标识",
     "method": "企业/政府原文与独立研究交叉检查；时间轴保留发生日、披露日、未来目标的区别；不编造内部采购、船货或投资敞口",
     "insight_count": 22,
-    "source_count": 101,
-    "review_notes": "12月3日巴西MME/EPE后续披露首轮A类储能招标约2173MW可用功率及本地化要求，B类仍待12月4日举行；补录12月1日Factorial联合开发协议为公司事实（不是新订单），新增12月3日铜铝镍三项观察。钴、印尼镍与海外负极未取得足以改变原判断的新证据。",
-    "generated_at": "2026-12-04T08:21:11+08:00",
+    "source_count": 106,
+    "review_notes": "12月4日巴西B类临时招标结果824.244MW、24项均列LFP，两轮合计约2997MW；资格审核及正式合同尚未完成。更新铜铝镍12月4日三个报价，锂观察仍为12月1日。既有钴、镍、负极未获得足以改变判断的新增原始证据。",
+    "generated_at": "2026-12-05T08:46:54+08:00",
     "editorial_note": "重点议题连接事实、时间线、材料节点、经营问题及判断更新条件；条件为研究规则，不表示已触发自动预警或掌握内部敞口。",
     "decision_checkpoint_count": 51
   },
@@ -1018,15 +1018,65 @@
       "type": "企业披露",
       "verified_at": "2026-12-04",
       "note": "已读正文；是开发与验证协议，不是量产采购；450Wh/kg为设计潜力。"
+    },
+    {
+      "id": "brazil-aneel-storage-b-20261204",
+      "title": "ANEEL：B类储能招标结果及后续资格审核",
+      "publisher": "ANEEL",
+      "published_at": "2026-12-04",
+      "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/leilao-de-baterias-realizado-hoje-contrata-824-mw-em-baterias-e-preve-r-5-51-bilhoes-em-investimentos",
+      "type": "官方原文",
+      "verified_at": "2026-12-05",
+      "note": "当地12月4日16:03公布；两轮均为临时结果，须资格审核、正式确认及合同签署。"
+    },
+    {
+      "id": "brazil-ccee-storage-b-20261204",
+      "title": "CCEE：第二轮储能容量招标及两轮合计结果",
+      "publisher": "CCEE",
+      "published_at": "2026-12-04",
+      "url": "https://www.ccee.org.br/-/7-leilao-de-reserva-de-capacidade-contrata-824-mw-em-baterias-e-preve-r-5-51-bilhoes-em-investimentos",
+      "type": "官方原文",
+      "verified_at": "2026-12-05",
+      "note": "当地15:06发布，17:08更新；与ANEEL同一招标，不重复计事件。"
+    },
+    {
+      "id": "brazil-ccee-storage-b-table-20261204",
+      "title": "CCEE：B类项目逐项与汇总临时结果原表",
+      "publisher": "CCEE",
+      "published_at": "2026-12-04",
+      "url": "https://www.ccee.org.br/documents/80415/37727269/resumo_vendedor_7LRCAP.pdf/2e0bd307-e604-49c2-6eb9-19017d9f11cb",
+      "type": "官方原文",
+      "verified_at": "2026-12-05",
+      "note": "核对两页原表图像，24项均列LFP；安装功率、注入功率、合同可用功率分列。含一项异常低报价，不解释其原因。"
+    },
+    {
+      "id": "brazil-aneel-qualification-20261203",
+      "title": "ANEEL：A类资格审核阶段及结果公布安排",
+      "publisher": "ANEEL",
+      "published_at": "2026-12-03",
+      "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/nota-a-imprensa-leilao-de-reserva-de-capacidade-para-armazenamento-de-energia-do-dia-2-12",
+      "type": "官方原文",
+      "verified_at": "2026-12-05",
+      "note": "当地12月3日16:43公布，北京时间12月4日03:43；A类资格审核结果计划2027年3月8日公布。"
+    },
+    {
+      "id": "cochilco-daily-20261204",
+      "title": "Cochilco La Rueda 2026-12-04",
+      "publisher": "Cochilco",
+      "published_at": "2026-12-04",
+      "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17140/rueda-04-12-2026.pdf",
+      "type": "政府价格汇编",
+      "verified_at": "2026-12-05",
+      "note": "核对PDF文字及第一页图像；铜、铝、镍为12月4日LME现金参考价，锂仍12月1日。"
     }
   ],
   "insights": [
     {
       "id": "brazil-storage-local-content-auction",
       "title": "巴西首次储能招标：容量市场与本地化准入双轨并行",
-      "thesis": "研判：12月2日A类首轮招标选出约2173MW合同可用功率，要求巴西装配、测试和当地工程能力；12月4日B类无设备国籍限制，形成对比观察窗口。产业投资的潜在价值在于本地系统交付、认证和开发合作，而不是仅依据中标功率推算电芯订单。",
-      "why_now": "12月3日MME与EPE披露首轮结果及规划背景；下一轮计划在12月4日10:00巴西当地时间（北京时间21:00）举行，当前没有结果。",
-      "as_of": "2026-12-04",
+      "thesis": "研判：巴西两轮储能容量招标临时结果合计约2997MW、93个项目，A类约2173MW有本地化要求，B类824.244MW无设备国籍限制且24个项目原表均列LFP。市场机会由长期容量采购、系统履约及准入共同决定；尚未完成资格审核或正式合同，不能视为已确定设备订单。",
+      "why_now": "12月4日B类招标结果公布，首次可对比同一市场的两类准入路径；ANEEL同时明确临时结果须资格审核、正式确认及合同程序。",
+      "as_of": "2026-12-05",
       "categories": [
         "贸易与政策",
         "竞争与合作",
@@ -1047,17 +1097,21 @@
       "chain_node_ids": [
         "ess_dc",
         "ess_ac",
-        "grid_users"
+        "grid_users",
+        "lfp"
       ],
       "related_event_ids": [
-        "brazil-storage-auction-a-20261202"
+        "brazil-storage-auction-a-20261202",
+        "brazil-storage-auction-b-20261204"
       ],
       "facts": [
         {
-          "text": "A类招标合同可用功率约2173MW，69个项目分布于9州、17家企业；预计投资149.1亿BRL。该数据为授予阶段，不是已投运装机。",
+          "text": "A类招标合同可用功率约2173MW，69个项目分布于9州、17家企业；预计投资149.1亿BRL。为临时中标结果，尚待资格审核和正式合同，不是已投运装机。",
           "source_ids": [
             "brazil-mme-storage-award-20261203",
-            "brazil-epe-storage-planning-20261203"
+            "brazil-epe-storage-planning-20261203",
+            "brazil-aneel-storage-b-20261204",
+            "brazil-aneel-qualification-20261203"
           ]
         },
         {
@@ -1080,6 +1134,30 @@
           "text": "EPE规划参考口径由PDE2034约700MW、PDE2035 6.6GW到PDE2036约7GW电池储能；不同规划版次的展望不是累计项目量。",
           "source_ids": [
             "brazil-epe-storage-planning-20261203"
+          ]
+        },
+        {
+          "text": "B类临时结果：24个项目、13个中标者、824.244MW合同可用功率、1058.358MW安装功率、1001.407MW注入功率；CCEE两页逐项表中24项技术均为LFP。两轮合计约2997MW、93项目、预计204.3亿BRL投资。",
+          "source_ids": [
+            "brazil-aneel-storage-b-20261204",
+            "brazil-ccee-storage-b-20261204",
+            "brazil-ccee-storage-b-table-20261204"
+          ]
+        },
+        {
+          "text": "B类容量中标均价738168.36 BRL/MW/年，较A类817030低约9.65%；各自较价格上限折扣53.28%与53.58%。价格上限、场址、区位参数及项目条件不同，不能归因于本地化成本；B类原表存在一项极低报价，未取得其原因。",
+          "source_ids": [
+            "brazil-aneel-storage-b-20261204",
+            "brazil-ccee-storage-b-20261204",
+            "brazil-ccee-storage-b-table-20261204",
+            "brazil-aneel-storage-award-20261202"
+          ]
+        },
+        {
+          "text": "两轮临时结果均须资格审核，之后正式确认、授予、履约保证、许可及合同签署。A类资格审核结果计划2027年3月8日公布。",
+          "source_ids": [
+            "brazil-aneel-storage-b-20261204",
+            "brazil-aneel-qualification-20261203"
           ]
         }
       ],
@@ -1113,11 +1191,20 @@
         },
         {
           "date": "2026-12-04",
-          "event": "B类计划招标，无设备国籍限制；本次核验时尚未举行。",
+          "event": "B类无设备国籍限制招标公布临时结果：824.244MW、24项目，原表均列LFP。",
+          "stage": "临时中标结果；资格审核未完成",
+          "source_ids": [
+            "brazil-aneel-storage-b-20261204",
+            "brazil-ccee-storage-b-20261204",
+            "brazil-ccee-storage-b-table-20261204"
+          ]
+        },
+        {
+          "date": "2027-03-08",
+          "event": "ANEEL计划公布A类资格审核结果；不是B类审核日期。",
           "stage": "未来安排",
           "source_ids": [
-            "brazil-aneel-auction-rules-20261125",
-            "brazil-mme-storage-award-20261203"
+            "brazil-aneel-qualification-20261203"
           ]
         },
         {
@@ -1166,6 +1253,16 @@
             "brazil-mme-storage-award-20261203",
             "brazil-aneel-auction-rules-20261125"
           ]
+        },
+        {
+          "step": "项目兑现与路线",
+          "text": "B类逐项目LFP标记支持将LFP正极与电池舱列为研究对象；只有资格确认、签署、融资和采购实际落实后，才增强设备需求兑现判断。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "brazil-aneel-storage-b-20261204",
+            "brazil-ccee-storage-b-table-20261204",
+            "brazil-aneel-qualification-20261203"
+          ]
         }
       ],
       "catl_relevance": [
@@ -1182,15 +1279,15 @@
           "point": "在容量收入约束下比较技术履约、系统寿命、工程及资本成本；需要实际合同及认证后才能做项目经济测算。"
         }
       ],
-      "counterpoint": "不同场址的并网、电气条件、项目资本成本、投标竞争与定位激励会改变价格，A/B结果也并非天然同质实验。未读到完整逐项目表，不能把合同可用MW换算为实际电芯MWh，亦不能确认CATL订单、份额或任何项目利润。",
+      "counterpoint": "两轮报价上限、场址条件、资本成本、竞争及区位参数不同，并非随机对照实验；原表平均报价并非实际固定收入的简单单位换算。B类LFP技术标记不代表实际电芯供应商、规格或采购数量，A类化学体系未全面核验。不得由MW换算GWh或据此推算CATL订单、IRR或份额。",
       "material_exposure": [
         {
-          "material": "LFP等电芯路线与DC电池舱",
-          "mechanism": "储能项目扩大可能形成合格电芯和DC系统需求，具体体系要看逐项目设备规格及供应商公告。",
-          "boundary": "现有官方汇总不证明全部项目为同一化学体系或CATL供货；不由MW推算GWh。",
+          "material": "LFP正极、电芯与DC电池舱",
+          "mechanism": "B类24个项目原表均列LFP，若项目完成正式合同、融资和建设，可形成LFP系统需求；A类配方另行核实。",
+          "boundary": "无实际设备商、BOM、MWh或CATL采购/供应合同证据；不由MW换算GWh。",
           "source_ids": [
-            "brazil-aneel-storage-award-20261202",
-            "brazil-epe-storage-planning-20261203"
+            "brazil-aneel-storage-b-20261204",
+            "brazil-ccee-storage-b-table-20261204"
           ]
         },
         {
@@ -1207,7 +1304,7 @@
       "watch_signals": [
         {
           "indicator": "A/B招标可用功率、容量价格、资格确认",
-          "interpretation": "两类项目按真实合同和规则分别比较；注意地点激励和报价/收入区别。",
+          "interpretation": "两轮临时结果已经公布，比较报价须控制价格上限、区位与场址；跟踪资格审核及正式合同。",
           "observation_source": "ANEEL、CCEE、MME正式结果与合同公告",
           "frequency": "招标当日及后续资格确认",
           "decision_use": "判断不同准入条件下项目管道和合作路径。",
@@ -1215,7 +1312,11 @@
             "brazil-aneel-storage-award-20261202",
             "brazil-mme-storage-award-20261203",
             "brazil-aneel-auction-rules-20261125",
-            "brazil-ccee-storage-result-20261202"
+            "brazil-ccee-storage-result-20261202",
+            "brazil-aneel-storage-b-20261204",
+            "brazil-ccee-storage-b-20261204",
+            "brazil-ccee-storage-b-table-20261204",
+            "brazil-aneel-qualification-20261203"
           ]
         },
         {
@@ -1248,36 +1349,46 @@
         "brazil-mme-storage-award-20261203",
         "brazil-epe-storage-planning-20261203",
         "brazil-aneel-auction-rules-20261125",
-        "brazil-ccee-storage-result-20261202"
+        "brazil-ccee-storage-result-20261202",
+        "brazil-aneel-storage-b-20261204",
+        "brazil-ccee-storage-b-20261204",
+        "brazil-ccee-storage-b-table-20261204",
+        "brazil-aneel-qualification-20261203"
       ],
       "claimconfidence": {
-        "facts": "高：已读MME、ANEEL、CCEE与EPE公开原文；同一招标多方披露不重复计事件。",
-        "analysis": "条件性产业研判；没有完整项目表及CATL实际合同，不推算电芯订单、IRR或份额。"
+        "facts": "高：ANEEL、CCEE正式公告及CCEE两页临时原表；同一招标不重复计事件，A类资格日期另有通知。",
+        "analysis": "条件性研判；不能由两个不同项目组合的报价差推断本地化因果成本，无CATL实际敞口。"
       },
       "decision_checkpoints": [
         {
           "signal": "巴西长期储能项目管道兑现机会",
-          "current_reading": "A类已公布约2173MW合同可用功率；B类仍为计划，供电起始日为2028年8月1日。",
-          "upgrade_when": "正式资格确认、合同生效、项目融资与建设进展证实可用功率对应真实需求；B类结果提供额外项目管道。",
+          "current_reading": "A/B两轮临时结果约2997MW，B类新增824.244MW；两轮尚待资格审核和正式签约，A类审核结果计划2027年3月8日公布。项目管道证据增强，实际订单判断不变。",
+          "upgrade_when": "正式资格确认、合同生效、项目融资与建设证实可用功率能够兑现；设备采购或交付原始公告进一步证明实际需求。",
           "downgrade_when": "资格取消、合同未签署、项目融资或并网受阻使计划容量不能兑现。",
           "decision_use": "决定项目开发合作的跟踪优先级，区分授予与实际交付。",
           "source_ids": [
             "brazil-aneel-storage-award-20261202",
             "brazil-epe-storage-planning-20261203",
             "brazil-aneel-auction-rules-20261125",
-            "brazil-ccee-storage-result-20261202"
+            "brazil-ccee-storage-result-20261202",
+            "brazil-aneel-storage-b-20261204",
+            "brazil-ccee-storage-b-20261204",
+            "brazil-ccee-storage-b-table-20261204",
+            "brazil-aneel-qualification-20261203"
           ]
         },
         {
           "signal": "本地系统工程与认证带来的市场准入价值",
-          "current_reading": "A类要求本地装配、测试及技术工程参与，并由BNDES/Finame认证验证；B类无设备国籍限制。",
+          "current_reading": "A类约2173MW有本地化要求，B类824.244MW无设备国籍限制。形成两个真实临时项目池，但报价差不能证明本地制造溢价或经济性。",
           "upgrade_when": "明确的正式认证规则和实际项目采购显示本地系统能力提高可进入项目范围并具备合理全寿命成本。",
           "downgrade_when": "规则放宽、认证价值难以兑现或本地化成本抵消经营优势，则削弱自建本地能力的经济理由。",
           "decision_use": "评估本地装配合作、工程服务和产品出口路径，不从政策直接推算CATL订单。",
           "source_ids": [
             "brazil-aneel-storage-award-20261202",
             "brazil-mme-storage-award-20261203",
-            "brazil-aneel-auction-rules-20261125"
+            "brazil-aneel-auction-rules-20261125",
+            "brazil-aneel-storage-b-20261204",
+            "brazil-ccee-storage-b-table-20261204"
           ]
         }
       ]
@@ -4280,9 +4391,9 @@
     {
       "id": "copper-price-foil-conversion-working-capital",
       "title": "铜铝镍同步回落：基价变化与加工费、库存周期共同决定成本",
-      "thesis": "研判：12月3日铜现金参考价12276.5美元/吨，较12月2日下降0.16%，仍高于11月24日；LME开盘库存347525吨，较前日减少4850吨。单日回落不证明持续降本，实际采购仍取决于加工费、规格和合同定价窗口。",
-      "why_now": "12月3日Cochilco日报新增铜铝镍三项日度观察，锂仍为12月1日。",
-      "as_of": "2026-12-04",
+      "thesis": "研判：12月4日铜现金参考价12106.5美元/吨，较前日下降1.38%，仍高于11月24日；LME开盘库存343825吨，减少3700吨。铜、镍回落而铝反弹，材料成本传导需按品种、加工费、规格和合同定价窗口分别判断。",
+      "why_now": "12月4日Cochilco日报新增铜铝镍三项观察，锂仍为12月1日。",
+      "as_of": "2026-12-05",
       "categories": [
         "原材料",
         "供需平衡"
@@ -4384,6 +4495,13 @@
             "cochilco-daily-20261203",
             "cochilco-daily-20261202"
           ]
+        },
+        {
+          "text": "12月4日铜12106.5、铝2997.5、镍15430美元/吨；较12月3日分别−1.38%、+2.99%、−1.25%。LME铜开盘库存343825吨，减少3700吨；南美FOB碳酸锂仍为12月1日14.95美元/公斤。",
+          "source_ids": [
+            "cochilco-daily-20261204",
+            "cochilco-daily-20261203"
+          ]
         }
       ],
       "timeline": [
@@ -4462,6 +4580,15 @@
           "source_ids": [
             "cochilco-daily-20261203",
             "cochilco-daily-20261202"
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "event": "铜、镍回落而铝反弹，LME铜开盘库存继续下降。",
+          "stage": "日度观察；不代表全球供需或实际采购价",
+          "source_ids": [
+            "cochilco-daily-20261204",
+            "cochilco-daily-20261203"
           ]
         }
       ],
@@ -4593,7 +4720,8 @@
         "cochilco-daily-20261130",
         "cochilco-daily-20261201",
         "cochilco-daily-20261202",
-        "cochilco-daily-20261203"
+        "cochilco-daily-20261203",
+        "cochilco-daily-20261204"
       ],
       "claimconfidence": {
         "facts": "高：政府公开价格汇编与上市公司原始年报；价格保留真实观察日",
@@ -4602,7 +4730,7 @@
       "decision_checkpoints": [
         {
           "signal": "金属降价传到合格铜箔采购成本",
-          "current_reading": "12月3日铜12276.5美元/吨，较前日下降0.16%，但高于11月24日；持续降价依据不足。铜开盘库存当日减少，不证明全球供给短缺。",
+          "current_reading": "12月4日铜12106.5美元/吨，较前日下降1.38%，仍较11月24日高0.59%。库存下降与价格下降同时出现；不能认定长期降价或实际铜箔降本。",
           "upgrade_when": "金属基价持续下降，且实际适用品种的加工费与合同定价窗口支持降价传导。",
           "downgrade_when": "加工费、产品结构、定价时差或认证要求抵消金属降价时，削弱直接降本判断。",
           "decision_use": "分别观察金属基价、加工价值与采购时间窗口；采购端结论还需内部合同。",
@@ -4615,7 +4743,8 @@
             "cochilco-daily-20261130",
             "cochilco-daily-20261201",
             "cochilco-daily-20261202",
-            "cochilco-daily-20261203"
+            "cochilco-daily-20261203",
+            "cochilco-daily-20261204"
           ]
         },
         {
