@@ -1,100 +1,160 @@
 {
   "meta": {
-    "as_of": "2026-12-05",
-    "generated_at": "2026-12-05T08:46:54+08:00",
+    "as_of": "2026-12-06",
+    "generated_at": "2026-12-06T08:52:58+08:00",
     "scope": "面向宁德时代产业投资视角的公开产业观察样本；不代表宁德时代内部口径、实际投资清单或已知业务敞口。",
     "mode": "原始证据核验与产业链因果研究",
-    "update_note": "12月4日巴西B类临时招标结果824.244MW、24项均列LFP，两轮合计约2997MW；资格审核及正式合同尚未完成。更新铜铝镍12月4日三个报价，锂观察仍为12月1日。既有钴、镍、负极未获得足以改变判断的新增原始证据。",
+    "update_note": "过去24小时未获得足以新增的已核验事件；补录12月3日美国BAAJA签署与具体AIDC/表后储能条款，补充12月4日铜周报背景。无新同口径价格；既有钴镍负极判断维持，未确认实际敞口。",
     "research_audit": {
-      "window": "北京时间12月4日08:46至12月5日08:46；A类资格说明为窗口前披露的阶段背景，价格文件未标具体发布时刻。",
-      "focus": "巴西B类招标及资格审核、金属价格、钴镍负极重点后续",
+      "window": "北京时间12月5日08:52至12月6日08:52；日期无时刻者不宣称严格落入窗口。",
+      "focus": "最新feed线索、BAAJA原文、铜周报及钴镍负极",
       "checked_sources": [
         {
-          "name": "ANEEL：B类储能招标结果及后续资格审核",
-          "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/leilao-de-baterias-realizado-hoje-contrata-824-mw-em-baterias-e-preve-r-5-51-bilhoes-em-investimentos",
+          "name": "白宫签署通知",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
           "status": "成功",
-          "note": "当地12月4日16:03公布；两轮均为临时结果，须资格审核、正式确认及合同签署。"
+          "note": "12月3日签署，窗口前补录。"
         },
         {
-          "name": "CCEE：第二轮储能容量招标及两轮合计结果",
-          "url": "https://www.ccee.org.br/-/7-leilao-de-reserva-de-capacidade-contrata-824-mw-em-baterias-e-preve-r-5-51-bilhoes-em-investimentos",
+          "name": "GovInfo国会最终文本",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/xhtml/BILLS-119hr2347enr.html",
           "status": "成功",
-          "note": "当地15:06发布，17:08更新；与ANEEL同一招标，不重复计事件。"
+          "note": "HTML核验§2107、2108、2114、2117、2214相关条款；未逐条审阅全法。"
         },
         {
-          "name": "CCEE：B类项目逐项与汇总临时结果原表",
-          "url": "https://www.ccee.org.br/documents/80415/37727269/resumo_vendedor_7LRCAP.pdf/2e0bd307-e604-49c2-6eb9-19017d9f11cb",
+          "name": "参院能源委员会成法公告",
+          "url": "https://www.energy.senate.gov/press/dem/now-law-landmark-bipartisan-bill-that-will-lower-electricity-bills-hold-data-centers-accountable-create-over-one-hundred-thousand-jobs-reduce-carbon-emissions/",
           "status": "成功",
-          "note": "核对两页原表图像，24项均列LFP；安装功率、注入功率、合同可用功率分列。含一项异常低报价，不解释其原因。"
+          "note": "交叉核验成法；政策预期非实绩。"
         },
         {
-          "name": "ANEEL：A类资格审核阶段及结果公布安排",
-          "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/nota-a-imprensa-leilao-de-reserva-de-capacidade-para-armazenamento-de-energia-do-dia-2-12",
+          "name": "Cochilco周报网页摘要",
+          "url": "https://www.cochilco.cl/web/informe-del-mercado-internacional-del-cobre-semana-del-30-de-noviembre-al-4-de-diciembre-de-2026/",
           "status": "成功",
-          "note": "当地12月3日16:43公布，北京时间12月4日03:43；A类资格审核结果计划2027年3月8日公布。"
-        },
-        {
-          "name": "Cochilco La Rueda 2026-12-04",
-          "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17140/rueda-04-12-2026.pdf",
-          "status": "成功",
-          "note": "核对PDF文字及第一页图像；铜、铝、镍为12月4日LME现金参考价，锂仍12月1日。"
+          "note": "周报日期12月4日；未读取附件；无独立新报价。"
         },
         {
           "name": "Cochilco日报索引",
           "url": "https://www.cochilco.cl/web/la-rueda-diaria/",
           "status": "成功",
-          "note": "12月4日报价文件可读。"
+          "note": "最新12月4日，周末无更新。"
         },
         {
           "name": "Syrah新闻入口",
           "url": "https://www.syrahresources.com.au/news",
           "status": "成功",
-          "note": "可读，未取得足以改变客户认证判断的新原始证据。"
+          "note": "最新可见11月29日；未取得新认证。"
         },
         {
           "name": "NOVONIX新闻入口",
           "url": "https://ir.novonixgroup.com/news-events/news-releases",
-          "status": "访问失败",
-          "note": "直连失败；不能确认无新披露。"
+          "status": "成功",
+          "note": "恢复可读；最新可见11月18日访谈，未见新商业承诺。"
         },
         {
           "name": "Merdeka信息披露",
           "url": "https://merdekabattery.com/en/investor/announcements/information-disclosure",
           "status": "成功",
-          "note": "入口可读；未取得新增许可或实产证据。"
+          "note": "最新可见11月17日；未取得新许可或实产。"
         },
         {
           "name": "ACP钴出口旧公告",
           "url": "https://acp.cd/economie/la-rdc-suspend-la-commercialisation-du-cobalt-des-le-30-novembre-2026/",
           "status": "成功",
-          "note": "旧公告可读；检索未取得新恢复决定，实际出境未知。"
+          "note": "旧通知报道可读；公开检索未取得新恢复决定，未验证实际出境。"
         },
         {
-          "name": "MME第二轮招标",
-          "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/com-alta-competitividade-leilao-de-baterias-contrata-3-gw-e-garante-r-20-bilhoes-em-investimentos/",
-          "status": "部分可读",
-          "note": "公开索引可读，直连失败；主结论采用ANEEL及CCEE。"
+          "name": "Rice大学铜集流体替代研究",
+          "url": "https://news.rice.edu/news/2026/lighter-materials-could-lead-more-powerful-lithium-ion-batteries",
+          "status": "成功",
+          "note": "11月30日原始研究新闻，12月4日媒体线索；ACS论文访问失败，不升格为深度分析。"
         },
         {
-          "name": "菲律宾ERC储能规则公告",
-          "url": "https://erc.gov.ph/Press-Singular/85420",
-          "status": "部分可读",
-          "note": "公开索引可读，直连失败；12月1日披露，媒体12月4日报道。"
+          "name": "ACS论文",
+          "url": "https://pubs.acs.org/aaemcq/article/doi/10.1021/acsaem.6c02144/5450443/Lightweight-CNT-Fabric-Current-Collectors-Enabling",
+          "status": "访问失败",
+          "note": "原文不可读，不绕过。"
         },
         {
-          "name": "菲律宾ERC第41号决议",
-          "url": "https://www.erc.gov.ph/Files/Render/issuance/49866#page=4",
-          "status": "部分可读",
-          "note": "PDF解析文本可读，页面图像未取得，未完成核验，不纳入结论。"
+          "name": "RenewEconomy澳洲屋顶光伏线索",
+          "url": "https://reneweconomy.com.au/export-limits-eased-for-big-rooftop-pv-systems-as-batteries-flatten-solar-duck-curve/",
+          "status": "访问失败",
+          "note": "12月5日feed线索，未取得原文与官方文件，不进入结论。"
         }
       ],
-      "social": "公开索引检索Benchmark账号相关钴消息，未取得可读相关原帖；其他账号未检查。",
-      "coverage": "目录136家未全量检查；独立feed最近2026-12-04T11:40:17Z，40/45成功、619累计线索、14首次发现。",
-      "prices": "新增三个12月4日观察；保留12月1日锂价。",
-      "limitations": "菲律宾ERC规则公告直连与原件图像核验不完整，只保留研究线索。NOVONIX直连失败；没有实际采购、出境或库存证据。"
+      "social": "公开索引检索Benchmark Mineral Intelligence账号钴消息，未取得可读相关X原帖；其他账号未检查。",
+      "coverage": "未全量检查136家目录；独立feed快照2026-12-05T04:43:00Z，40/45成功、626累计线索、13首次发现。",
+      "prices": "新增0；铜铝镍维持12月4日、锂12月1日观察日期。",
+      "limitations": "ACS论文与RenewEconomy直连失败；未核验菲律宾ERC后续原件；本轮未访问全部机构、未取得内部合同或实产数据。"
     }
   },
   "events": [
+    {
+      "id": "us-baaja-aidc-btm-storage-20261203",
+      "category": "贸易与政策",
+      "title": "美国BAAJA签署成法：数据中心增量电网成本与表后资源市场准入规则",
+      "summary": "12月3日H.R.2347签署成法。本轮回溯12月4日媒体线索，核对GovInfo原文§2107、2108、2117、2214。数据中心零售增量成本由业主或运营者承担，必要设施建设前要求财务保障；合格表后资源单体5kW至5MW、15分钟内响应且可调度，聚合至少2个设施合计不低于100kW；市场规则申报180天，部分市场准入规定18个月后生效，禁止同一时段同一服务双重补偿。",
+      "impact": "条件性研判：数据中心接电及储能投资应同时比较电网增容费用、财务担保、自备能源、储能与调度价值；合格小型表后资源的聚合市场可能扩大，但不等于大型AIDC全部符合资格，也不是强制配置电池或CATL订单。",
+      "action": "跟踪FERC、RTO/ISO及州监管机构实际费率和并网规则、资格及结算细则；分别评估AIDC供电责任和表后储能聚合商业模式。",
+      "entity": "U.S. Congress / White House / FERC",
+      "country": "美国",
+      "published_at": "2026-12-03",
+      "event_date": "2026-12-03",
+      "priority": "P1",
+      "evidence_level": "官方原文",
+      "source_name": "White House / U.S. Congress",
+      "source_url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+      "verified_at": "2026-12-06T08:52:58+08:00",
+      "metrics": [
+        {
+          "label": "合格表后设施功率下限",
+          "value": 5,
+          "unit": "kW"
+        },
+        {
+          "label": "合格表后设施功率上限",
+          "value": 5,
+          "unit": "MW"
+        },
+        {
+          "label": "要求响应时间以内",
+          "value": 15,
+          "unit": "分钟"
+        },
+        {
+          "label": "聚合设施数量下限",
+          "value": 2,
+          "unit": "个"
+        },
+        {
+          "label": "聚合额定功率下限",
+          "value": 100,
+          "unit": "kW"
+        },
+        {
+          "label": "相关市场规则申报期限",
+          "value": 180,
+          "unit": "天（成法后）"
+        },
+        {
+          "label": "部分市场准入条款生效",
+          "value": 18,
+          "unit": "月（成法后）"
+        }
+      ],
+      "lat": null,
+      "lon": null,
+      "source_ids": [
+        "us-baaja-signed-20261203",
+        "us-baaja-enrolled-20261203",
+        "us-baaja-senate-20261203"
+      ],
+      "chain_node_ids": [
+        "ess_dc",
+        "ess_ac",
+        "grid_users"
+      ]
+    },
     {
       "id": "brazil-storage-auction-b-20261204",
       "category": "贸易与政策",
@@ -3226,16 +3286,16 @@
       "url": "https://www.syrahresources.com.au/news",
       "category": "定向研究核验",
       "status": "成功",
-      "last_checked": "2026-12-05T08:46:54+08:00",
-      "note": "可读，未取得足以改变客户认证判断的新原始证据。"
+      "last_checked": "2026-12-06T08:52:58+08:00",
+      "note": "最新可见11月29日；未取得新认证。"
     },
     {
       "name": "NOVONIX新闻入口",
       "url": "https://ir.novonixgroup.com/news-events/news-releases",
       "category": "定向研究核验",
-      "status": "访问失败",
-      "last_checked": "2026-12-05T08:46:54+08:00",
-      "note": "直连失败；不能确认无新披露。"
+      "status": "成功",
+      "last_checked": "2026-12-06T08:52:58+08:00",
+      "note": "恢复可读；最新可见11月18日访谈，未见新商业承诺。"
     },
     {
       "name": "Glencore",
@@ -3346,8 +3406,8 @@
       "url": "https://merdekabattery.com/en/investor/announcements/information-disclosure",
       "category": "定向研究核验",
       "status": "成功",
-      "last_checked": "2026-12-05T08:46:54+08:00",
-      "note": "入口可读；未取得新增许可或实产证据。"
+      "last_checked": "2026-12-06T08:52:58+08:00",
+      "note": "最新可见11月17日；未取得新许可或实产。"
     },
     {
       "name": "ESDM",
@@ -3504,8 +3564,8 @@
       "url": "https://www.cochilco.cl/web/la-rueda-diaria/",
       "category": "定向研究核验",
       "status": "成功",
-      "last_checked": "2026-12-05T08:46:54+08:00",
-      "note": "12月4日报价文件可读。"
+      "last_checked": "2026-12-06T08:52:58+08:00",
+      "note": "最新12月4日，周末无更新。"
     },
     {
       "name": "Reuters",
@@ -3936,9 +3996,9 @@
       "name": "ACP钴出口旧公告",
       "url": "https://acp.cd/economie/la-rdc-suspend-la-commercialisation-du-cobalt-des-le-30-novembre-2026/",
       "status": "成功",
-      "note": "旧公告可读；检索未取得新恢复决定，实际出境未知。",
+      "note": "旧通知报道可读；公开检索未取得新恢复决定，未验证实际出境。",
       "category": "定向研究核验",
-      "last_checked": "2026-12-05T08:46:54+08:00"
+      "last_checked": "2026-12-06T08:52:58+08:00"
     },
     {
       "name": "MME第二轮招标",
@@ -3963,6 +4023,102 @@
       "note": "PDF解析文本可读，页面图像未取得，未完成核验，不纳入结论。",
       "category": "定向研究核验",
       "last_checked": "2026-12-05T08:46:54+08:00"
+    },
+    {
+      "id": "us-baaja-signed-20261203",
+      "title": "White House: H.R. 2347 signed into law",
+      "publisher": "The White House",
+      "published_at": "2026-12-03",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+      "type": "官方原文",
+      "verified_at": "2026-12-06",
+      "note": "签署确认；12月3日美国当地日期。"
+    },
+    {
+      "id": "us-baaja-enrolled-20261203",
+      "title": "H.R. 2347 enrolled text: §§2107, 2108, 2114, 2117, 2214",
+      "publisher": "U.S. Congress / GovInfo",
+      "published_at": "2026-12-03",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/xhtml/BILLS-119hr2347enr.html",
+      "type": "立法原文",
+      "verified_at": "2026-12-06",
+      "note": "GovInfo所列最后行动日期12月3日；HTML原文核对相关条款，不主张已逐条审查整部法律或所有实施细则。"
+    },
+    {
+      "id": "us-baaja-senate-20261203",
+      "title": "Senate ENR Committee: BAAJA now law",
+      "publisher": "U.S. Senate Committee on Energy and Natural Resources",
+      "published_at": "2026-12-03",
+      "url": "https://www.energy.senate.gov/press/dem/now-law-landmark-bipartisan-bill-that-will-lower-electricity-bills-hold-data-centers-accountable-create-over-one-hundred-thousand-jobs-reduce-carbon-emissions/",
+      "type": "官方说明",
+      "verified_at": "2026-12-06",
+      "note": "签署及政策目标交叉核验；不将政策预期当作实际成本节约。"
+    },
+    {
+      "id": "cochilco-weekly-20261204",
+      "title": "Cochilco: Informe del Mercado Internacional del Cobre, 30 noviembre–4 diciembre 2026",
+      "publisher": "Cochilco",
+      "published_at": "2026-12-04",
+      "url": "https://www.cochilco.cl/web/informe-del-mercado-internacional-del-cobre-semana-del-30-de-noviembre-al-4-de-diciembre-de-2026/",
+      "type": "政府市场周报摘要",
+      "verified_at": "2026-12-06",
+      "note": "公开网页摘要；本次未下载周报附件。报告周末现货价与已有日度观察重复，周度变动另记为背景，不增加价格观察。"
+    },
+    {
+      "name": "白宫签署通知",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+      "status": "成功",
+      "note": "12月3日签署，窗口前补录。",
+      "category": "定向研究核验",
+      "last_checked": "2026-12-06T08:52:58+08:00"
+    },
+    {
+      "name": "GovInfo国会最终文本",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/xhtml/BILLS-119hr2347enr.html",
+      "status": "成功",
+      "note": "HTML核验§2107、2108、2114、2117、2214相关条款；未逐条审阅全法。",
+      "category": "定向研究核验",
+      "last_checked": "2026-12-06T08:52:58+08:00"
+    },
+    {
+      "name": "参院能源委员会成法公告",
+      "url": "https://www.energy.senate.gov/press/dem/now-law-landmark-bipartisan-bill-that-will-lower-electricity-bills-hold-data-centers-accountable-create-over-one-hundred-thousand-jobs-reduce-carbon-emissions/",
+      "status": "成功",
+      "note": "交叉核验成法；政策预期非实绩。",
+      "category": "定向研究核验",
+      "last_checked": "2026-12-06T08:52:58+08:00"
+    },
+    {
+      "name": "Cochilco周报网页摘要",
+      "url": "https://www.cochilco.cl/web/informe-del-mercado-internacional-del-cobre-semana-del-30-de-noviembre-al-4-de-diciembre-de-2026/",
+      "status": "成功",
+      "note": "周报日期12月4日；未读取附件；无独立新报价。",
+      "category": "定向研究核验",
+      "last_checked": "2026-12-06T08:52:58+08:00"
+    },
+    {
+      "name": "Rice大学铜集流体替代研究",
+      "url": "https://news.rice.edu/news/2026/lighter-materials-could-lead-more-powerful-lithium-ion-batteries",
+      "status": "成功",
+      "note": "11月30日原始研究新闻，12月4日媒体线索；ACS论文访问失败，不升格为深度分析。",
+      "category": "定向研究核验",
+      "last_checked": "2026-12-06T08:52:58+08:00"
+    },
+    {
+      "name": "ACS论文",
+      "url": "https://pubs.acs.org/aaemcq/article/doi/10.1021/acsaem.6c02144/5450443/Lightweight-CNT-Fabric-Current-Collectors-Enabling",
+      "status": "访问失败",
+      "note": "原文不可读，不绕过。",
+      "category": "定向研究核验",
+      "last_checked": "2026-12-06T08:52:58+08:00"
+    },
+    {
+      "name": "RenewEconomy澳洲屋顶光伏线索",
+      "url": "https://reneweconomy.com.au/export-limits-eased-for-big-rooftop-pv-systems-as-batteries-flatten-solar-duck-curve/",
+      "status": "访问失败",
+      "note": "12月5日feed线索，未取得原文与官方文件，不进入结论。",
+      "category": "定向研究核验",
+      "last_checked": "2026-12-06T08:52:58+08:00"
     }
   ],
   "price_history": [

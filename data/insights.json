@@ -1,15 +1,15 @@
 {
   "meta": {
-    "as_of": "2026-12-05",
+    "as_of": "2026-12-06",
     "title": "CATL产业链决策洞察",
     "scope": "公开产业投资视角；把事实、工程阶段和经营研判分别标识",
     "method": "企业/政府原文与独立研究交叉检查；时间轴保留发生日、披露日、未来目标的区别；不编造内部采购、船货或投资敞口",
-    "insight_count": 22,
-    "source_count": 106,
-    "review_notes": "12月4日巴西B类临时招标结果824.244MW、24项均列LFP，两轮合计约2997MW；资格审核及正式合同尚未完成。更新铜铝镍12月4日三个报价，锂观察仍为12月1日。既有钴、镍、负极未获得足以改变判断的新增原始证据。",
-    "generated_at": "2026-12-05T08:46:54+08:00",
+    "insight_count": 23,
+    "source_count": 110,
+    "review_notes": "过去24小时未获得足以新增的已核验事件；补录12月3日美国BAAJA签署与具体AIDC/表后储能条款，补充12月4日铜周报背景。无新同口径价格；既有钴镍负极判断维持，未确认实际敞口。",
+    "generated_at": "2026-12-06T08:52:58+08:00",
     "editorial_note": "重点议题连接事实、时间线、材料节点、经营问题及判断更新条件；条件为研究规则，不表示已触发自动预警或掌握内部敞口。",
-    "decision_checkpoint_count": 51
+    "decision_checkpoint_count": 53
   },
   "sources": [
     {
@@ -1068,9 +1068,276 @@
       "type": "政府价格汇编",
       "verified_at": "2026-12-05",
       "note": "核对PDF文字及第一页图像；铜、铝、镍为12月4日LME现金参考价，锂仍12月1日。"
+    },
+    {
+      "id": "us-baaja-signed-20261203",
+      "title": "White House: H.R. 2347 signed into law",
+      "publisher": "The White House",
+      "published_at": "2026-12-03",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+      "type": "官方原文",
+      "verified_at": "2026-12-06",
+      "note": "签署确认；12月3日美国当地日期。"
+    },
+    {
+      "id": "us-baaja-enrolled-20261203",
+      "title": "H.R. 2347 enrolled text: §§2107, 2108, 2114, 2117, 2214",
+      "publisher": "U.S. Congress / GovInfo",
+      "published_at": "2026-12-03",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/xhtml/BILLS-119hr2347enr.html",
+      "type": "立法原文",
+      "verified_at": "2026-12-06",
+      "note": "GovInfo所列最后行动日期12月3日；HTML原文核对相关条款，不主张已逐条审查整部法律或所有实施细则。"
+    },
+    {
+      "id": "us-baaja-senate-20261203",
+      "title": "Senate ENR Committee: BAAJA now law",
+      "publisher": "U.S. Senate Committee on Energy and Natural Resources",
+      "published_at": "2026-12-03",
+      "url": "https://www.energy.senate.gov/press/dem/now-law-landmark-bipartisan-bill-that-will-lower-electricity-bills-hold-data-centers-accountable-create-over-one-hundred-thousand-jobs-reduce-carbon-emissions/",
+      "type": "官方说明",
+      "verified_at": "2026-12-06",
+      "note": "签署及政策目标交叉核验；不将政策预期当作实际成本节约。"
+    },
+    {
+      "id": "cochilco-weekly-20261204",
+      "title": "Cochilco: Informe del Mercado Internacional del Cobre, 30 noviembre–4 diciembre 2026",
+      "publisher": "Cochilco",
+      "published_at": "2026-12-04",
+      "url": "https://www.cochilco.cl/web/informe-del-mercado-internacional-del-cobre-semana-del-30-de-noviembre-al-4-de-diciembre-de-2026/",
+      "type": "政府市场周报摘要",
+      "verified_at": "2026-12-06",
+      "note": "公开网页摘要；本次未下载周报附件。报告周末现货价与已有日度观察重复，周度变动另记为背景，不增加价格观察。"
     }
   ],
   "insights": [
+    {
+      "id": "us-aidc-storage-grid-cost-market-access",
+      "title": "美国AIDC供电责任与表后储能：新增电网成本和聚合收益要分开评估",
+      "thesis": "研判：BAAJA将数据中心的增量供电成本责任与符合条件的表后资源市场准入分别制度化。AIDC能源方案可能因接电成本而更重视可调负荷、储能和当地能源合作；聚合市场另有规模、计量和调度门槛，不能直接套到大型数据中心。",
+      "why_now": "12月4日专业媒体线索引导本轮回溯12月3日签署公告与国会成法前最终文本；属于窗口前重要披露补录，不是12月5日新立法。",
+      "as_of": "2026-12-06",
+      "categories": [
+        "贸易与政策",
+        "供需平衡"
+      ],
+      "tags": [
+        "AIDC",
+        "表后储能",
+        "电网接入",
+        "FERC",
+        "聚合"
+      ],
+      "chain_routes": [
+        "ess"
+      ],
+      "chain_node_ids": [
+        "ess_dc",
+        "ess_ac",
+        "grid_users"
+      ],
+      "related_event_ids": [
+        "us-baaja-aidc-btm-storage-20261203"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-03",
+          "event": "H.R.2347由总统签署成法。",
+          "stage": "签署成法",
+          "source_ids": [
+            "us-baaja-signed-20261203",
+            "us-baaja-enrolled-20261203",
+            "us-baaja-senate-20261203"
+          ]
+        },
+        {
+          "date": "2027-06-01",
+          "event": "§2108所列部分输电组织费率与结算规则须于成法后180天内提交；§2117社区支持计划及§2214有关分类排除规则亦有180天期限。",
+          "stage": "法定期限推算，未完成",
+          "source_ids": [
+            "us-baaja-enrolled-20261203"
+          ]
+        },
+        {
+          "date": "2028-06-03",
+          "event": "§2108所列部分市场准入及禁止性做法规定于成法后18个月生效。",
+          "stage": "法定未来生效日推算",
+          "source_ids": [
+            "us-baaja-enrolled-20261203"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "text": "白宫确认12月3日签署H.R.2347，参院委员会公告确认成法。",
+          "source_ids": [
+            "us-baaja-signed-20261203",
+            "us-baaja-enrolled-20261203",
+            "us-baaja-senate-20261203"
+          ]
+        },
+        {
+          "text": "§2107规定数据中心零售增量成本不得转嫁给其他客户；必要设施建设或升级前须有合理财务保障或出资。既有州批准安排有保留及修订条件。",
+          "source_ids": [
+            "us-baaja-enrolled-20261203"
+          ]
+        },
+        {
+          "text": "§2108定义合格表后设施包括储能、燃料电池、发电机等；单体5kW至5MW、15分钟内交付且可接受调度，聚合至少2个设施且合计不低于100kW，具备计量及遥测。",
+          "source_ids": [
+            "us-baaja-enrolled-20261203"
+          ]
+        },
+        {
+          "text": "§2108部分批发市场准入条款在18个月后生效，相关申报要求为180天内；禁止同一服务同一时段双重补偿。",
+          "source_ids": [
+            "us-baaja-enrolled-20261203"
+          ]
+        },
+        {
+          "text": "§2117要求能源部长在180天内建立数据中心社区支持计划及公开工具包；§2214要求有关部门在180天内制定或采用针对既有扰动或开发土地上储能等活动的NEPA分类排除，含例外情形。",
+          "source_ids": [
+            "us-baaja-enrolled-20261203"
+          ]
+        }
+      ],
+      "effect_chain": [
+        {
+          "step": "接电经济性",
+          "text": "新增发电、储能及输配电成本可能反映在数据中心电费、财务保障和合同退出责任中。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "us-baaja-enrolled-20261203"
+          ]
+        },
+        {
+          "step": "系统方案",
+          "text": "比较并网增容、可调负荷、储能及现场发电；只有能实际减少适用的增量成本或形成其他可兑现价值才改善项目经济性。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "us-baaja-enrolled-20261203"
+          ]
+        },
+        {
+          "step": "聚合与结算",
+          "text": "合格表后资源的市场准入可能增加收益渠道，但须满足功率、响应、遥测和不重复结算要求；州规则及并网安全条件仍适用。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "us-baaja-enrolled-20261203"
+          ]
+        },
+        {
+          "step": "CATL研究",
+          "text": "储能DC/AC产品之外，EMS调度、计量遥测、当地电力合作与长期合同可成为独立价值环节；不代表真实项目或订单。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "us-baaja-enrolled-20261203"
+          ]
+        }
+      ],
+      "catl_relevance": [
+        {
+          "dimension": "市场",
+          "point": "区分大型AIDC自用能源系统和5kW–5MW表后资源聚合市场。",
+          "source_ids": [
+            "us-baaja-enrolled-20261203"
+          ]
+        },
+        {
+          "dimension": "资本",
+          "point": "电网增容、担保及退出责任纳入供电方案的全周期现金流。",
+          "source_ids": [
+            "us-baaja-enrolled-20261203"
+          ]
+        },
+        {
+          "dimension": "技术",
+          "point": "系统响应、遥测和可调度能力需要与适用市场及客户供电可靠性共同验证。",
+          "source_ids": [
+            "us-baaja-enrolled-20261203"
+          ]
+        }
+      ],
+      "counterpoint": "法案不是统一储能配置义务；储能不能替代持续能源供应，备用与市场调度可能争用容量。5MW上限为合格表后单体定义，不是所有AIDC项目上限；实际市场规则、州权限、并网及设备准入尚需核实。未确认任何CATL商业关系、化学配方、项目收益或订单。",
+      "material_exposure": [
+        {
+          "material": "储能电芯、DC系统与AC系统",
+          "mechanism": "若具体AIDC方案或表后聚合商业需求兑现，可能带动相应系统设备和服务；响应和计量要求直接涉及系统层。",
+          "boundary": "法律不指定LFP、NMC或钠电；不从MW、法定门槛或潜在需求换算电芯采购与原料吨数。",
+          "source_ids": [
+            "us-baaja-enrolled-20261203"
+          ]
+        }
+      ],
+      "watch_signals": [
+        {
+          "indicator": "AIDC增量成本分摊、担保及退出责任",
+          "interpretation": "确认电价、增容及资本责任是否实质改变自备能源方案经济性。",
+          "observation_source": "州监管机构、电力公司正式费率与接电合同",
+          "frequency": "规则发布时；项目尽调",
+          "decision_use": "比较并网及自建能源系统全周期成本",
+          "source_ids": [
+            "us-baaja-enrolled-20261203"
+          ]
+        },
+        {
+          "indicator": "FERC及RTO/ISO表后聚合费率申报、核准与生效",
+          "interpretation": "确认合格资源实际市场参与和结算方式。",
+          "observation_source": "FERC公开案卷与RTO/ISO费率公告",
+          "frequency": "每月研究复核；法定节点专项检查",
+          "decision_use": "评价EMS、聚合和设备合作价值",
+          "source_ids": [
+            "us-baaja-enrolled-20261203"
+          ]
+        },
+        {
+          "indicator": "项目许可、设备采购和实际服务结算",
+          "interpretation": "辨别政策可行性与实际合格交付及收入。",
+          "observation_source": "项目企业、监管许可与市场运营方公开披露",
+          "frequency": "季度及重大公告",
+          "decision_use": "区分项目管道、合格订单与可融资现金流",
+          "source_ids": [
+            "us-baaja-enrolled-20261203"
+          ]
+        }
+      ],
+      "management_question": "针对AIDC，电网增量成本与财务担保由谁承担？储能可实际避免哪些费用、提供哪些服务，是否与备用责任冲突？另对小型表后聚合，谁掌握计量、调度和合规结算能力？",
+      "source_ids": [
+        "us-baaja-signed-20261203",
+        "us-baaja-enrolled-20261203",
+        "us-baaja-senate-20261203"
+      ],
+      "claimconfidence": {
+        "facts": "高：白宫签署通知与GovInfo enrolled原文及参院公告；核对选定条款而非整部法律意见。",
+        "analysis": "条件性机制，尚未证实费率实施、项目经济性、化学配方或CATL敞口。"
+      },
+      "decision_checkpoints": [
+        {
+          "signal": "AIDC能源系统投资机会的实际经济性",
+          "current_reading": "成法明确零售增量成本责任和财务保障；尚未取得适用项目费率与现金流证据。制度可研究性增强，商业收益判断不升级。",
+          "upgrade_when": "实际费率、接电合同和项目对照证明合规储能或其他能源方案降低总供电成本或提高可融资性。",
+          "downgrade_when": "实际电价、担保、利用率、可靠性或建设条件使方案净经济性下降。",
+          "decision_use": "筛选供电和储能合作路径，比较总成本。",
+          "source_ids": [
+            "us-baaja-signed-20261203",
+            "us-baaja-enrolled-20261203",
+            "us-baaja-senate-20261203"
+          ]
+        },
+        {
+          "signal": "表后资源聚合的可兑现市场准入机会",
+          "current_reading": "成法明确资格和未来生效安排；未证实实施费率、已获准入或实际收入。",
+          "upgrade_when": "FERC及RTO/ISO规则生效，合格资源完成并网、注册、调度和可验证结算。",
+          "downgrade_when": "州规则、并网约束、资格或结算要求限制参与或使净收益不成立。",
+          "decision_use": "决定EMS、聚合及分布式储能伙伴的研究优先级。",
+          "source_ids": [
+            "us-baaja-signed-20261203",
+            "us-baaja-enrolled-20261203",
+            "us-baaja-senate-20261203"
+          ]
+        }
+      ]
+    },
     {
       "id": "brazil-storage-local-content-auction",
       "title": "巴西首次储能招标：容量市场与本地化准入双轨并行",
@@ -4393,7 +4660,7 @@
       "title": "铜铝镍同步回落：基价变化与加工费、库存周期共同决定成本",
       "thesis": "研判：12月4日铜现金参考价12106.5美元/吨，较前日下降1.38%，仍高于11月24日；LME开盘库存343825吨，减少3700吨。铜、镍回落而铝反弹，材料成本传导需按品种、加工费、规格和合同定价窗口分别判断。",
       "why_now": "12月4日Cochilco日报新增铜铝镍三项观察，锂仍为12月1日。",
-      "as_of": "2026-12-05",
+      "as_of": "2026-12-06",
       "categories": [
         "原材料",
         "供需平衡"
@@ -4502,6 +4769,12 @@
             "cochilco-daily-20261204",
             "cochilco-daily-20261203"
           ]
+        },
+        {
+          "text": "Cochilco 12月4日周报摘要：当周末铜现货约5.49美元/磅，周跌1.67%；年内均价6.12美元/磅，同比同期间上涨37.60%。周报所述宏观与中国实物需求因素为机构解释，不是独立因果验证。与既有12月4日日价为同一观察，不新增报价。",
+          "source_ids": [
+            "cochilco-weekly-20261204"
+          ]
         }
       ],
       "timeline": [
@@ -4589,6 +4862,14 @@
           "source_ids": [
             "cochilco-daily-20261204",
             "cochilco-daily-20261203"
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "event": "Cochilco周报发布：周末铜价约5.49美元/磅、周跌1.67%，年内均价同比仍高37.60%。",
+          "stage": "周报摘要补录，同一现货观察不重复记价",
+          "source_ids": [
+            "cochilco-weekly-20261204"
           ]
         }
       ],
@@ -4721,7 +5002,8 @@
         "cochilco-daily-20261201",
         "cochilco-daily-20261202",
         "cochilco-daily-20261203",
-        "cochilco-daily-20261204"
+        "cochilco-daily-20261204",
+        "cochilco-weekly-20261204"
       ],
       "claimconfidence": {
         "facts": "高：政府公开价格汇编与上市公司原始年报；价格保留真实观察日",
