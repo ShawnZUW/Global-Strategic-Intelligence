@@ -1,15 +1,15 @@
 {
   "meta": {
-    "as_of": "2026-12-06",
+    "as_of": "2026-12-07",
     "title": "CATL产业链决策洞察",
     "scope": "公开产业投资视角；把事实、工程阶段和经营研判分别标识",
     "method": "企业/政府原文与独立研究交叉检查；时间轴保留发生日、披露日、未来目标的区别；不编造内部采购、船货或投资敞口",
-    "insight_count": 23,
-    "source_count": 110,
-    "review_notes": "过去24小时未获得足以新增的已核验事件；补录12月3日美国BAAJA签署与具体AIDC/表后储能条款，补充12月4日铜周报背景。无新同口径价格；既有钴镍负极判断维持，未确认实际敞口。",
-    "generated_at": "2026-12-06T08:52:58+08:00",
+    "insight_count": 24,
+    "source_count": 118,
+    "review_notes": "过去24小时定向检索未获得足以新增的已核验事件；回溯补录12月2日Noon碳氧储能现场示范与4月Meta容量预留，研究多日与短时储能的任务边界。无新同口径价格；钴镍负极判断维持。",
+    "generated_at": "2026-12-07T08:31:40+08:00",
     "editorial_note": "重点议题连接事实、时间线、材料节点、经营问题及判断更新条件；条件为研究规则，不表示已触发自动预警或掌握内部敞口。",
-    "decision_checkpoint_count": 53
+    "decision_checkpoint_count": 55
   },
   "sources": [
     {
@@ -1108,9 +1108,343 @@
       "type": "政府市场周报摘要",
       "verified_at": "2026-12-06",
       "note": "公开网页摘要；本次未下载周报附件。报告周末现货价与已有日度观察重复，周度变动另记为背景，不增加价格观察。"
+    },
+    {
+      "id": "noon-pilot-20261202",
+      "title": "Noon Energy: first commercial-scale 10 MWh behind-the-meter pilot",
+      "publisher": "Noon Energy",
+      "published_at": "2026-12-02",
+      "url": "https://www.noon.energy/post/noon-energy-deploys-first-commercial-scale-100-hour-energy-storage-system",
+      "type": "企业原始公告",
+      "verified_at": "2026-12-07",
+      "note": "第二示范已部署、继续现场测试；1MW光伏连接仍为下一步。"
+    },
+    {
+      "id": "noon-demo-20260121",
+      "title": "Noon Energy: first 100+ hour battery demonstration",
+      "publisher": "Noon Energy",
+      "published_at": "2026-01-21",
+      "url": "https://www.noon.energy/post/noonenergyannouncessuccessful100hourbattery",
+      "type": "企业原始公告",
+      "verified_at": "2026-12-07",
+      "note": "企业自述首套模块化示范；页面显示4月17日更新。"
+    },
+    {
+      "id": "noon-technology",
+      "title": "Noon reversible electrofuels technology",
+      "publisher": "Noon Energy",
+      "published_at": null,
+      "url": "https://www.noon.energy/technology",
+      "type": "企业技术说明",
+      "verified_at": "2026-12-07",
+      "note": "功率块与储能介质容量解耦为企业技术描述，成本优势未独立验证。"
+    },
+    {
+      "id": "noon-meta-20260421",
+      "title": "Noon Energy and Meta capacity reservation",
+      "publisher": "Noon Energy",
+      "published_at": "2026-04-21",
+      "url": "https://www.noon.energy/post/noonenergyandmetapartnership",
+      "type": "企业原始公告",
+      "verified_at": "2026-12-07",
+      "note": "4月21日披露，页面4月30日更新；初期示范成功后进入后续供货，未披露全量合同条款。"
+    },
+    {
+      "id": "meta-noon-20260427",
+      "title": "Meta: Powering AI, Strengthening the Grid",
+      "publisher": "Meta",
+      "published_at": "2026-04-27",
+      "url": "https://about.fb.com/news/2026/04/powering-ai-strengthening-the-grid-space-solar-energy-and-long-duration-storage/",
+      "type": "客户原始公告",
+      "verified_at": "2026-12-07",
+      "note": "4月27日发布，页面另列7月30日更新；容量预留并非已交付。"
+    },
+    {
+      "id": "elemental-noon-20261014",
+      "title": "Noon Energy’s Path from Local Energy Resilience to Large-Scale Deployment",
+      "publisher": "Elemental Impact",
+      "published_at": "2026-10-14",
+      "url": "https://elementalimpact.com/noon-energy-from-local-resilience-to-large-scale-deployment/",
+      "type": "投资支持方原始披露",
+      "verified_at": "2026-12-07",
+      "note": "确认East Palo Alto 50kW/10MWh示范投资；有利益关联，不属于独立性能检测。"
+    },
+    {
+      "id": "cec-noon-epc23036",
+      "title": "CEC June 12 2024 meeting materials EPC-23-036",
+      "publisher": "California Energy Commission",
+      "published_at": null,
+      "url": "https://www.energy.ca.gov/filebrowser/download/6367?fid=6367",
+      "type": "政府公开会议文件",
+      "verified_at": "2026-12-07",
+      "note": "2024年6月12日会议材料（拟议决议及工作范围），不是已签署拨款凭证；Yolo County 100kW/10MWh为另一地点的规划口径，不能与East Palo Alto混为一谈。"
+    },
+    {
+      "id": "doe-noon-sbir2020",
+      "title": "Rechargeable carbon-oxygen battery — SBIR award 177094",
+      "publisher": "DOE / ARPA-E",
+      "published_at": null,
+      "url": "https://www.sbir.gov/awards/177094",
+      "type": "政府研发资助记录",
+      "verified_at": "2026-12-07",
+      "note": "授予年度2020、项目起止2021-04-21至2022-04-20；发布日期未披露，不将授予年视为公布日。"
     }
   ],
   "insights": [
+    {
+      "id": "carbon-oxygen-ldes-aidc-duration-segmentation",
+      "title": "AIDC超长时储能：Noon碳氧路线走向现场验证，功率与能量解耦可能重排系统价值",
+      "thesis": "研判：百小时储能竞争的核心是多日缺电的低成本保障，而非单纯压低四小时LFP电芯报价。可逆固体氧化物电池把功率设备与碳基储能介质分开；若效率、寿命、规模制造及资本成本得到验证，可与短时锂电形成分工，也可能竞争长时增量需求。",
+      "why_now": "本轮由12月4日专业媒体线索回溯12月2日Noon现场测试公告，交叉核对10月投资支持方及4月客户披露。不是过去24小时的新签约；同一East Palo Alto示范不能重复统计。",
+      "as_of": "2026-12-07",
+      "categories": [
+        "技术突破",
+        "竞争与合作",
+        "供需平衡"
+      ],
+      "tags": [
+        "AIDC",
+        "超长时储能",
+        "碳氧",
+        "系统成本",
+        "商业化阶段"
+      ],
+      "chain_routes": [
+        "ess",
+        "lfp"
+      ],
+      "chain_node_ids": [
+        "ess_dc",
+        "ess_ac",
+        "grid_users",
+        "mine_ci_users"
+      ],
+      "related_event_ids": [
+        "noon-carbon-oxygen-pilot-20261202",
+        "noon-meta-capacity-reservation-20260421"
+      ],
+      "timeline": [
+        {
+          "date": "2026-01-21",
+          "event": "Noon披露首套模块化示范运行。",
+          "stage": "企业示范披露",
+          "source_ids": [
+            "noon-demo-20260121"
+          ]
+        },
+        {
+          "date": "2026-04-21",
+          "event": "Noon宣布Meta最高1GW/100GWh容量预留，先行25MW/2.5GWh目标2028年。",
+          "stage": "有条件的商业合作框架",
+          "source_ids": [
+            "noon-meta-20260421"
+          ]
+        },
+        {
+          "date": "2026-04-27",
+          "event": "Meta确认合作与首期示范安排。",
+          "stage": "客户原始披露",
+          "source_ids": [
+            "meta-noon-20260427"
+          ]
+        },
+        {
+          "date": "2026-10-14",
+          "event": "Elemental披露East Palo Alto 50kW/10MWh项目支持与现场验证目的。",
+          "stage": "投资支持方披露",
+          "source_ids": [
+            "elemental-noon-20261014"
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "event": "Noon披露第二套示范已部署并持续测试，计划连接1MW光伏。",
+          "stage": "企业现场示范披露",
+          "source_ids": [
+            "noon-pilot-20261202"
+          ]
+        },
+        {
+          "date": "2028",
+          "event": "Meta首期示范目标完成年份。",
+          "stage": "未来目标，非已完成",
+          "source_ids": [
+            "noon-meta-20260421",
+            "meta-noon-20260427"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "text": "DOE公开SBIR记录描述通过CO₂转化为固态碳和氧实现能量储存；Noon技术页描述可逆固体氧化物功率块与独立储能介质容器。两者不是LFP、NMC或常规硬碳钠离子电芯。",
+          "source_ids": [
+            "doe-noon-sbir2020",
+            "noon-technology"
+          ]
+        },
+        {
+          "text": "12月2日企业披露10MWh现场示范继续测试，光伏连接尚在下一阶段；50kW为组合系统计划稳定供电功率。10MWh/50kW=200h仅为名义能量与目标供电功率比，非实测连续放电时长。",
+          "source_ids": [
+            "noon-pilot-20261202",
+            "elemental-noon-20261014"
+          ]
+        },
+        {
+          "text": "4月双方披露最高100GWh预留及首期2.5GWh计划，后续供货依赖示范成功。未取得全部商业条款、提款或实际采购交付证据。",
+          "source_ids": [
+            "noon-meta-20260421",
+            "meta-noon-20260427"
+          ]
+        },
+        {
+          "text": "CEC 2024年6月Yolo County拟议工作范围列100kW/10MWh以及至少12个月运行、15分钟粒度数据收集；是单独地点和计划口径，不能当作East Palo Alto额定功率或已通过测试证明。",
+          "source_ids": [
+            "cec-noon-epc23036"
+          ]
+        }
+      ],
+      "effect_chain": [
+        {
+          "step": "任务分层",
+          "text": "秒级备用、日内移峰与多日能源缺口的功率、能量和循环要求不同；按可靠供电任务比较系统。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "noon-pilot-20261202",
+            "meta-noon-20260427"
+          ]
+        },
+        {
+          "step": "技术架构",
+          "text": "可逆固体氧化物设备负责能量转换，碳基储存介质与功率设备分开扩展；可能降低额外储存时长的边际资本支出。",
+          "kind": "机制及条件性研判",
+          "source_ids": [
+            "noon-technology",
+            "doe-noon-sbir2020"
+          ]
+        },
+        {
+          "step": "经营验证",
+          "text": "系统价值还受净AC效率、热管理与启动能耗、待机损失、介质与堆栈更换、利用率和实际交付约束。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "noon-technology",
+            "cec-noon-epc23036"
+          ]
+        },
+        {
+          "step": "市场传导",
+          "text": "若多日储能验证通过且形成可融资采购，部分AIDC和孤网增量需求可能转向混合技术组合；短时LFP的调频、移峰及备用价值不能由此否定。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "noon-pilot-20261202",
+            "meta-noon-20260427"
+          ]
+        }
+      ],
+      "catl_relevance": [
+        {
+          "dimension": "技术",
+          "point": "把日内高循环与跨日低频缺电分开比较，必要时研究混合储能与能源管理能力。"
+        },
+        {
+          "dimension": "市场",
+          "point": "以相同供电可靠性、可调度性及交付责任评估AIDC与矿山微网，不把100GWh预留当锂电需求损失。"
+        },
+        {
+          "dimension": "资本",
+          "point": "功率块与介质储存分别建模，比较全系统LCOS、总供电成本及商业化兑现风险。"
+        }
+      ],
+      "counterpoint": "示范部署不是独立验证、成本领先、光储全天候交付或100GWh已交付。低频长时储能未必比成熟锂电更适合高频短时场景。CEC拟议文件不代表已拨款，也不是同一地点的测试报告。",
+      "watch_signals": [
+        {
+          "indicator": "East Palo Alto光储联调与实测AC往返效率、可用率和持续放电",
+          "interpretation": "验证多日任务是否达到系统要求，分开额定容量和可交付电量。",
+          "observation_source": "Noon、Elemental项目披露及公开测试报告",
+          "frequency": "重大项目公告、季度复核",
+          "decision_use": "判断是否进入同任务技术经济对比",
+          "source_ids": [
+            "noon-pilot-20261202",
+            "elemental-noon-20261014",
+            "cec-noon-epc23036"
+          ]
+        },
+        {
+          "indicator": "Meta首期25MW/2.5GWh项目进度及后续实际采购",
+          "interpretation": "首期成功是扩大供货的条件；合同价格与约束仍需公开或授权材料。",
+          "observation_source": "Meta及Noon原始公告",
+          "frequency": "重大披露、季度复核",
+          "decision_use": "区分预留与可执行订单和收入",
+          "source_ids": [
+            "noon-meta-20260421",
+            "meta-noon-20260427"
+          ]
+        },
+        {
+          "indicator": "功率块与储能介质分项成本、热管理、堆栈寿命",
+          "interpretation": "辨别时长扩张成本与系统效率折损是否相抵。",
+          "observation_source": "企业技术文件、公开独立测试及项目资料；非公开成本不推算",
+          "frequency": "技术或财务新披露时",
+          "decision_use": "建立同可靠性、同交付任务的LCOS和总供电成本对照",
+          "source_ids": [
+            "noon-technology",
+            "doe-noon-sbir2020",
+            "cec-noon-epc23036"
+          ]
+        }
+      ],
+      "management_question": "AIDC或离网矿山在既定可靠性目标下，最经济的短时LFP、多日储能与可调度发电组合是什么？哪些业务价值来自系统控制和长期服务，而非材料吨位？",
+      "source_ids": [
+        "noon-pilot-20261202",
+        "noon-demo-20260121",
+        "noon-technology",
+        "noon-meta-20260421",
+        "meta-noon-20260427",
+        "elemental-noon-20261014",
+        "cec-noon-epc23036",
+        "doe-noon-sbir2020"
+      ],
+      "claimconfidence": {
+        "facts": "企业、客户和项目投资支持方原始披露与政府研发/拟议项目文件。多方确认项目阶段与技术方向，非独立实测性能。",
+        "analysis": "条件性市场与系统经济性研判；没有CATL内部敞口、实际成本或合同数据。"
+      },
+      "material_exposure": [
+        {
+          "text": "碳氧介质路线不直接使用常规LFP正极、石墨嵌锂负极作为主储能反应材料；系统级技术替代可能改变新增储能材料需求结构，但不能从容量预留推算锂盐、石墨或铜箔实际减少量。图谱节点只映射被比较的储能环节。",
+          "source_ids": [
+            "noon-technology",
+            "doe-noon-sbir2020",
+            "meta-noon-20260427"
+          ]
+        }
+      ],
+      "decision_checkpoints": [
+        {
+          "signal": "超长时碳氧系统在多日任务中的真实技术经济竞争力",
+          "current_reading": "企业披露现场示范，投资支持方确认项目规模，未获得净AC效率、独立寿命与同任务成本验证；仅增强工程验证阶段判断。",
+          "upgrade_when": "实际联调、长期运行及独立可比较数据支持可靠性、寿命与全成本优势。",
+          "downgrade_when": "实测效率、热管理、可用率、堆栈更换或资本投入使同任务经济性恶化。",
+          "decision_use": "决定是否进入多日储能技术合作与系统组合研究",
+          "source_ids": [
+            "noon-pilot-20261202",
+            "noon-technology",
+            "elemental-noon-20261014",
+            "cec-noon-epc23036"
+          ]
+        },
+        {
+          "signal": "Meta容量预留转化为可交付商业需求的能力",
+          "current_reading": "双方确认预留上限及2028年首期目标，未确认首期验收、后续全面采购或交付。",
+          "upgrade_when": "首期按要求验收，后续具体合同、融资、采购及交付得到确认。",
+          "downgrade_when": "首期延期、取消、性能不达标或后续供货条件不能满足。",
+          "decision_use": "按项目成熟度判断竞争和合作机会，不将预留计作订单",
+          "source_ids": [
+            "noon-meta-20260421",
+            "meta-noon-20260427"
+          ]
+        }
+      ]
+    },
     {
       "id": "us-aidc-storage-grid-cost-market-access",
       "title": "美国AIDC供电责任与表后储能：新增电网成本和聚合收益要分开评估",

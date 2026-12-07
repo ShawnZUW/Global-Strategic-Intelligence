@@ -1,94 +1,219 @@
 {
   "meta": {
-    "as_of": "2026-12-06",
-    "generated_at": "2026-12-06T08:52:58+08:00",
+    "as_of": "2026-12-07",
+    "generated_at": "2026-12-07T08:31:40+08:00",
     "scope": "面向宁德时代产业投资视角的公开产业观察样本；不代表宁德时代内部口径、实际投资清单或已知业务敞口。",
     "mode": "原始证据核验与产业链因果研究",
-    "update_note": "过去24小时未获得足以新增的已核验事件；补录12月3日美国BAAJA签署与具体AIDC/表后储能条款，补充12月4日铜周报背景。无新同口径价格；既有钴镍负极判断维持，未确认实际敞口。",
+    "update_note": "过去24小时定向检索未获得足以新增的已核验事件；回溯补录12月2日Noon碳氧储能现场示范与4月Meta容量预留，研究多日与短时储能的任务边界。无新同口径价格；钴镍负极判断维持。",
     "research_audit": {
-      "window": "北京时间12月5日08:52至12月6日08:52；日期无时刻者不宣称严格落入窗口。",
-      "focus": "最新feed线索、BAAJA原文、铜周报及钴镍负极",
+      "window": "北京时间12月6日08:31至12月7日08:31；日期无时刻者不声称严格落入窗口。",
+      "focus": "独立feed近期线索、Noon与客户及项目支持方、钴镍负极、公开金属价格",
       "checked_sources": [
         {
-          "name": "白宫签署通知",
-          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+          "name": "Noon第二示范",
+          "url": "https://www.noon.energy/post/noon-energy-deploys-first-commercial-scale-100-hour-energy-storage-system",
           "status": "成功",
-          "note": "12月3日签署，窗口前补录。"
+          "note": "12月2日公告正文可读；回溯补录"
         },
         {
-          "name": "GovInfo国会最终文本",
-          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/xhtml/BILLS-119hr2347enr.html",
+          "name": "Noon第一示范",
+          "url": "https://www.noon.energy/post/noonenergyannouncessuccessful100hourbattery",
           "status": "成功",
-          "note": "HTML核验§2107、2108、2114、2117、2214相关条款；未逐条审阅全法。"
+          "note": "1月21日公告，页面4月17日更新"
         },
         {
-          "name": "参院能源委员会成法公告",
-          "url": "https://www.energy.senate.gov/press/dem/now-law-landmark-bipartisan-bill-that-will-lower-electricity-bills-hold-data-centers-accountable-create-over-one-hundred-thousand-jobs-reduce-carbon-emissions/",
+          "name": "Noon技术页",
+          "url": "https://www.noon.energy/technology",
           "status": "成功",
-          "note": "交叉核验成法；政策预期非实绩。"
+          "note": "功率与能量架构；未取得独立成本测试"
         },
         {
-          "name": "Cochilco周报网页摘要",
-          "url": "https://www.cochilco.cl/web/informe-del-mercado-internacional-del-cobre-semana-del-30-de-noviembre-al-4-de-diciembre-de-2026/",
+          "name": "Noon Meta合作",
+          "url": "https://www.noon.energy/post/noonenergyandmetapartnership",
           "status": "成功",
-          "note": "周报日期12月4日；未读取附件；无独立新报价。"
+          "note": "4月21日公告，后续供货有条件"
+        },
+        {
+          "name": "Meta原始公告",
+          "url": "https://about.fb.com/news/2026/04/powering-ai-strengthening-the-grid-space-solar-energy-and-long-duration-storage/",
+          "status": "成功",
+          "note": "4月27日发布，页面列7月30日更新"
+        },
+        {
+          "name": "Elemental项目披露",
+          "url": "https://elementalimpact.com/noon-energy-from-local-resilience-to-large-scale-deployment/",
+          "status": "成功",
+          "note": "10月14日，项目支持方非独立检测"
+        },
+        {
+          "name": "CEC会议材料",
+          "url": "https://www.energy.ca.gov/filebrowser/download/6367?fid=6367",
+          "status": "成功",
+          "note": "36页文件，核对第2及31页图像；拟议文件、不同项目地点"
+        },
+        {
+          "name": "DOE SBIR 2020记录",
+          "url": "https://www.sbir.gov/awards/177094",
+          "status": "成功",
+          "note": "研发资助记录，非独立性能试验"
+        },
+        {
+          "name": "NSF SBIR 2024记录",
+          "url": "https://www.sbir.gov/awards/207806",
+          "status": "成功",
+          "note": "研发目标非商业结果"
+        },
+        {
+          "name": "Syrah新闻",
+          "url": "https://www.syrahresources.com.au/news",
+          "status": "成功",
+          "note": "可见最新11月29日，未确认新增认证"
+        },
+        {
+          "name": "NOVONIX新闻",
+          "url": "https://ir.novonixgroup.com/news-events/news-releases",
+          "status": "成功",
+          "note": "可见最新11月18日，未确认新商业承诺"
+        },
+        {
+          "name": "Merdeka披露",
+          "url": "https://merdekabattery.com/en/investor/announcements/information-disclosure",
+          "status": "成功",
+          "note": "可见最新11月17日，未确认新许可或实产"
+        },
+        {
+          "name": "ACP钴出口报道",
+          "url": "https://acp.cd/economie/la-rdc-suspend-la-commercialisation-du-cobalt-des-le-30-novembre-2026/",
+          "status": "成功",
+          "note": "11月24日旧通知；未确认恢复或出境"
         },
         {
           "name": "Cochilco日报索引",
           "url": "https://www.cochilco.cl/web/la-rueda-diaria/",
           "status": "成功",
-          "note": "最新12月4日，周末无更新。"
+          "note": "最新12月4日，无新同口径观察"
         },
         {
-          "name": "Syrah新闻入口",
-          "url": "https://www.syrahresources.com.au/news",
+          "name": "Fraunhofer ISE模拟器",
+          "url": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2026/energy-charts-data-platform-launches-price-simulator.html",
           "status": "成功",
-          "note": "最新可见11月29日；未取得新认证。"
+          "note": "10月1日工具原文；未复现12月5日媒体报道的具体反事实数值"
         },
         {
-          "name": "NOVONIX新闻入口",
-          "url": "https://ir.novonixgroup.com/news-events/news-releases",
+          "name": "pv magazine德国价格线索",
+          "url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/",
           "status": "成功",
-          "note": "恢复可读；最新可见11月18日访谈，未见新商业承诺。"
+          "note": "媒体转述；未找到原始情景结果，不升级"
         },
         {
-          "name": "Merdeka信息披露",
-          "url": "https://merdekabattery.com/en/investor/announcements/information-disclosure",
+          "name": "Energy-Storage.news Noon线索",
+          "url": "https://www.energy-storage.news/multi-day-energy-storage-startup-noon-energy-deploys-first-commercial-scale-ess-in-california-pilot/",
           "status": "成功",
-          "note": "最新可见11月17日；未取得新许可或实产。"
-        },
-        {
-          "name": "ACP钴出口旧公告",
-          "url": "https://acp.cd/economie/la-rdc-suspend-la-commercialisation-du-cobalt-des-le-30-novembre-2026/",
-          "status": "成功",
-          "note": "旧通知报道可读；公开检索未取得新恢复决定，未验证实际出境。"
-        },
-        {
-          "name": "Rice大学铜集流体替代研究",
-          "url": "https://news.rice.edu/news/2026/lighter-materials-could-lead-more-powerful-lithium-ion-batteries",
-          "status": "成功",
-          "note": "11月30日原始研究新闻，12月4日媒体线索；ACS论文访问失败，不升格为深度分析。"
-        },
-        {
-          "name": "ACS论文",
-          "url": "https://pubs.acs.org/aaemcq/article/doi/10.1021/acsaem.6c02144/5450443/Lightweight-CNT-Fabric-Current-Collectors-Enabling",
-          "status": "访问失败",
-          "note": "原文不可读，不绕过。"
-        },
-        {
-          "name": "RenewEconomy澳洲屋顶光伏线索",
-          "url": "https://reneweconomy.com.au/export-limits-eased-for-big-rooftop-pv-systems-as-batteries-flatten-solar-duck-curve/",
-          "status": "访问失败",
-          "note": "12月5日feed线索，未取得原文与官方文件，不进入结论。"
+          "note": "12月4日媒体线索，回原始公告"
         }
       ],
-      "social": "公开索引检索Benchmark Mineral Intelligence账号钴消息，未取得可读相关X原帖；其他账号未检查。",
-      "coverage": "未全量检查136家目录；独立feed快照2026-12-05T04:43:00Z，40/45成功、626累计线索、13首次发现。",
-      "prices": "新增0；铜铝镍维持12月4日、锂12月1日观察日期。",
-      "limitations": "ACS论文与RenewEconomy直连失败；未核验菲律宾ERC后续原件；本轮未访问全部机构、未取得内部合同或实产数据。"
+      "social": "按目录公开检索CATL及Fortescue账号，未取得相关可读X原帖；未检查其余账号。",
+      "coverage": "未全量检查136家机构；独立feed快照2026-12-06T04:16:57Z，40/45成功、628累计线索、7首次发现。",
+      "prices": "新增0；铜铝镍12月4日、锂12月1日观察日期维持。",
+      "limitations": "没有复现德国模拟器具体反事实结果；未核验菲律宾决议最终原件，未取得印尼APNI配额演讲原文；未获取钴出境或客户认证实绩；网页及JSON直连访问失败。"
     }
   },
   "events": [
+    {
+      "id": "noon-carbon-oxygen-pilot-20261202",
+      "category": "技术突破",
+      "title": "Noon Energy披露10MWh碳氧超长时储能现场示范，尚待光储联调",
+      "summary": "12月2日企业披露East Palo Alto第二套示范已进入现场运行测试。计划连接1MW光伏，组合系统目标50kW稳定供电、10MWh储能；10月14日投资支持方已披露同一项目规模，不重复计为新增项目。",
+      "impact": "条件性研判：超过百小时的储能路线若能实现可靠低成本交付，可能与LFP短时调节互补或竞争多日能源移峰；不是现有锂电订单损失。",
+      "action": "追踪光伏联调、净AC往返效率、启动/爬坡、容量衰减、可用率及持续供电验证。",
+      "entity": "Noon Energy Inc.",
+      "country": "美国",
+      "published_at": "2026-12-02",
+      "event_date": null,
+      "priority": "P1",
+      "evidence_level": "企业披露",
+      "source_name": "Noon Energy",
+      "source_url": "https://www.noon.energy/post/noon-energy-deploys-first-commercial-scale-100-hour-energy-storage-system",
+      "verified_at": "2026-12-07T08:31:40+08:00",
+      "metrics": [
+        {
+          "label": "示范储能容量（披露）",
+          "value": 10,
+          "unit": "MWh"
+        },
+        {
+          "label": "组合系统目标稳定供电",
+          "value": 50,
+          "unit": "kW"
+        },
+        {
+          "label": "拟连接光伏",
+          "value": 1,
+          "unit": "MW"
+        }
+      ],
+      "lat": null,
+      "lon": null,
+      "source_ids": [
+        "noon-pilot-20261202",
+        "elemental-noon-20261014"
+      ],
+      "chain_node_ids": [
+        "ess_ac",
+        "grid_users",
+        "mine_ci_users"
+      ]
+    },
+    {
+      "id": "noon-meta-capacity-reservation-20260421",
+      "category": "竞争与合作",
+      "title": "Meta与Noon预留最高100GWh超长时储能容量，首期示范目标2028年",
+      "summary": "Noon 4月21日、Meta 4月27日分别披露最高1GW/100GWh容量预留，先行25MW/2.5GWh项目目标2028年完成；后续供货取决于首期项目成功。",
+      "impact": "条件性研判：AIDC采购对象可能从短时电池系统延伸至多日稳定供电方案；容量预留不是实际订单兑现、交付或宁德时代市场份额损失。",
+      "action": "按首期示范、具约束力的后续采购条件、项目融资、实际验收分别跟踪。",
+      "entity": "Noon Energy Inc. / Meta Platforms Inc.",
+      "country": "美国",
+      "published_at": "2026-04-21",
+      "event_date": null,
+      "priority": "P1",
+      "evidence_level": "企业披露",
+      "source_name": "Noon Energy",
+      "source_url": "https://www.noon.energy/post/noonenergyandmetapartnership",
+      "verified_at": "2026-12-07T08:31:40+08:00",
+      "metrics": [
+        {
+          "label": "容量预留上限",
+          "value": 100,
+          "unit": "GWh"
+        },
+        {
+          "label": "容量预留功率上限",
+          "value": 1,
+          "unit": "GW"
+        },
+        {
+          "label": "首期示范目标功率",
+          "value": 25,
+          "unit": "MW"
+        },
+        {
+          "label": "首期示范目标能量",
+          "value": 2.5,
+          "unit": "GWh"
+        }
+      ],
+      "lat": null,
+      "lon": null,
+      "source_ids": [
+        "noon-meta-20260421",
+        "meta-noon-20260427"
+      ],
+      "chain_node_ids": [
+        "ess_ac",
+        "grid_users",
+        "mine_ci_users"
+      ]
+    },
     {
       "id": "us-baaja-aidc-btm-storage-20261203",
       "category": "贸易与政策",
@@ -3238,8 +3363,8 @@
       "url": "https://acp.cd/economie/la-rdc-suspend-la-commercialisation-du-cobalt-des-le-30-novembre-2026/",
       "category": "定向研究核验",
       "status": "成功",
-      "last_checked": "2026-12-04T08:21:11+08:00",
-      "note": "复核11月24日旧公告；未取得新恢复决定。"
+      "last_checked": "2026-12-07T08:31:40+08:00",
+      "note": "11月24日旧通知；未确认恢复或出境"
     },
     {
       "name": "Terna",
@@ -3286,16 +3411,16 @@
       "url": "https://www.syrahresources.com.au/news",
       "category": "定向研究核验",
       "status": "成功",
-      "last_checked": "2026-12-06T08:52:58+08:00",
-      "note": "最新可见11月29日；未取得新认证。"
+      "last_checked": "2026-12-07T08:31:40+08:00",
+      "note": "可见最新11月29日，未确认新增认证"
     },
     {
       "name": "NOVONIX新闻入口",
       "url": "https://ir.novonixgroup.com/news-events/news-releases",
       "category": "定向研究核验",
       "status": "成功",
-      "last_checked": "2026-12-06T08:52:58+08:00",
-      "note": "恢复可读；最新可见11月18日访谈，未见新商业承诺。"
+      "last_checked": "2026-12-07T08:31:40+08:00",
+      "note": "可见最新11月18日，未确认新商业承诺"
     },
     {
       "name": "Glencore",
@@ -3406,8 +3531,8 @@
       "url": "https://merdekabattery.com/en/investor/announcements/information-disclosure",
       "category": "定向研究核验",
       "status": "成功",
-      "last_checked": "2026-12-06T08:52:58+08:00",
-      "note": "最新可见11月17日；未取得新许可或实产。"
+      "last_checked": "2026-12-07T08:31:40+08:00",
+      "note": "可见最新11月17日，未确认新许可或实产"
     },
     {
       "name": "ESDM",
@@ -3564,8 +3689,8 @@
       "url": "https://www.cochilco.cl/web/la-rueda-diaria/",
       "category": "定向研究核验",
       "status": "成功",
-      "last_checked": "2026-12-06T08:52:58+08:00",
-      "note": "最新12月4日，周末无更新。"
+      "last_checked": "2026-12-07T08:31:40+08:00",
+      "note": "最新12月4日，无新同口径观察"
     },
     {
       "name": "Reuters",
@@ -4119,6 +4244,102 @@
       "note": "12月5日feed线索，未取得原文与官方文件，不进入结论。",
       "category": "定向研究核验",
       "last_checked": "2026-12-06T08:52:58+08:00"
+    },
+    {
+      "name": "Noon第二示范",
+      "url": "https://www.noon.energy/post/noon-energy-deploys-first-commercial-scale-100-hour-energy-storage-system",
+      "category": "公开原文核验",
+      "status": "成功",
+      "last_checked": "2026-12-07T08:31:40+08:00",
+      "note": "12月2日公告正文可读；回溯补录"
+    },
+    {
+      "name": "Noon第一示范",
+      "url": "https://www.noon.energy/post/noonenergyannouncessuccessful100hourbattery",
+      "category": "公开原文核验",
+      "status": "成功",
+      "last_checked": "2026-12-07T08:31:40+08:00",
+      "note": "1月21日公告，页面4月17日更新"
+    },
+    {
+      "name": "Noon技术页",
+      "url": "https://www.noon.energy/technology",
+      "category": "公开原文核验",
+      "status": "成功",
+      "last_checked": "2026-12-07T08:31:40+08:00",
+      "note": "功率与能量架构；未取得独立成本测试"
+    },
+    {
+      "name": "Noon Meta合作",
+      "url": "https://www.noon.energy/post/noonenergyandmetapartnership",
+      "category": "公开原文核验",
+      "status": "成功",
+      "last_checked": "2026-12-07T08:31:40+08:00",
+      "note": "4月21日公告，后续供货有条件"
+    },
+    {
+      "name": "Meta原始公告",
+      "url": "https://about.fb.com/news/2026/04/powering-ai-strengthening-the-grid-space-solar-energy-and-long-duration-storage/",
+      "category": "公开原文核验",
+      "status": "成功",
+      "last_checked": "2026-12-07T08:31:40+08:00",
+      "note": "4月27日发布，页面列7月30日更新"
+    },
+    {
+      "name": "Elemental项目披露",
+      "url": "https://elementalimpact.com/noon-energy-from-local-resilience-to-large-scale-deployment/",
+      "category": "公开原文核验",
+      "status": "成功",
+      "last_checked": "2026-12-07T08:31:40+08:00",
+      "note": "10月14日，项目支持方非独立检测"
+    },
+    {
+      "name": "CEC会议材料",
+      "url": "https://www.energy.ca.gov/filebrowser/download/6367?fid=6367",
+      "category": "公开原文核验",
+      "status": "成功",
+      "last_checked": "2026-12-07T08:31:40+08:00",
+      "note": "36页文件，核对第2及31页图像；拟议文件、不同项目地点"
+    },
+    {
+      "name": "DOE SBIR 2020记录",
+      "url": "https://www.sbir.gov/awards/177094",
+      "category": "公开原文核验",
+      "status": "成功",
+      "last_checked": "2026-12-07T08:31:40+08:00",
+      "note": "研发资助记录，非独立性能试验"
+    },
+    {
+      "name": "NSF SBIR 2024记录",
+      "url": "https://www.sbir.gov/awards/207806",
+      "category": "公开原文核验",
+      "status": "成功",
+      "last_checked": "2026-12-07T08:31:40+08:00",
+      "note": "研发目标非商业结果"
+    },
+    {
+      "name": "Fraunhofer ISE模拟器",
+      "url": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2026/energy-charts-data-platform-launches-price-simulator.html",
+      "category": "公开原文核验",
+      "status": "成功",
+      "last_checked": "2026-12-07T08:31:40+08:00",
+      "note": "10月1日工具原文；未复现12月5日媒体报道的具体反事实数值"
+    },
+    {
+      "name": "pv magazine德国价格线索",
+      "url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/",
+      "category": "公开原文核验",
+      "status": "成功",
+      "last_checked": "2026-12-07T08:31:40+08:00",
+      "note": "媒体转述；未找到原始情景结果，不升级"
+    },
+    {
+      "name": "Energy-Storage.news Noon线索",
+      "url": "https://www.energy-storage.news/multi-day-energy-storage-startup-noon-energy-deploys-first-commercial-scale-ess-in-california-pilot/",
+      "category": "公开原文核验",
+      "status": "成功",
+      "last_checked": "2026-12-07T08:31:40+08:00",
+      "note": "12月4日媒体线索，回原始公告"
     }
   ],
   "price_history": [
