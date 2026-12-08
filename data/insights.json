@@ -1,15 +1,15 @@
 {
   "meta": {
-    "as_of": "2026-12-07",
+    "as_of": "2026-12-08",
     "title": "CATL产业链决策洞察",
     "scope": "公开产业投资视角；把事实、工程阶段和经营研判分别标识",
     "method": "企业/政府原文与独立研究交叉检查；时间轴保留发生日、披露日、未来目标的区别；不编造内部采购、船货或投资敞口",
-    "insight_count": 24,
-    "source_count": 118,
-    "review_notes": "过去24小时定向检索未获得足以新增的已核验事件；回溯补录12月2日Noon碳氧储能现场示范与4月Meta容量预留，研究多日与短时储能的任务边界。无新同口径价格；钴镍负极判断维持。",
-    "generated_at": "2026-12-07T08:31:40+08:00",
+    "insight_count": 25,
+    "source_count": 123,
+    "review_notes": "本轮回溯补录12月7日PPK自愿管理公告（北京时间06:51早于窗口）及澳洲户储政策/安装数据，公告PDF访问失败、公开文本镜像留有边界。新增12月7日铜铝镍3项真实价格，锂仍为12月1日；未取得钴出口恢复、印尼新许可或海外负极认证证据。",
+    "generated_at": "2026-12-08T08:04:10+08:00",
     "editorial_note": "重点议题连接事实、时间线、材料节点、经营问题及判断更新条件；条件为研究规则，不表示已触发自动预警或掌握内部敞口。",
-    "decision_checkpoint_count": 55
+    "decision_checkpoint_count": 57
   },
   "sources": [
     {
@@ -1188,9 +1188,292 @@
       "type": "政府研发资助记录",
       "verified_at": "2026-12-07",
       "note": "授予年度2020、项目起止2021-04-21至2022-04-20；发布日期未披露，不将授予年视为公布日。"
+    },
+    {
+      "id": "ppk-powerplus-administration-20261207",
+      "title": "PPK Group — PowerPlus Energy placed into voluntary administration",
+      "publisher": "PPK Group（ASX公告公开文本镜像：Listcorp）",
+      "published_at": "2026-12-07",
+      "url": "https://www.listcorp.com/asx/ppk/ppk-group/news/powerplus-energy-placed-into-voluntary-administration-3448246.html",
+      "type": "企业披露（公开文本镜像）",
+      "verified_at": "2026-12-08",
+      "note": "页面包含董事会授权公告全文式文本但标记AI Summary；ASX及Aspect Huntley PDF直连失败。与InvestSMART披露索引及公开媒体交叉核对；不声称已核验PDF签章。公告09:51 AEDT（北京时间06:51，窗口前），本轮由12月7日媒体发现。"
+    },
+    {
+      "id": "ppe-arena-grant-20260421",
+      "title": "PowerPlus Energy awarded $2.3m ARENA grant to expand local battery pack manufacturing",
+      "publisher": "PowerPlus Energy",
+      "published_at": "2026-04-21",
+      "url": "https://www.powerplus-energy.com.au/arena-grant/",
+      "type": "企业原始公告",
+      "verified_at": "2026-12-08",
+      "note": "官网日期4月21日；2.3百万澳元为公司公布的四舍五入金额，150MWh/年为电池模块目标，不是电芯或已投产产量。"
+    },
+    {
+      "id": "cer-qcmr-q3-2026",
+      "title": "Quarterly Carbon Market Report September quarter 2026 — highlights",
+      "publisher": "Australian Clean Energy Regulator",
+      "published_at": "2026-11-26",
+      "url": "https://cer.gov.au/markets/reports-and-data/quarterly-carbon-market-reports/quarterly-carbon-market-report-september-quarter-2026",
+      "type": "政府原始披露",
+      "verified_at": "2026-12-08",
+      "note": "报告期7–9月，报告索引确认11月26日发布；10.3GWh是截至Q3批准的当年安装容量，13–15.5GWh为预测。"
+    },
+    {
+      "id": "cer-qcmr-q2-2026-consumer",
+      "title": "Quarterly Carbon Market Report June quarter 2026 — Consumer energy resources",
+      "publisher": "Australian Clean Energy Regulator",
+      "published_at": "2026-09-09",
+      "url": "https://cer.gov.au/markets/reports-and-data/quarterly-carbon-market-reports/quarterly-carbon-market-report-june-quarter-2026/consumer-energy-resources",
+      "type": "政府原始披露",
+      "verified_at": "2026-12-08",
+      "note": "索引列9月9日；安装统计有12个月STC创建时限，后续修订。"
+    },
+    {
+      "id": "cochilco-daily-20261207",
+      "title": "Cochilco La Rueda — 7 diciembre 2026",
+      "publisher": "Comisión Chilena del Cobre (Cochilco)",
+      "published_at": "2026-12-07",
+      "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17147/rueda-07-12-2026.pdf",
+      "type": "政府公开行情汇编",
+      "verified_at": "2026-12-08",
+      "note": "已读取PDF及第1页图像；铜铝镍现金参考价观察日12月7日，锂仍为12月1日。"
     }
   ],
   "insights": [
+    {
+      "id": "australia-home-battery-local-assembly-financial-resilience",
+      "title": "澳洲户储需求增长与本地模块制造困境并存：PowerPlus管理程序揭示投资和经营韧性的区别",
+      "thesis": "研判：消费端装机增长、制造补贴与企业自由现金流是不同变量。PowerPlus的管理程序说明本地装配的有效销量、价格、渠道和债务期限共同决定资产价值；不能以市场扩容或政府资助直接证明本地投资有回报。",
+      "why_now": "12月7日独立feed首次发现媒体线索；PPK公告同日09:51 AEDT（北京时间06:51，早于本次24小时窗口约73分钟），属于近期新证据补录，非窗口内新公告。与4月公司扩产公告、CER二三季度实际安装统计交叉研究。",
+      "as_of": "2026-12-08",
+      "categories": [
+        "竞争与合作",
+        "供需平衡",
+        "贸易与政策"
+      ],
+      "tags": [
+        "澳大利亚",
+        "户储",
+        "本地制造",
+        "经营现金流",
+        "债务重组"
+      ],
+      "chain_routes": [
+        "ess",
+        "lfp"
+      ],
+      "chain_node_ids": [
+        "ess_dc",
+        "ess_ac",
+        "mine_ci_users",
+        "lfp",
+        "li_carbonate",
+        "natural_anode",
+        "synthetic_anode"
+      ],
+      "related_event_ids": [
+        "ppk-powerplus-voluntary-administration-20261207"
+      ],
+      "timeline": [
+        {
+          "date": "2026-04-21",
+          "event": "PowerPlus官网披露获约230万澳元ARENA资助，拟投入670万澳元开展模块装配半自动化，未来两年目标150MWh/年。",
+          "stage": "获资助与扩产计划，不是已投产",
+          "source_ids": [
+            "ppe-arena-grant-20260421"
+          ]
+        },
+        {
+          "date": "2026-05-01",
+          "event": "CER季度报告确认STC激励调整实施，容量分档改变终端激励，4月抢装后平均系统容量下降。",
+          "stage": "政策实际实施及历史安装观察",
+          "source_ids": [
+            "cer-qcmr-q2-2026-consumer"
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "event": "CER公布截至三季度当年已安装并获批10.3GWh户储，全年预测上调至13–15.5GWh。",
+          "stage": "报告期统计与全年预测分别记录",
+          "source_ids": [
+            "cer-qcmr-q3-2026"
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "event": "PPK披露子公司进入自愿管理程序，贷款方重组谈判未果。",
+          "stage": "公司公告公开文本镜像；并非清算决定",
+          "source_ids": [
+            "ppk-powerplus-administration-20261207"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "text": "PPK披露PowerPlus FY26有小幅经营利润，但6月起月度销售同比下滑超过55%；持续到11月，主要有担保贷款方重组谈判未果。公司对政策与进口的解释是管理层归因。",
+          "source_ids": [
+            "ppk-powerplus-administration-20261207"
+          ]
+        },
+        {
+          "text": "PPK累计投入280万澳元股权及180万澳元股东贷款（不含资本化利息），预计确认非现金损失，本期预计无进一步现金流出；最终损失仍取决于管理程序。",
+          "source_ids": [
+            "ppk-powerplus-administration-20261207"
+          ]
+        },
+        {
+          "text": "PowerPlus 4月官网披露约230万澳元资助、670万澳元半自动化项目和150MWh/年模块产能目标；未证实实际提款、达产或销量。",
+          "source_ids": [
+            "ppe-arena-grant-20260421"
+          ]
+        },
+        {
+          "text": "CER 9月9日Q2报告：4月截至当季末获批约7.8万套/2.8GWh；5–6月平均单套由4月36kWh降至23kWh。11月26日Q3报告：2026年至Q3已安装获批10.3GWh，全年预测13–15.5GWh。统计有审批时差，不是12月实时市场。",
+          "source_ids": [
+            "cer-qcmr-q2-2026-consumer",
+            "cer-qcmr-q3-2026"
+          ]
+        }
+      ],
+      "effect_chain": [
+        {
+          "step": "终端激励与产品结构",
+          "text": "容量分档补贴改变家庭设备选型与安装时间；行业总量增长可与平均系统规模下降并存。",
+          "kind": "事实与机制",
+          "source_ids": [
+            "cer-qcmr-q2-2026-consumer",
+            "cer-qcmr-q3-2026"
+          ]
+        },
+        {
+          "step": "当地制造的有效需求",
+          "text": "若标准化进口成品价格更具竞争力，本地模块装配可能无法将总市场增长转化为自身销量；公司归因不能替代独立进口量、市场份额和成本数据。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "ppk-powerplus-administration-20261207",
+            "ppe-arena-grant-20260421",
+            "cer-qcmr-q3-2026"
+          ]
+        },
+        {
+          "step": "制造与财务杠杆",
+          "text": "名义产能和资本补助不等于有效利用率。销量下滑会压缩固定费用吸收，若叠加债务到期、库存或回款压力，企业可能无法融资维持运营。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "ppk-powerplus-administration-20261207",
+            "ppe-arena-grant-20260421"
+          ]
+        },
+        {
+          "step": "CATL观察",
+          "text": "比较电芯供应、系统出口、当地集成和服务合作时，要把认证、售后履约、销售渠道、资产负债结构与可执行订单分别验证；并非该企业已确认CATL业务关系。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "ppk-powerplus-administration-20261207",
+            "ppe-arena-grant-20260421",
+            "cer-qcmr-q3-2026",
+            "cer-qcmr-q2-2026-consumer"
+          ]
+        }
+      ],
+      "catl_relevance": [
+        {
+          "dimension": "市场",
+          "point": "区分行业获批安装规模和特定企业的销量，不能用市场总增长代替订单预测。"
+        },
+        {
+          "dimension": "资本",
+          "point": "当地装配项目需独立验证单位贡献、固定成本吸收、营运资金、贷款到期及股东支持条件。"
+        },
+        {
+          "dimension": "供应与服务",
+          "point": "若当地伙伴进入管理程序，应研究质保和存量服务连续性及替代渠道，前提是实际合作关系得到授权确认。"
+        }
+      ],
+      "counterpoint": "单家企业的管理程序不是澳洲本地制造整体失败，也不是低价进口唯一造成的结果。CER数据有审批滞后；未取得产品级价格、实际债务重组条款、资助提款或CATL商业关系；自愿管理不等于已清算。PPK公告PDF未直读，镜像文本有明确限制。",
+      "watch_signals": [
+        {
+          "indicator": "管理程序结果及经营连续性",
+          "interpretation": "区分持续经营、资产出售或清算；核实质保服务主体。",
+          "observation_source": "PPK后续ASX公告、ASIC公开通知及管理人公开披露",
+          "frequency": "重大公告时，建议每周复核",
+          "decision_use": "评价当地合作伙伴经营和售后风险",
+          "source_ids": [
+            "ppk-powerplus-administration-20261207"
+          ]
+        },
+        {
+          "indicator": "户储批准安装量、平均容量与STC政策",
+          "interpretation": "区分终端需求、政策前置和产品规格变化；等待后续修订。",
+          "observation_source": "CER季度报告和公开安装统计",
+          "frequency": "季度及政策调整时",
+          "decision_use": "更新当地市场需求与产品组合假设",
+          "source_ids": [
+            "cer-qcmr-q2-2026-consumer",
+            "cer-qcmr-q3-2026"
+          ]
+        },
+        {
+          "indicator": "模块合格销量、产能利用率、单位贡献和债务期限",
+          "interpretation": "验证本地资产是否具有不依赖一次性补助的经济性；非公开数据不推算。",
+          "observation_source": "企业财务与项目披露；必要时仅由授权团队尽调",
+          "frequency": "季度财报及重大融资披露",
+          "decision_use": "判断本地集成合作与资产投资的条件",
+          "source_ids": [
+            "ppk-powerplus-administration-20261207",
+            "ppe-arena-grant-20260421"
+          ]
+        }
+      ],
+      "management_question": "本地集成能力带来的市场准入、质保与交付价值，是否能覆盖销量波动、固定成本、营运资金和债务到期风险？什么业务可通过轻资产合作而非自建实现？",
+      "source_ids": [
+        "ppk-powerplus-administration-20261207",
+        "ppe-arena-grant-20260421",
+        "cer-qcmr-q3-2026",
+        "cer-qcmr-q2-2026-consumer"
+      ],
+      "claimconfidence": {
+        "facts": "CER政府原始报告、PowerPlus官网原始公告和PPK公开公告文本镜像；PPK PDF直连失败，保留来源限制。",
+        "analysis": "条件性投资与经营研判，不假定CATL有持股、采购、订单或售后敞口。"
+      },
+      "material_exposure": [
+        {
+          "material": "LFP正极、锂盐、天然或人造石墨负极及储能模块",
+          "mechanism": "若终端采用LFP且实际合格模块交付增加，将通过电芯和模块采购间接形成材料需求；当地装配不必然代表当地电芯或材料制造。",
+          "boundary": "企业官网披露的是模块扩产目标；未取得实际电芯来源、化学配方、订单或材料吨位；LFP路线仅作为储能对照，不代表每个产品。",
+          "source_ids": [
+            "ppe-arena-grant-20260421",
+            "cer-qcmr-q3-2026"
+          ]
+        }
+      ],
+      "decision_checkpoints": [
+        {
+          "signal": "当地储能模块制造的独立经营韧性",
+          "current_reading": "PPK披露销售显著下滑、债务谈判失败并进入管理；削弱该企业样本经营韧性，不外推行业。",
+          "upgrade_when": "管理方案保留经营能力且后续证实稳定合格订单、正经营现金流、债务期限与现金匹配。",
+          "downgrade_when": "业务停止、清算、合同终止或债务及质保责任进一步恶化。",
+          "decision_use": "确定当地合作资产的经营和融资尽调深度",
+          "source_ids": [
+            "ppk-powerplus-administration-20261207",
+            "ppe-arena-grant-20260421"
+          ]
+        },
+        {
+          "signal": "澳洲户储实际需求增长转化为合格商业机会",
+          "current_reading": "CER三季度数据证实安装增长，单家企业销售下滑说明行业容量不等于企业订单；维持需求方向，分开供给竞争。",
+          "upgrade_when": "后续获批安装持续增长并有可执行、盈利且能履约的具体合同证据。",
+          "downgrade_when": "安装增长放缓、政策收紧或实际合同价格、渠道和成本使可执行需求恶化。",
+          "decision_use": "分别更新市场容量和企业可获取需求",
+          "source_ids": [
+            "cer-qcmr-q2-2026-consumer",
+            "cer-qcmr-q3-2026",
+            "ppk-powerplus-administration-20261207"
+          ]
+        }
+      ]
+    },
     {
       "id": "carbon-oxygen-ldes-aidc-duration-segmentation",
       "title": "AIDC超长时储能：Noon碳氧路线走向现场验证，功率与能量解耦可能重排系统价值",
@@ -4994,9 +5277,9 @@
     {
       "id": "copper-price-foil-conversion-working-capital",
       "title": "铜铝镍同步回落：基价变化与加工费、库存周期共同决定成本",
-      "thesis": "研判：12月4日铜现金参考价12106.5美元/吨，较前日下降1.38%，仍高于11月24日；LME开盘库存343825吨，减少3700吨。铜、镍回落而铝反弹，材料成本传导需按品种、加工费、规格和合同定价窗口分别判断。",
-      "why_now": "12月4日Cochilco日报新增铜铝镍三项观察，锂仍为12月1日。",
-      "as_of": "2026-12-06",
+      "thesis": "研判：12月7日铜现金参考价12075.5美元/吨，较12月4日下降0.26%，仍高于11月24日0.34%；LME开盘库存340650吨，减少3175吨。铜铝镍同跌，但实际箔材和镍盐成本需区分加工费、规格与合同定价窗口。",
+      "why_now": "12月7日Cochilco日报新增铜、铝、镍现金参考价，碳酸锂仍为12月1日；价格和库存同步下行不能单独确认供需缺口。",
+      "as_of": "2026-12-08",
       "categories": [
         "原材料",
         "供需平衡"
@@ -5111,6 +5394,13 @@
           "source_ids": [
             "cochilco-weekly-20261204"
           ]
+        },
+        {
+          "text": "12月7日LME铜12075.5、铝2960.5、镍15270美元/吨，较12月4日分别−0.26%、−1.23%、−1.04%；铜开盘库存340650吨，减少3175吨（−0.92%）。南美FOB碳酸锂仍为12月1日14.95美元/公斤。",
+          "source_ids": [
+            "cochilco-daily-20261207",
+            "cochilco-daily-20261204"
+          ]
         }
       ],
       "timeline": [
@@ -5206,6 +5496,15 @@
           "stage": "周报摘要补录，同一现货观察不重复记价",
           "source_ids": [
             "cochilco-weekly-20261204"
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "event": "铜铝镍现金参考价同步下降，LME铜开盘库存继续回落。",
+          "stage": "公开市场观察，非实际采购价",
+          "source_ids": [
+            "cochilco-daily-20261207",
+            "cochilco-daily-20261204"
           ]
         }
       ],
@@ -5339,7 +5638,8 @@
         "cochilco-daily-20261202",
         "cochilco-daily-20261203",
         "cochilco-daily-20261204",
-        "cochilco-weekly-20261204"
+        "cochilco-weekly-20261204",
+        "cochilco-daily-20261207"
       ],
       "claimconfidence": {
         "facts": "高：政府公开价格汇编与上市公司原始年报；价格保留真实观察日",
@@ -5348,7 +5648,7 @@
       "decision_checkpoints": [
         {
           "signal": "金属降价传到合格铜箔采购成本",
-          "current_reading": "12月4日铜12106.5美元/吨，较前日下降1.38%，仍较11月24日高0.59%。库存下降与价格下降同时出现；不能认定长期降价或实际铜箔降本。",
+          "current_reading": "12月7日铜12075.5美元/吨，较12月4日下降0.26%，仍较11月24日高0.34%；铜价和交易所开盘库存同时回落。只更新基价观察，不确认铜箔实际降本。",
           "upgrade_when": "金属基价持续下降，且实际适用品种的加工费与合同定价窗口支持降价传导。",
           "downgrade_when": "加工费、产品结构、定价时差或认证要求抵消金属降价时，削弱直接降本判断。",
           "decision_use": "分别观察金属基价、加工价值与采购时间窗口；采购端结论还需内部合同。",
@@ -5362,7 +5662,8 @@
             "cochilco-daily-20261201",
             "cochilco-daily-20261202",
             "cochilco-daily-20261203",
-            "cochilco-daily-20261204"
+            "cochilco-daily-20261204",
+            "cochilco-daily-20261207"
           ]
         },
         {
