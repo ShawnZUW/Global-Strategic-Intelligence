@@ -1,15 +1,15 @@
 {
   "meta": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "title": "CATL产业链决策洞察",
     "scope": "公开产业投资视角；把事实、工程阶段和经营研判分别标识",
     "method": "企业/政府原文与独立研究交叉检查；时间轴保留发生日、披露日、未来目标的区别；不编造内部采购、船货或投资敞口",
-    "insight_count": 25,
-    "source_count": 123,
-    "review_notes": "本轮回溯补录12月7日PPK自愿管理公告（北京时间06:51早于窗口）及澳洲户储政策/安装数据，公告PDF访问失败、公开文本镜像留有边界。新增12月7日铜铝镍3项真实价格，锂仍为12月1日；未取得钴出口恢复、印尼新许可或海外负极认证证据。",
-    "generated_at": "2026-12-08T08:04:10+08:00",
+    "insight_count": 26,
+    "source_count": 127,
+    "review_notes": "本轮通过独立feed回溯补录11月17日Moment Nova梯次储能产品披露，UL机构历史标准说明支持认证层级机制；未确认实际交付或产品证书范围。新增12月8日铜铝镍3项同口径价格，南美FOB锂观察仍12月1日。LGES复产、BYD钠电测试媒体线索未取得原始公告，未写入事实层。未取得钴出口恢复、印尼实产或海外负极新增认证证据。",
+    "generated_at": "2026-12-09T08:55:58+08:00",
     "editorial_note": "重点议题连接事实、时间线、材料节点、经营问题及判断更新条件；条件为研究规则，不表示已触发自动预警或掌握内部敞口。",
-    "decision_checkpoint_count": 57
+    "decision_checkpoint_count": 59
   },
   "sources": [
     {
@@ -1238,9 +1238,272 @@
       "type": "政府公开行情汇编",
       "verified_at": "2026-12-08",
       "note": "已读取PDF及第1页图像；铜铝镍现金参考价观察日12月7日，锂仍为12月1日。"
+    },
+    {
+      "id": "moment-nova-20261117",
+      "title": "Moment Energy Unveils Nova",
+      "publisher": "Moment Energy",
+      "published_at": "2026-11-17",
+      "url": "https://www.momentenergy.com/news/nova",
+      "type": "企业原始披露",
+      "verified_at": "2026-12-09",
+      "note": "企业披露UL认证、已开始生产和2027Q1首批交付计划；未独立取得证书范围及交付记录。"
+    },
+    {
+      "id": "ul-repurposing-20221010",
+      "title": "UL Certification Helps Promote Repurposing of Electric Vehicle (EV) Batteries",
+      "publisher": "UL Solutions",
+      "published_at": "2022-10-10",
+      "url": "https://www.ul.com/news/ul-certification-helps-promote-repurposing-electric-vehicle-ev-batteries",
+      "type": "认证机构公开技术说明",
+      "verified_at": "2026-12-09",
+      "note": "独立标准机制基线；解释UL 1974设施、1973电池、9540系统的不同范围；不等于Nova证书原件。"
+    },
+    {
+      "id": "moment-nova-spec",
+      "title": "Nova BESS product specifications",
+      "publisher": "Moment Energy",
+      "published_at": null,
+      "url": "https://www.momentenergy.com/nova",
+      "type": "企业产品规格",
+      "verified_at": "2026-12-09",
+      "note": "页面无明确发布日期；500kWh、最大200kW。与企业发布公告并非独立发布者。"
+    },
+    {
+      "id": "cochilco-daily-20261208",
+      "title": "Cochilco La Rueda — 8 diciembre 2026",
+      "publisher": "Comisión Chilena del Cobre (Cochilco)",
+      "published_at": "2026-12-08",
+      "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17149/rueda-08-12-2026-2.pdf",
+      "type": "政府公开行情汇编",
+      "verified_at": "2026-12-09",
+      "note": "已核对PDF文本及第1页图像；铜铝镍实际观察日12月8日，锂仍12月1日。"
     }
   ],
   "insights": [
+    {
+      "id": "second-life-ess-certified-supply-economics",
+      "title": "退役动力电池梯次利用：Nova从分选认证走向系统产品，合格剩余寿命比来料吨数更重要",
+      "thesis": "研判：梯次利用可以把仍有使用价值的退役动力包转为工商业储能，但需要分别验证来料资格、分选合格率、系统认证、剩余寿命与长期质保成本；其价值不同于直接材料回收。企业称Nova已生产并可接单，首批交付仍是未来计划。",
+      "why_now": "12月8日独立feed收录12月7日专业媒体线索，回溯核验11月17日Moment公告及UL认证机构2022年机制说明和当前产品规格。为历史补录，不算过去24小时新产品发布。",
+      "as_of": "2026-12-09",
+      "categories": [
+        "技术突破",
+        "竞争与合作",
+        "供需平衡"
+      ],
+      "tags": [
+        "梯次利用",
+        "退役动力包",
+        "UL 1974",
+        "UL 1973",
+        "UL 9540",
+        "工商业储能"
+      ],
+      "chain_routes": [
+        "recycling",
+        "ess"
+      ],
+      "chain_node_ids": [
+        "ev_pack",
+        "scrap",
+        "reuse",
+        "ess_dc",
+        "ess_ac",
+        "mine_ci_users",
+        "mechanical_recycle",
+        "hydro_recycle"
+      ],
+      "related_event_ids": [
+        "moment-nova-launch-20261117"
+      ],
+      "timeline": [
+        {
+          "date": "2022-10-10",
+          "event": "UL公开说明梯次利用设施分选评级及后续电池、系统认证的区别。",
+          "stage": "标准机制历史基线",
+          "source_ids": [
+            "ul-repurposing-20221010"
+          ]
+        },
+        {
+          "date": "2026-11-17",
+          "event": "Moment发布Nova，称已开始生产并具备相关认证、接受订单。",
+          "stage": "企业披露；不等于已交付",
+          "source_ids": [
+            "moment-nova-20261117"
+          ]
+        },
+        {
+          "date": "2027-Q1",
+          "event": "公司计划首批Nova交付。",
+          "stage": "未来目标",
+          "source_ids": [
+            "moment-nova-20261117"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "text": "11月17日Moment称Nova已在Megafactory 1开始生产并接受订单，首批交付计划为2027年第一季度。未取得实际订单量、出货或验收记录。",
+          "source_ids": [
+            "moment-nova-20261117"
+          ]
+        },
+        {
+          "text": "产品页列额定500kWh、最大功率200kW，额定能量除以最大功率为2.5小时理论比值，不是实测放电时长或AC净交付保证。",
+          "source_ids": [
+            "moment-nova-spec"
+          ]
+        },
+        {
+          "text": "公司披露设施获UL 1974认证、电池及系统分别获UL 1973和UL 9540认证，并进行了UL 9540A测试；UL机构公开说明明确设施认证不能替代新用途电池和系统认证。未查验Nova具体证书编号、版本或测试报告。",
+          "source_ids": [
+            "moment-nova-20261117",
+            "ul-repurposing-20221010",
+            "moment-nova-spec"
+          ]
+        }
+      ],
+      "effect_chain": [
+        {
+          "step": "来料分流",
+          "text": "退役包需按健康状态、可追溯性和安全状况筛选，适用的包进入梯次利用，不适用的可进入材料回收；不能以退役吨数等同合格容量。",
+          "kind": "机制研判",
+          "source_ids": [
+            "ul-repurposing-20221010"
+          ]
+        },
+        {
+          "step": "系统化",
+          "text": "分选评级之后仍需要适配BMS、电气、热管理及新用途认证，才可能成为可销售储能系统。",
+          "kind": "机制研判",
+          "source_ids": [
+            "moment-nova-20261117",
+            "ul-repurposing-20221010",
+            "moment-nova-spec"
+          ]
+        },
+        {
+          "step": "经营兑现",
+          "text": "若可用容量、剩余寿命及故障率支持长期质保，低来料成本可能带来竞争力；若分选拒收、重构和补容成本高，优势可能消失。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "moment-nova-20261117",
+            "ul-repurposing-20221010",
+            "moment-nova-spec"
+          ]
+        },
+        {
+          "step": "CATL观察",
+          "text": "评估退役包在梯次利用和回收之间的最优分流、数据追溯服务及与系统集成伙伴的合作价值；不假设实际来料或合同关系。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "moment-nova-20261117",
+            "ul-repurposing-20221010",
+            "moment-nova-spec"
+          ]
+        }
+      ],
+      "catl_relevance": [
+        {
+          "dimension": "技术",
+          "point": "电池健康诊断、历史运行数据、异构包适配及安全验证可能成为梯次利用关键能力。 "
+        },
+        {
+          "dimension": "资本",
+          "point": "以每合格可交付kWh的全寿命成本比较梯次系统与新电芯系统，不以退役料购置价独立定价。"
+        },
+        {
+          "dimension": "材料",
+          "point": "梯次利用延迟材料回收，可能在特定场景替代部分新电芯需求；规模及化学体系尚未核实。"
+        }
+      ],
+      "counterpoint": "产品认证只涉及相应范围和条件，不能证明成本领先、实际交付、保险承保、所有安装获批或项目税收抵免资格；公司未在所读文件披露来料化学配方、合格率、剩余寿命分布或实际商业成本。不主张全球首家、唯一税收资格或CATL关系。",
+      "watch_signals": [
+        {
+          "indicator": "首批实际交付及客户验收",
+          "interpretation": "核实从产品发布向商业履约转化，不能仅按订单可接受推算出货。",
+          "observation_source": "Moment官网后续交付公告、客户原始项目披露",
+          "frequency": "建议每月及重大公告时",
+          "decision_use": "更新梯次产品商业成熟度",
+          "source_ids": [
+            "moment-nova-20261117"
+          ]
+        },
+        {
+          "indicator": "设施、产品认证范围及来料分选质量",
+          "interpretation": "核实认证型号、范围、剩余寿命和实际合格率；非公开指标只由授权团队尽调。",
+          "observation_source": "UL公开说明、企业证书及授权项目记录",
+          "frequency": "建议在产品或认证变化时",
+          "decision_use": "确定安全及来料准入边界",
+          "source_ids": [
+            "moment-nova-20261117",
+            "ul-repurposing-20221010",
+            "moment-nova-spec"
+          ]
+        },
+        {
+          "indicator": "补容、故障和质保成本",
+          "interpretation": "对比同等可用能量、功率、寿命与可靠性的新电芯方案。",
+          "observation_source": "企业规格、客户验收与授权运行数据",
+          "frequency": "建议季度及项目验收时",
+          "decision_use": "比较梯次利用、材料回收与新电池方案",
+          "source_ids": [
+            "moment-nova-20261117",
+            "moment-nova-spec"
+          ]
+        }
+      ],
+      "management_question": "如何按每一批退役电池的剩余寿命和可追溯性，比较梯次利用、直接回收及继续使用的风险调整价值？系统集成、数据和质保责任应由谁承担？",
+      "source_ids": [
+        "moment-nova-20261117",
+        "ul-repurposing-20221010",
+        "moment-nova-spec"
+      ],
+      "claimconfidence": {
+        "facts": "企业原始公告及产品页；UL独立公开说明支持认证层级机制，但非Nova证书核验。",
+        "analysis": "条件性研究，不假定CATL敞口、不推导材料吨位或税收资格。"
+      },
+      "material_exposure": [
+        {
+          "material": "退役动力电池包、可利用模块与回收来料",
+          "mechanism": "合格退役包可暂时转移到储能用途；无法适配的包可走材料回收，影响回收料释放时点。",
+          "boundary": "未确认Nova具体LFP/NMC配方，不能量化锂、镍、钴或石墨需求及回收量。",
+          "source_ids": [
+            "moment-nova-20261117",
+            "ul-repurposing-20221010",
+            "moment-nova-spec"
+          ]
+        }
+      ],
+      "decision_checkpoints": [
+        {
+          "signal": "梯次利用系统的可持续商业交付能力",
+          "current_reading": "企业披露生产和接单状态，认证机构说明支持认证机制；首批交付目标尚未兑现。",
+          "upgrade_when": "取得实际项目交付和验收、长期可用率及质保履约证据。",
+          "downgrade_when": "交付延迟、认证范围受限、故障或补容成本明显侵蚀经济性。",
+          "decision_use": "区分可销售产品和已验证规模化经营能力",
+          "source_ids": [
+            "moment-nova-20261117",
+            "ul-repurposing-20221010",
+            "moment-nova-spec"
+          ]
+        },
+        {
+          "signal": "合格退役包相对于新电芯的风险调整经济性",
+          "current_reading": "尚无真实来料成本、分选合格率及剩余寿命分布，维持条件性判断。",
+          "upgrade_when": "实际分选合格率和可交付寿命支撑同等服务成本低于新电芯。",
+          "downgrade_when": "筛选、重构、质保、失效及更换成本抵消来料节约。",
+          "decision_use": "决定梯次利用与材料回收分流的尽调深度",
+          "source_ids": [
+            "moment-nova-20261117",
+            "ul-repurposing-20221010",
+            "moment-nova-spec"
+          ]
+        }
+      ]
+    },
     {
       "id": "australia-home-battery-local-assembly-financial-resilience",
       "title": "澳洲户储需求增长与本地模块制造困境并存：PowerPlus管理程序揭示投资和经营韧性的区别",
@@ -5276,10 +5539,10 @@
     },
     {
       "id": "copper-price-foil-conversion-working-capital",
-      "title": "铜铝镍同步回落：基价变化与加工费、库存周期共同决定成本",
-      "thesis": "研判：12月7日铜现金参考价12075.5美元/吨，较12月4日下降0.26%，仍高于11月24日0.34%；LME开盘库存340650吨，减少3175吨。铜铝镍同跌，但实际箔材和镍盐成本需区分加工费、规格与合同定价窗口。",
-      "why_now": "12月7日Cochilco日报新增铜、铝、镍现金参考价，碳酸锂仍为12月1日；价格和库存同步下行不能单独确认供需缺口。",
-      "as_of": "2026-12-08",
+      "title": "铜微升、铝镍回落：基价、加工费与库存周期不能混为实际降本",
+      "thesis": "研判：12月8日铜现金参考价12095.5美元/吨，较7日上涨0.17%；铝2949美元/吨（−0.39%），镍15065美元/吨（−1.34%）。LME铜开盘库存338925吨，下降1725吨。实际箔材和镍盐成本取决于规格、加工费与合同窗口，维持条件性成本判断。",
+      "why_now": "12月8日Cochilco日报提供三个新同口径价格；南美FOB锂仍为12月1日观察，不能刷新日期。",
+      "as_of": "2026-12-09",
       "categories": [
         "原材料",
         "供需平衡"
@@ -5401,6 +5664,13 @@
             "cochilco-daily-20261207",
             "cochilco-daily-20261204"
           ]
+        },
+        {
+          "text": "12月8日铜12095.5、铝2949、镍15065美元/吨，较12月7日分别+0.17%、−0.39%、−1.34%；LME铜开盘库存338925吨，减少1725吨（−0.51%）。碳酸锂仍为12月1日14.95美元/公斤。",
+          "source_ids": [
+            "cochilco-daily-20261208",
+            "cochilco-daily-20261207"
+          ]
         }
       ],
       "timeline": [
@@ -5506,6 +5776,15 @@
             "cochilco-daily-20261207",
             "cochilco-daily-20261204"
           ]
+        },
+        {
+          "date": "2026-12-08",
+          "event": "铜微升而铝镍回落，LME铜开盘库存减少。",
+          "stage": "日度实际参考价；非采购价",
+          "source_ids": [
+            "cochilco-daily-20261208",
+            "cochilco-daily-20261207"
+          ]
         }
       ],
       "material_exposure": [
@@ -5601,7 +5880,8 @@
             "cochilco-daily-20261130",
             "cochilco-daily-20261201",
             "cochilco-daily-20261202",
-            "cochilco-daily-20261203"
+            "cochilco-daily-20261203",
+            "cochilco-daily-20261208"
           ]
         },
         {
@@ -5639,7 +5919,8 @@
         "cochilco-daily-20261203",
         "cochilco-daily-20261204",
         "cochilco-weekly-20261204",
-        "cochilco-daily-20261207"
+        "cochilco-daily-20261207",
+        "cochilco-daily-20261208"
       ],
       "claimconfidence": {
         "facts": "高：政府公开价格汇编与上市公司原始年报；价格保留真实观察日",
@@ -5648,7 +5929,7 @@
       "decision_checkpoints": [
         {
           "signal": "金属降价传到合格铜箔采购成本",
-          "current_reading": "12月7日铜12075.5美元/吨，较12月4日下降0.26%，仍较11月24日高0.34%；铜价和交易所开盘库存同时回落。只更新基价观察，不确认铜箔实际降本。",
+          "current_reading": "12月8日铜较7日微升0.17%，仍较11月24日高约0.50%；开盘库存下降0.51%。不升级持续降本判断。",
           "upgrade_when": "金属基价持续下降，且实际适用品种的加工费与合同定价窗口支持降价传导。",
           "downgrade_when": "加工费、产品结构、定价时差或认证要求抵消金属降价时，削弱直接降本判断。",
           "decision_use": "分别观察金属基价、加工价值与采购时间窗口；采购端结论还需内部合同。",
@@ -5663,7 +5944,8 @@
             "cochilco-daily-20261202",
             "cochilco-daily-20261203",
             "cochilco-daily-20261204",
-            "cochilco-daily-20261207"
+            "cochilco-daily-20261207",
+            "cochilco-daily-20261208"
           ]
         },
         {
