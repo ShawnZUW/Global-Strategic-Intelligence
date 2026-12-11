@@ -1,15 +1,15 @@
 {
   "meta": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-11",
     "title": "CATL产业链决策洞察",
     "scope": "公开产业投资视角；把事实、工程阶段和经营研判分别标识",
     "method": "企业/政府原文与独立研究交叉检查；时间轴保留发生日、披露日、未来目标的区别；不编造内部采购、船货或投资敞口",
-    "insight_count": 26,
-    "source_count": 127,
-    "review_notes": "本轮通过独立feed回溯补录11月17日Moment Nova梯次储能产品披露，UL机构历史标准说明支持认证层级机制；未确认实际交付或产品证书范围。新增12月8日铜铝镍3项同口径价格，南美FOB锂观察仍12月1日。LGES复产、BYD钠电测试媒体线索未取得原始公告，未写入事实层。未取得钴出口恢复、印尼实产或海外负极新增认证证据。",
-    "generated_at": "2026-12-09T08:55:58+08:00",
+    "insight_count": 27,
+    "source_count": 135,
+    "review_notes": "12月10日AMEA埃及1.5GWh融资披露为窗口内新增；12月9日CATIB工厂揭幕与HPAL奠基为近期补录。补录12月9—10日六个LME金属价格及9日南美FOB碳酸锂，10日重复锂观察不增加记录。未取得钴恢复、分矿种新许可、HPAL实际产量或海外负极新增最终认证。",
+    "generated_at": "2026-12-11T08:07:11+08:00",
     "editorial_note": "重点议题连接事实、时间线、材料节点、经营问题及判断更新条件；条件为研究规则，不表示已触发自动预警或掌握内部敞口。",
-    "decision_checkpoint_count": 59
+    "decision_checkpoint_count": 61
   },
   "sources": [
     {
@@ -1278,9 +1278,279 @@
       "type": "政府公开行情汇编",
       "verified_at": "2026-12-09",
       "note": "已核对PDF文本及第1页图像；铜铝镍实际观察日12月8日，锂仍12月1日。"
+    },
+    {
+      "id": "esdm-catib-inauguration-20261209",
+      "title": "Rampung 1 Tahun 5 Bulan sejak Groundbreaking, Pabrik Baterai CATIB di Karawang Diresmikan Presiden Prabowo",
+      "publisher": "印尼ESDM",
+      "published_at": "2026-12-09",
+      "url": "https://www.esdm.go.id/en/media-center/news-archives/rampung-1-tahun-5-bulan-sejak-groundbreaking-pabrik-baterai-catib-di-karawang-diresmikan-presiden-prabowo",
+      "type": "政府原始披露",
+      "verified_at": "2026-12-11",
+      "note": "同一仪式的ESDM报道，非独立于另一ESDM报道；12月9日历史补录。"
+    },
+    {
+      "id": "esdm-catib-hpal-20261209",
+      "title": "Resmikan Pabrik Baterai di Karawang, Presiden Prabowo: Pabrik Sudah Berdiri, Produk Sudah Ada",
+      "publisher": "印尼ESDM",
+      "published_at": "2026-12-09",
+      "url": "https://www.esdm.go.id/en/media-center/news-archives/resmikan-pabrik-baterai-di-karawang-presiden-prabowo-pabrik-sudah-berdiri-produk-sudah-ada",
+      "type": "政府原始披露",
+      "verified_at": "2026-12-11",
+      "note": "确认东哈马黑拉HPAL奠基，不是投产；25亿美元为项目投资口径。"
+    },
+    {
+      "id": "amea-egypt-financing-20261210",
+      "title": "AMEA Power Secures US$326 Million Financing for Egypt’s First Standalone Battery Energy Storage Projects",
+      "publisher": "AMEA Power",
+      "published_at": "2026-12-10",
+      "url": "https://www.ameapower.com/amea-power-secures-us326-million-financing-for-egypts-first-standalone-battery-energy-storage-projects/",
+      "type": "企业原始公告",
+      "verified_at": "2026-12-11",
+      "note": "网页时间06:02:32 UTC即北京时间14:02:32；融资不等于提款。"
+    },
+    {
+      "id": "amea-egypt-cpa-20250228",
+      "title": "AMEA Power Signs Agreements to Develop 1,500MWh Battery Energy Storage Systems in Egypt",
+      "publisher": "AMEA Power",
+      "published_at": "2025-02-28",
+      "url": "https://www.ameapower.com/amea-power-signs-agreements-to-develop-1500mwh-battery-energy-storage-systems-in-egypt/",
+      "type": "企业原始公告",
+      "verified_at": "2026-12-11",
+      "note": "正文日期2025-02-25，网页时间2025-02-28；历史基线，不猜测精确签署时刻。"
+    },
+    {
+      "id": "ebrd-nefertiti-56522",
+      "title": "AMEA Nefertiti Battery Energy Storage — Project 56522",
+      "publisher": "EBRD",
+      "published_at": "2026-03-31",
+      "url": "https://www.ebrd.com/home/work-with-us/projects/psd/56522.html",
+      "type": "开发银行原始项目文件",
+      "verified_at": "2026-12-11",
+      "note": "披露3月31日、批准6月17日；当前网页状态Implementing，状态更新日期未知。"
+    },
+    {
+      "id": "ebrd-horus-56718",
+      "title": "AMEA Horus Battery Energy Storage — Project 56718",
+      "publisher": "EBRD",
+      "published_at": "2026-03-31",
+      "url": "https://www.ebrd.com/home/work-with-us/projects/psd/56718.html",
+      "type": "开发银行原始项目文件",
+      "verified_at": "2026-12-11",
+      "note": "披露3月31日、批准6月17日；当前网页状态Signed，状态更新日期未知。"
+    },
+    {
+      "id": "cochilco-daily-20261209",
+      "title": "Cochilco La Rueda — 9 diciembre 2026",
+      "publisher": "Comisión Chilena del Cobre (Cochilco)",
+      "published_at": "2026-12-09",
+      "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17157/rueda-09-12-2026.pdf",
+      "type": "政府公开行情汇编",
+      "verified_at": "2026-12-11",
+      "note": "核对PDF图像与文本，铜铝镍及南美FOB锂均为12月9日观察。"
+    },
+    {
+      "id": "cochilco-daily-20261210",
+      "title": "Cochilco La Rueda — 10 diciembre 2026",
+      "publisher": "Comisión Chilena del Cobre (Cochilco)",
+      "published_at": "2026-12-10",
+      "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17166/rueda-10-12-2026.pdf",
+      "type": "政府公开行情汇编",
+      "verified_at": "2026-12-11",
+      "note": "核对PDF图像与文本，锂重复12月9日观察，不重复记价。"
     }
   ],
   "insights": [
+    {
+      "id": "egypt-standalone-bess-capacity-finance",
+      "title": "埃及独立储能：20年容量合同与多边融资推动1.5GWh项目管道兑现",
+      "thesis": "研判：埃及两个独立储能项目获得融资包，长期容量购买合同及多边贷款有助于项目从开发走向实施。设备合同、实际提款、并网验收与收益仍需分别验证。",
+      "why_now": "12月10日AMEA披露融资包，网页时间06:02 UTC；落入本轮24小时窗口。",
+      "as_of": "2026-12-11",
+      "categories": [
+        "竞争与合作",
+        "供需平衡"
+      ],
+      "tags": [
+        "埃及",
+        "储能",
+        "容量合同",
+        "项目融资"
+      ],
+      "chain_routes": [
+        "ess"
+      ],
+      "chain_node_ids": [
+        "ess_dc",
+        "ess_ac",
+        "grid_users"
+      ],
+      "related_event_ids": [
+        "amea-egypt-bess-financing-20261210"
+      ],
+      "facts": [
+        {
+          "text": "AMEA披露Nefertiti为500MW/1000MWh、Horus为250MW/500MWh，合计750MW/1500MWh；两者名义能量功率比均为2小时。",
+          "source_ids": [
+            "amea-egypt-financing-20261210",
+            "ebrd-nefertiti-56522",
+            "ebrd-horus-56718"
+          ]
+        },
+        {
+          "text": "12月10日披露融资包3.26亿美元；开发商公布的两个预计项目成本分别2.96亿和1.50亿美元，合计4.46亿美元。融资额/预计成本约73.1%，并非实际杠杆或已提款。",
+          "source_ids": [
+            "amea-egypt-financing-20261210"
+          ]
+        },
+        {
+          "text": "EETC为20年容量购买协议买方，目标2027年5月商运。EBRD两个项目分别于3月31日披露、6月17日批准，网页当前分别为Implementing与Signed。",
+          "source_ids": [
+            "amea-egypt-financing-20261210",
+            "ebrd-nefertiti-56522",
+            "ebrd-horus-56718"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2025-02-28",
+          "event": "AMEA网页发布容量购买协议公告；正文日期2月25日。",
+          "stage": "合同披露",
+          "source_ids": [
+            "amea-egypt-cpa-20250228"
+          ]
+        },
+        {
+          "date": "2026-03-31",
+          "event": "EBRD披露两个SPV项目文件。",
+          "stage": "贷款项目披露",
+          "source_ids": [
+            "ebrd-nefertiti-56522",
+            "ebrd-horus-56718"
+          ]
+        },
+        {
+          "date": "2026-06-17",
+          "event": "EBRD分别记录批准日期。",
+          "stage": "融资批准",
+          "source_ids": [
+            "ebrd-nefertiti-56522",
+            "ebrd-horus-56718"
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "event": "AMEA披露3.26亿美元融资包。",
+          "stage": "融资获得；未确认提款",
+          "source_ids": [
+            "amea-egypt-financing-20261210"
+          ]
+        },
+        {
+          "date": "2027-05",
+          "event": "计划商业运行。",
+          "stage": "未来目标",
+          "source_ids": [
+            "amea-egypt-financing-20261210"
+          ]
+        }
+      ],
+      "effect_chain": [
+        {
+          "step": "收入",
+          "text": "长期容量协议为项目收入提供合同框架，实际价格、担保和责任决定可融资性。",
+          "kind": "机制研判",
+          "source_ids": [
+            "amea-egypt-cpa-20250228",
+            "amea-egypt-financing-20261210"
+          ]
+        },
+        {
+          "step": "资本",
+          "text": "开发银行及其他融资参与方有助于缓解前期资本约束；不代表风险消失。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "amea-egypt-financing-20261210",
+            "ebrd-nefertiti-56522",
+            "ebrd-horus-56718"
+          ]
+        },
+        {
+          "step": "交付",
+          "text": "只有设备采购、工程和验收完成才能形成合格系统需求。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "amea-egypt-financing-20261210",
+            "ebrd-nefertiti-56522",
+            "ebrd-horus-56718"
+          ]
+        }
+      ],
+      "catl_relevance": [
+        {
+          "dimension": "市场",
+          "point": "以项目SPV、买方与采购节点筛选非洲真实储能需求，不把公告容量计作订单。"
+        },
+        {
+          "dimension": "资本",
+          "point": "研究长期容量合同、支付保障、外汇与融资条件能否支持系统全生命周期经营。"
+        }
+      ],
+      "counterpoint": "容量合同与融资并不能保证付款、及时交付或盈利；开发商未披露电芯化学体系和供应商，不推算材料吨数或CATL敞口。",
+      "watch_signals": [
+        {
+          "indicator": "两个SPV提款、设备合同、建设及并网里程碑",
+          "interpretation": "确认融资安排是否转成真实设备需求。",
+          "observation_source": "AMEA、EBRD项目公告",
+          "frequency": "建议按月及里程碑复核",
+          "decision_use": "排序项目开发与系统合作机会。",
+          "source_ids": [
+            "amea-egypt-financing-20261210",
+            "amea-egypt-cpa-20250228",
+            "ebrd-nefertiti-56522",
+            "ebrd-horus-56718"
+          ]
+        },
+        {
+          "indicator": "容量购买协议实际收入、支付保障及履约责任",
+          "interpretation": "判断项目经济性是否可复制。",
+          "observation_source": "EETC、AMEA及公开融资文件",
+          "frequency": "建议按合同披露或商运后定期报告",
+          "decision_use": "比较容量合同与其他收入机制的融资能力。",
+          "source_ids": [
+            "amea-egypt-financing-20261210",
+            "amea-egypt-cpa-20250228"
+          ]
+        }
+      ],
+      "management_question": "能否围绕有长期容量收入与可信融资方的非洲项目构建系统交付和长期服务合作，而非仅比较电芯价格？",
+      "source_ids": [
+        "amea-egypt-financing-20261210",
+        "amea-egypt-cpa-20250228",
+        "ebrd-nefertiti-56522",
+        "ebrd-horus-56718"
+      ],
+      "claimconfidence": {
+        "facts": "高：开发商原始公告与EBRD项目文件交叉确认规模及阶段；融资额为开发商披露。",
+        "analysis": "条件性研判；未取得实际提款、采购与收益数据。"
+      },
+      "decision_checkpoints": [
+        {
+          "signal": "埃及独立储能项目兑现能力",
+          "current_reading": "3.26亿美元融资包及EBRD项目状态增强实施可能性，但尚无实际设备交付或商运证据。",
+          "upgrade_when": "取得实际提款、设备合同、工程完成与并网验收证据。",
+          "downgrade_when": "融资条件未满足、付款保障恶化或工程延误。",
+          "decision_use": "按项目成熟度配置合作研究资源。",
+          "source_ids": [
+            "amea-egypt-financing-20261210",
+            "amea-egypt-cpa-20250228",
+            "ebrd-nefertiti-56522",
+            "ebrd-horus-56718"
+          ]
+        }
+      ]
+    },
     {
       "id": "second-life-ess-certified-supply-economics",
       "title": "退役动力电池梯次利用：Nova从分选认证走向系统产品，合格剩余寿命比来料吨数更重要",
@@ -3664,8 +3934,8 @@
       "id": "indonesia-nickel-quota-process-allocation",
       "title": "印尼镍要按矿区和工艺判断：矿端利润上移，HPAL与高冰镍的供给弹性已经不同",
       "thesis": "研判：矿石配额决定能采多少，矿种和基础设施决定能送到哪条工艺，转换利润与合格交付决定能形成多少电池镍。Merdeka的最新经营拆分显示，上游矿利润改善可以与高冰镍转换承压同时发生；总矿量或镍铁产量不能直接代表电池级镍盐供应。",
-      "why_now": "Vale最新Q3财报显示分矿区配额约束及已提交修订；Merdeka11月2日活动报告与11月23日财务展示进一步拆出RKEF/高冰镍与HPAL实绩：ESG已有MHP实产，SLNC的首次进矿仍需与稳定产出分开。这比全国名义总量或新建产能总额更接近项目可交付性。",
-      "as_of": "2026-11-25",
+      "why_now": "Vale最新Q3财报显示分矿区配额约束及已提交修订；Merdeka11月2日活动报告与11月23日财务展示进一步拆出RKEF/高冰镍与HPAL实绩：ESG已有MHP实产，SLNC的首次进矿仍需与稳定产出分开。这比全国名义总量或新建产能总额更接近项目可交付性。 12月9日东哈马黑拉HPAL奠基是建设里程碑，不是矿种配额或实产变化。",
+      "as_of": "2026-12-11",
       "categories": [
         "资源与矿权",
         "供需平衡",
@@ -3695,7 +3965,8 @@
         "nmc"
       ],
       "related_event_ids": [
-        "merdeka-hpal-9m-update-20261123"
+        "merdeka-hpal-9m-update-20261123",
+        "catib-halmahera-hpal-groundbreaking-20261209"
       ],
       "facts": [
         {
@@ -3735,6 +4006,12 @@
           "text": "CATL在2025年6月公开的印尼一体化项目包含镍开采加工、电池材料、电芯与回收。该布局解释了本议题的关联性，但不能据此把Vale或Merdeka认定为CATL未披露的供应商或投资标的。",
           "source_ids": [
             "catl-idn-project"
+          ]
+        },
+        {
+          "text": "东哈马黑拉HPAL设施12月9日奠基；ESDM披露投资25亿美元，未披露实际中间品产出、矿区许可量或合格出货。",
+          "source_ids": [
+            "esdm-catib-hpal-20261209"
           ]
         }
       ],
@@ -3782,6 +4059,14 @@
           "stage": "累计实产与项目进度更新",
           "source_ids": [
             "resource-mbma-9m-20261123"
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "event": "CATL相关东哈马黑拉HPAL设施奠基。",
+          "stage": "建设起点，不是实产",
+          "source_ids": [
+            "esdm-catib-hpal-20261209"
           ]
         }
       ],
@@ -3907,6 +4192,16 @@
             "resource-mbma-q3-20261102",
             "resource-mbma-9m-20261123"
           ]
+        },
+        {
+          "indicator": "东哈马黑拉HPAL供矿许可、制酸与实际合格中间品",
+          "interpretation": "区分项目建设和新增有效镍供给。",
+          "observation_source": "ESDM及项目公司公开经营披露",
+          "frequency": "建议按许可变更、工程里程碑及季度",
+          "decision_use": "不把名义投资额直接换成可供镍吨数。",
+          "source_ids": [
+            "esdm-catib-hpal-20261209"
+          ]
         }
       ],
       "decision_checkpoints": [
@@ -3949,7 +4244,8 @@
         "resource-esdm-rkab-evaluation-20260625",
         "resource-mbma-q3-20261102",
         "resource-mbma-9m-20261123",
-        "catl-idn-project"
+        "catl-idn-project",
+        "esdm-catib-hpal-20261209"
       ],
       "claimconfidence": {
         "facts": "高：政府和企业原始披露；Vale最新Q3附注和Merdeka关键页均下载并实际查看图像。财报中的批准与申请状态，不自动延伸为11月25日仍完全相同。",
@@ -5539,10 +5835,10 @@
     },
     {
       "id": "copper-price-foil-conversion-working-capital",
-      "title": "铜微升、铝镍回落：基价、加工费与库存周期不能混为实际降本",
-      "thesis": "研判：12月8日铜现金参考价12095.5美元/吨，较7日上涨0.17%；铝2949美元/吨（−0.39%），镍15065美元/吨（−1.34%）。LME铜开盘库存338925吨，下降1725吨。实际箔材和镍盐成本取决于规格、加工费与合同窗口，维持条件性成本判断。",
-      "why_now": "12月8日Cochilco日报提供三个新同口径价格；南美FOB锂仍为12月1日观察，不能刷新日期。",
-      "as_of": "2026-12-09",
+      "title": "铜铝镍反弹、南美FOB锂更新：基价、加工费与库存周期不能混为实际成本",
+      "thesis": "研判：12月10日铜12270、铝3080、镍15240美元/吨，较9日分别上涨0.62%、3.36%、0.53%；铜开盘库存331075吨，减少5450吨。实际箔材、镍盐成本取决于规格、加工费与合同窗口，维持条件性成本判断。",
+      "why_now": "补录12月9日和10日六个同口径金属价格及12月9日南美FOB碳酸锂新观察15.25美元/公斤；10日报重复锂价，不重复记价。",
+      "as_of": "2026-12-11",
       "categories": [
         "原材料",
         "供需平衡"
@@ -5671,6 +5967,20 @@
             "cochilco-daily-20261208",
             "cochilco-daily-20261207"
           ]
+        },
+        {
+          "text": "12月9日铜12195、铝2980、镍15160美元/吨；LME铜开盘库存336525吨；南美FOB最低99.5%碳酸锂15.25美元/公斤，较12月1日14.95上涨2.01%。",
+          "source_ids": [
+            "cochilco-daily-20261209",
+            "cochilco-daily-20261201"
+          ]
+        },
+        {
+          "text": "12月10日铜12270、铝3080、镍15240美元/吨；开盘铜库存331075吨，较9日减少5450吨（1.62%）；锂仍为9日观察。",
+          "source_ids": [
+            "cochilco-daily-20261209",
+            "cochilco-daily-20261210"
+          ]
         }
       ],
       "timeline": [
@@ -5785,6 +6095,23 @@
             "cochilco-daily-20261208",
             "cochilco-daily-20261207"
           ]
+        },
+        {
+          "date": "2026-12-09",
+          "event": "铜铝镍反弹，南美FOB碳酸锂更新为15.25美元/公斤。",
+          "stage": "实际观察",
+          "source_ids": [
+            "cochilco-daily-20261209"
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "event": "铜铝镍继续上涨；铜开盘库存下降，锂报价日期不变。",
+          "stage": "实际观察",
+          "source_ids": [
+            "cochilco-daily-20261209",
+            "cochilco-daily-20261210"
+          ]
         }
       ],
       "material_exposure": [
@@ -5881,7 +6208,9 @@
             "cochilco-daily-20261201",
             "cochilco-daily-20261202",
             "cochilco-daily-20261203",
-            "cochilco-daily-20261208"
+            "cochilco-daily-20261208",
+            "cochilco-daily-20261209",
+            "cochilco-daily-20261210"
           ]
         },
         {
@@ -5920,7 +6249,9 @@
         "cochilco-daily-20261204",
         "cochilco-weekly-20261204",
         "cochilco-daily-20261207",
-        "cochilco-daily-20261208"
+        "cochilco-daily-20261208",
+        "cochilco-daily-20261209",
+        "cochilco-daily-20261210"
       ],
       "claimconfidence": {
         "facts": "高：政府公开价格汇编与上市公司原始年报；价格保留真实观察日",
@@ -5929,7 +6260,7 @@
       "decision_checkpoints": [
         {
           "signal": "金属降价传到合格铜箔采购成本",
-          "current_reading": "12月8日铜较7日微升0.17%，仍较11月24日高约0.50%；开盘库存下降0.51%。不升级持续降本判断。",
+          "current_reading": "12月10日铜较9日上涨0.62%，开盘库存下降1.62%；金属反弹不支持升级持续降本判断。",
           "upgrade_when": "金属基价持续下降，且实际适用品种的加工费与合同定价窗口支持降价传导。",
           "downgrade_when": "加工费、产品结构、定价时差或认证要求抵消金属降价时，削弱直接降本判断。",
           "decision_use": "分别观察金属基价、加工价值与采购时间窗口；采购端结论还需内部合同。",
@@ -5945,7 +6276,9 @@
             "cochilco-daily-20261203",
             "cochilco-daily-20261204",
             "cochilco-daily-20261207",
-            "cochilco-daily-20261208"
+            "cochilco-daily-20261208",
+            "cochilco-daily-20261209",
+            "cochilco-daily-20261210"
           ]
         },
         {
@@ -6666,9 +6999,9 @@
     },
     {
       "id": "eu-indonesia-three-chains",
-      "title": "欧洲与印尼合作：贸易规则、两轮车回收、CATL镍链是三条不同路径",
-      "thesis": "研判：真正影响CATL的，是印尼材料进入欧洲的条件、当地回收料的控制权，以及与既有镍材料布局的衔接。把三者合成“欧洲要回收印尼镍”会判断错竞争对象和投资环节。",
-      "why_now": "CEPA/IPA刚完成签署；印尼的回收示范仍处于2025—2027项目周期；CATL已有公开的一体化项目布局。三类行动正在同一市场汇合，但商业成熟度不同。",
+      "title": "印尼一体化项目分项兑现：卡拉旺电池发布、东哈马黑拉HPAL奠基，贸易与回收仍另行判断",
+      "thesis": "研判：真正影响CATL的，是印尼材料进入欧洲的条件、当地回收料的控制权，以及与既有镍材料布局的衔接。把三者合成“欧洲要回收印尼镍”会判断错竞争对象和投资环节。 12月9日新增下游工厂揭幕和上游HPAL奠基两项不同阶段证据；一体化供给尚不能视为已经闭环。",
+      "why_now": "12月9日政府披露卡拉旺首批电池发布与东哈马黑拉HPAL奠基；本轮为近期补录。贸易及回收旧事实阶段维持。",
       "tags": [
         "印尼",
         "欧洲",
@@ -6679,7 +7012,8 @@
       "chain_routes": [
         "nmc",
         "lfp",
-        "recycling"
+        "recycling",
+        "ess"
       ],
       "timeline": [
         {
@@ -6726,6 +7060,24 @@
           "source_ids": [
             "ec-cepa-sign"
           ]
+        },
+        {
+          "date": "2026-12-09",
+          "event": "卡拉旺工厂揭幕并发布首批电池；15GWh为扩建目标。",
+          "stage": "产品发布；合格交付未核实",
+          "source_ids": [
+            "esdm-catib-inauguration-20261209"
+          ],
+          "track": "CATL产业项目"
+        },
+        {
+          "date": "2026-12-09",
+          "event": "东哈马黑拉HPAL设施奠基。",
+          "stage": "奠基，非实产",
+          "source_ids": [
+            "esdm-catib-hpal-20261209"
+          ],
+          "track": "CATL产业项目"
         }
       ],
       "facts": [
@@ -6746,6 +7098,20 @@
         {
           "text": "CATL印尼项目披露近60亿美元规划投资、一期电芯6.9GWh；满产目标包括每年处理约2万吨回收电池。这些是建设与满产目标，不能当作当前产量。",
           "source_ids": [
+            "catl-idn-project"
+          ]
+        },
+        {
+          "text": "ESDM确认2026年12月9日卡拉旺工厂揭幕并发布首批电池；15GWh为扩建目标，不是已经合格交付的容量。2025年CATL公告一期年产能规划6.9GWh。",
+          "source_ids": [
+            "esdm-catib-inauguration-20261209",
+            "catl-idn-project"
+          ]
+        },
+        {
+          "text": "同日东哈马黑拉HPAL设施奠基。ESDM披露该设施投资25亿美元、整体产业生态57亿美元；CATL 2025年披露近60亿美元计划，两期披露口径不相加，也不等于实际已支付金额。",
+          "source_ids": [
+            "esdm-catib-hpal-20261209",
             "catl-idn-project"
           ]
         }
@@ -6785,6 +7151,16 @@
             "doe-battery-chain",
             "iea-ev-batteries-2026"
           ]
+        },
+        {
+          "material": "红土镍矿→HPAL→含镍钴中间品→电池级盐",
+          "mechanism": "若矿石、酸和公用工程持续保障，且中间品达到质量要求，可支持三元材料链。",
+          "boundary": "奠基不证明MHP实产；卡拉旺首批电池化学体系未披露，不假定全为NMC或实际当地供货。",
+          "source_ids": [
+            "esdm-catib-hpal-20261209",
+            "catl-idn-project",
+            "doe-battery-chain"
+          ]
         }
       ],
       "effect_chain": [
@@ -6817,6 +7193,16 @@
           "text": "产业项目的镍材料保障与回收网络需要分别考察，再判断是否能协同降低材料成本和供应风险。",
           "kind": "经营研判",
           "source_ids": [
+            "catl-idn-project"
+          ]
+        },
+        {
+          "step": "分项兑现",
+          "text": "电芯制造与HPAL建设不同步：在上游合格料自产前仍需验证原料取得方式、定价和供货条件。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "esdm-catib-inauguration-20261209",
+            "esdm-catib-hpal-20261209",
             "catl-idn-project"
           ]
         }
@@ -6867,6 +7253,18 @@
           "observation_source": "CATL、ANTAM及IBC的项目与经营披露",
           "frequency": "按项目里程碑及季度披露观察",
           "decision_use": "将建设目标与可售产量分开，安排材料替代与供应商验证。"
+        },
+        {
+          "indicator": "卡拉旺实际合格产出及东哈马黑拉HPAL首次合格中间品交付",
+          "interpretation": "验证制造端和资源端能否形成经济性协同。",
+          "observation_source": "CATL、ESDM、ANTAM、IBC项目及财务披露",
+          "frequency": "建议按里程碑及季度",
+          "decision_use": "将上游资本投放与实际下游需求和质量保障匹配。",
+          "source_ids": [
+            "esdm-catib-inauguration-20261209",
+            "esdm-catib-hpal-20261209",
+            "catl-idn-project"
+          ]
         }
       ],
       "management_question": "印尼机会应分别投向资源保障、材料加工、回收料渠道还是面向欧洲的合规交付？每一笔资本要解决哪个真实瓶颈？",
@@ -6879,9 +7277,11 @@
         "catl-idn-project",
         "doe-battery-chain",
         "fraunhofer-recycling",
-        "iea-ev-batteries-2026"
+        "iea-ev-batteries-2026",
+        "esdm-catib-inauguration-20261209",
+        "esdm-catib-hpal-20261209"
       ],
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-11",
       "claimconfidence": {
         "facts": "高：政府、资助方与企业原始披露交叉核验",
         "analysis": "机制研判：收益取决于适用规则、真实料源和产品认证"
@@ -6894,14 +7294,22 @@
       "related_event_ids": [
         "eu-indonesia-cepa-sign-20261121",
         "idn-scooter-recycling-pilot-20260331",
-        "catl-indonesia-integration-20250630"
+        "catl-indonesia-integration-20250630",
+        "catib-karawang-inauguration-20261209",
+        "catib-halmahera-hpal-groundbreaking-20261209"
       ],
       "chain_node_ids": [
         "ni_ore",
         "hpal",
         "ncm_salts",
         "mechanical_recycle",
-        "hydro_recycle"
+        "hydro_recycle",
+        "formation",
+        "cell_assembly",
+        "ev_pack",
+        "ess_dc",
+        "pcam",
+        "reagents"
       ],
       "decision_checkpoints": [
         {
@@ -6925,6 +7333,18 @@
           "source_ids": [
             "german-idn-recycling",
             "ekonid-recycling"
+          ]
+        },
+        {
+          "signal": "印尼一体化项目合格供应兑现能力",
+          "current_reading": "卡拉旺揭幕和首批产品发布增强下游建设兑现判断；HPAL仅奠基，不能升级自产材料保障判断。",
+          "upgrade_when": "披露分项稳定合格产量、客户验收、实际材料流及可比成本。",
+          "downgrade_when": "产能爬坡延误、矿石许可不足、公用工程约束、产品不合格或交付不及预期。",
+          "decision_use": "分项评价资本支出和供应保障，避免把一个环节的进展套用全链。",
+          "source_ids": [
+            "esdm-catib-inauguration-20261209",
+            "esdm-catib-hpal-20261209",
+            "catl-idn-project"
           ]
         }
       ]
