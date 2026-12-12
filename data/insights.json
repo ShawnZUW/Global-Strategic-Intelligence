@@ -1,13 +1,13 @@
 {
   "meta": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-12",
     "title": "CATL产业链决策洞察",
     "scope": "公开产业投资视角；把事实、工程阶段和经营研判分别标识",
     "method": "企业/政府原文与独立研究交叉检查；时间轴保留发生日、披露日、未来目标的区别；不编造内部采购、船货或投资敞口",
     "insight_count": 27,
-    "source_count": 135,
-    "review_notes": "12月10日AMEA埃及1.5GWh融资披露为窗口内新增；12月9日CATIB工厂揭幕与HPAL奠基为近期补录。补录12月9—10日六个LME金属价格及9日南美FOB碳酸锂，10日重复锂观察不增加记录。未取得钴恢复、分矿种新许可、HPAL实际产量或海外负极新增最终认证。",
-    "generated_at": "2026-12-11T08:07:11+08:00",
+    "source_count": 139,
+    "review_notes": "12月11日澳洲公布拟收紧户储STC激励，法规未制定；官方仅列日期，精确24小时边界未确认。更新现有澳洲户储议题及铜箔议题，新增3个12月11日LME金属报价；锂仍为12月9日。未取得钴恢复、分矿种新许可或HPAL实产证据，NOVONIX复核受限。",
+    "generated_at": "2026-12-12T08:10:38+08:00",
     "editorial_note": "重点议题连接事实、时间线、材料节点、经营问题及判断更新条件；条件为研究规则，不表示已触发自动预警或掌握内部敞口。",
     "decision_checkpoint_count": 61
   },
@@ -1358,6 +1358,46 @@
       "type": "政府公开行情汇编",
       "verified_at": "2026-12-11",
       "note": "核对PDF图像与文本，锂重复12月9日观察，不重复记价。"
+    },
+    {
+      "id": "au-cer-home-battery-changes-20261211",
+      "title": "Changes announced to the Cheaper Home Batteries Program",
+      "publisher": "澳大利亚清洁能源监管局 CER",
+      "published_at": "2026-12-11",
+      "url": "https://cer.gov.au/news-and-media/news/2026/december/changes-announced-to-cheaper-home-batteries-program",
+      "ref": "turn167696view0",
+      "type": "政府监管机构公告",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "id": "au-minister-home-battery-changes-20261211",
+      "title": "Sustainable changes to provide ongoing support for Cheaper Home Batteries",
+      "publisher": "澳大利亚气候变化与能源部长",
+      "published_at": "2026-12-11",
+      "url": "https://minister.dcceew.gov.au/bowen/media-releases/sustainable-changes-provide-ongoing-support-labors-successful-cheaper-home-batteries",
+      "ref": "turn167696view1",
+      "type": "政府原始公告",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "id": "au-dcceew-home-battery-changes-20261211",
+      "title": "Cheaper Home Batteries Program: proposed changes and STC factor tables",
+      "publisher": "澳大利亚DCCEEW",
+      "published_at": "2026-12-11",
+      "url": "https://www.dcceew.gov.au/energy/programs/cheaper-home-batteries?trk=article-ssr-frontend-pulse_little-text-block",
+      "ref": "turn319509view2",
+      "type": "政府政策实施说明",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "id": "cochilco-daily-20261211",
+      "title": "La Rueda 11-12-2026",
+      "publisher": "Cochilco",
+      "published_at": "2026-12-11",
+      "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17169/rueda-11-12-2026.pdf",
+      "ref": "turn474713view0",
+      "type": "政府价格汇编",
+      "verified_at": "2026-12-12"
     }
   ],
   "insights": [
@@ -1776,10 +1816,10 @@
     },
     {
       "id": "australia-home-battery-local-assembly-financial-resilience",
-      "title": "澳洲户储需求增长与本地模块制造困境并存：PowerPlus管理程序揭示投资和经营韧性的区别",
-      "thesis": "研判：消费端装机增长、制造补贴与企业自由现金流是不同变量。PowerPlus的管理程序说明本地装配的有效销量、价格、渠道和债务期限共同决定资产价值；不能以市场扩容或政府资助直接证明本地投资有回报。",
-      "why_now": "12月7日独立feed首次发现媒体线索；PPK公告同日09:51 AEDT（北京时间06:51，早于本次24小时窗口约73分钟），属于近期新证据补录，非窗口内新公告。与4月公司扩产公告、CER二三季度实际安装统计交叉研究。",
-      "as_of": "2026-12-08",
+      "title": "澳洲户储补贴拟再次收紧：容量结构、有效订单与本地制造韧性分开判断",
+      "thesis": "研判：消费端装机增长、制造补贴与企业自由现金流是不同变量。PowerPlus的管理程序说明本地装配的有效销量、价格、渠道和债务期限共同决定资产价值；不能以市场扩容或政府资助直接证明本地投资有回报。 12月11日政府宣布拟再次收紧STC，政策风险具体化；不代表新规则已经生效或实际订单下降。",
+      "why_now": "12月11日部长、CER和DCCEEW公布拟议2027年STC调整，明确容量分档、季度递减和提前退出；公开页面仅显示日期，无具体发布时刻。12月7日PowerPlus事件仍为历史经营基线。",
+      "as_of": "2026-12-12",
       "categories": [
         "竞争与合作",
         "供需平衡",
@@ -1806,7 +1846,8 @@
         "synthetic_anode"
       ],
       "related_event_ids": [
-        "ppk-powerplus-voluntary-administration-20261207"
+        "ppk-powerplus-voluntary-administration-20261207",
+        "au-home-battery-stc-proposed-reduction-20261211"
       ],
       "timeline": [
         {
@@ -1840,6 +1881,43 @@
           "source_ids": [
             "ppk-powerplus-administration-20261207"
           ]
+        },
+        {
+          "date": "2026-12-11",
+          "event": "政府公布进一步收紧户储STC方案。",
+          "stage": "拟议政策，法规待制定",
+          "source_ids": [
+            "au-cer-home-battery-changes-20261211",
+            "au-minister-home-battery-changes-20261211",
+            "au-dcceew-home-battery-changes-20261211"
+          ]
+        },
+        {
+          "date": "2027-03-01",
+          "event": "拟降低超过14至28kWh部分的STC权重。",
+          "stage": "未来拟议生效",
+          "source_ids": [
+            "au-cer-home-battery-changes-20261211",
+            "au-dcceew-home-battery-changes-20261211"
+          ]
+        },
+        {
+          "date": "2027-04-01",
+          "event": "拟限制前25kWh享受STC，并按季度调低基础系数。",
+          "stage": "未来拟议生效",
+          "source_ids": [
+            "au-cer-home-battery-changes-20261211",
+            "au-dcceew-home-battery-changes-20261211"
+          ]
+        },
+        {
+          "date": "2029-12-31",
+          "event": "拟议计划结束日。",
+          "stage": "未来目标",
+          "source_ids": [
+            "au-cer-home-battery-changes-20261211",
+            "au-dcceew-home-battery-changes-20261211"
+          ]
         }
       ],
       "facts": [
@@ -1866,6 +1944,25 @@
           "source_ids": [
             "cer-qcmr-q2-2026-consumer",
             "cer-qcmr-q3-2026"
+          ]
+        },
+        {
+          "text": "12月11日部长公布预计未来五年节省32亿澳元，并称计划启动以来安装成本下降26%、已有超过65万户受益；预计累计约200万套、超过40GWh，属于政策预测而非已实现规模。",
+          "source_ids": [
+            "au-minister-home-battery-changes-20261211"
+          ]
+        },
+        {
+          "text": "CER与DCCEEW说明：拟于2027年3月1–31日把超过14至28kWh部分STC权重由60%降至30%，28–50kWh部分仍为15%；4月1日起仅前25kWh获STC，14–25kWh部分为30%，容量超过25kWh不获增量STC；100kWh内仍可符合资格，拟议计划2029年12月31日结束。法规尚待制定。",
+          "source_ids": [
+            "au-cer-home-battery-changes-20261211",
+            "au-dcceew-home-battery-changes-20261211"
+          ]
+        },
+        {
+          "text": "DCCEEW表列2027年4–6月基础STC系数由原5.7拟降至5，7–9月由5.2拟降至4.4。按安装日适用系数而非下单日。以20kWh可用容量示例，原规则4月理论STC权重容量为14+6×0.6=17.6kWh，新规则为14+6×0.3=15.8kWh，乘基础系数后100.32与79.00，理论下降21.25%，未计取整及证书价格。",
+          "source_ids": [
+            "au-dcceew-home-battery-changes-20261211"
           ]
         }
       ],
@@ -1908,6 +2005,16 @@
             "cer-qcmr-q3-2026",
             "cer-qcmr-q2-2026-consumer"
           ]
+        },
+        {
+          "step": "政策再调整与需求兑现",
+          "text": "拟议边际补贴下降可能提高大容量产品相对自付成本，安装日计价可能使需求前置；实际影响取决于法规、零售价格、证书价值及用户负荷，不能以预算节支直接换算销量。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "au-cer-home-battery-changes-20261211",
+            "au-minister-home-battery-changes-20261211",
+            "au-dcceew-home-battery-changes-20261211"
+          ]
         }
       ],
       "catl_relevance": [
@@ -1924,7 +2031,7 @@
           "point": "若当地伙伴进入管理程序，应研究质保和存量服务连续性及替代渠道，前提是实际合作关系得到授权确认。"
         }
       ],
-      "counterpoint": "单家企业的管理程序不是澳洲本地制造整体失败，也不是低价进口唯一造成的结果。CER数据有审批滞后；未取得产品级价格、实际债务重组条款、资助提款或CATL商业关系；自愿管理不等于已清算。PPK公告PDF未直读，镜像文本有明确限制。",
+      "counterpoint": "单家企业的管理程序不是澳洲本地制造整体失败，也不是低价进口唯一造成的结果。CER数据有审批滞后；未取得产品级价格、实际债务重组条款、资助提款或CATL商业关系；自愿管理不等于已清算。PPK公告PDF未直读，镜像文本有明确限制。 12月11日拟议政策不证明PowerPlus此前管理程序由该新政策造成；未取得最终法规及实际2027年安装结果。",
       "watch_signals": [
         {
           "indicator": "管理程序结果及经营连续性",
@@ -1957,6 +2064,18 @@
             "ppk-powerplus-administration-20261207",
             "ppe-arena-grant-20260421"
           ]
+        },
+        {
+          "indicator": "最终STC法规、安装日适用系数及获批容量分档",
+          "interpretation": "核实拟议方案是否如期生效，以及需求前置与平均容量变化是否实际出现。",
+          "observation_source": "DCCEEW、CER法规与季度安装统计",
+          "frequency": "建议政策节点及季度复核",
+          "decision_use": "分别更新户储产品容量组合、渠道订单及现金流研究情景。",
+          "source_ids": [
+            "au-cer-home-battery-changes-20261211",
+            "au-minister-home-battery-changes-20261211",
+            "au-dcceew-home-battery-changes-20261211"
+          ]
         }
       ],
       "management_question": "本地集成能力带来的市场准入、质保与交付价值，是否能覆盖销量波动、固定成本、营运资金和债务到期风险？什么业务可通过轻资产合作而非自建实现？",
@@ -1964,7 +2083,10 @@
         "ppk-powerplus-administration-20261207",
         "ppe-arena-grant-20260421",
         "cer-qcmr-q3-2026",
-        "cer-qcmr-q2-2026-consumer"
+        "cer-qcmr-q2-2026-consumer",
+        "au-cer-home-battery-changes-20261211",
+        "au-minister-home-battery-changes-20261211",
+        "au-dcceew-home-battery-changes-20261211"
       ],
       "claimconfidence": {
         "facts": "CER政府原始报告、PowerPlus官网原始公告和PPK公开公告文本镜像；PPK PDF直连失败，保留来源限制。",
@@ -1978,6 +2100,16 @@
           "source_ids": [
             "ppe-arena-grant-20260421",
             "cer-qcmr-q3-2026"
+          ]
+        },
+        {
+          "material": "户储LFP电芯、锂盐与石墨负极（适用路线）",
+          "mechanism": "若实际平均系统容量下降且套数增长不足以抵消，则总电芯kWh需求可能减弱；若降本与渗透率提升抵消补贴变化，则总容量仍可增长。",
+          "boundary": "政策不指定化学体系；未取得实际配方、订单、销售价格或CATL敞口。",
+          "source_ids": [
+            "au-cer-home-battery-changes-20261211",
+            "au-minister-home-battery-changes-20261211",
+            "au-dcceew-home-battery-changes-20261211"
           ]
         }
       ],
@@ -1995,14 +2127,17 @@
         },
         {
           "signal": "澳洲户储实际需求增长转化为合格商业机会",
-          "current_reading": "CER三季度数据证实安装增长，单家企业销售下滑说明行业容量不等于企业订单；维持需求方向，分开供给竞争。",
+          "current_reading": "CER三季度安装增长仍为事实；12月11日新方案提高未来政策收紧的确定性，但法规尚未制定，未证实后续实际安装、订单或利润下降。维持对总需求的条件性判断，增强对产品结构及时间错配的关注。",
           "upgrade_when": "后续获批安装持续增长并有可执行、盈利且能履约的具体合同证据。",
           "downgrade_when": "安装增长放缓、政策收紧或实际合同价格、渠道和成本使可执行需求恶化。",
           "decision_use": "分别更新市场容量和企业可获取需求",
           "source_ids": [
             "cer-qcmr-q2-2026-consumer",
             "cer-qcmr-q3-2026",
-            "ppk-powerplus-administration-20261207"
+            "ppk-powerplus-administration-20261207",
+            "au-cer-home-battery-changes-20261211",
+            "au-minister-home-battery-changes-20261211",
+            "au-dcceew-home-battery-changes-20261211"
           ]
         }
       ]
@@ -5835,10 +5970,10 @@
     },
     {
       "id": "copper-price-foil-conversion-working-capital",
-      "title": "铜铝镍反弹、南美FOB锂更新：基价、加工费与库存周期不能混为实际成本",
-      "thesis": "研判：12月10日铜12270、铝3080、镍15240美元/吨，较9日分别上涨0.62%、3.36%、0.53%；铜开盘库存331075吨，减少5450吨。实际箔材、镍盐成本取决于规格、加工费与合同窗口，维持条件性成本判断。",
-      "why_now": "补录12月9日和10日六个同口径金属价格及12月9日南美FOB碳酸锂新观察15.25美元/公斤；10日报重复锂价，不重复记价。",
-      "as_of": "2026-12-11",
+      "title": "铜铝镍回落：金属基价、加工费与库存周期不能混为实际成本",
+      "thesis": "研判：12月11日LME铜12007、铝2975、镍15025美元/吨，较10日分别下降2.14%、3.41%、1.41%；铜开盘库存332850吨，增加1775吨。单日下跌不足以升级实际材料降本判断，仍需看加工费、规格和合同窗口。",
+      "why_now": "12月11日Cochilco日度原表新增3个金属报价；南美FOB碳酸锂重复12月9日观察，不重复计价。",
+      "as_of": "2026-12-12",
       "categories": [
         "原材料",
         "供需平衡"
@@ -5981,6 +6116,13 @@
             "cochilco-daily-20261209",
             "cochilco-daily-20261210"
           ]
+        },
+        {
+          "text": "12月11日铜12007、铝2975、镍15025美元/吨，较10日分别−2.14%、−3.41%、−1.41%；LME铜开盘库存332850吨，较10日增加1775吨（0.54%）。南美FOB最低99.5%碳酸锂仍是12月9日15.25美元/公斤。",
+          "source_ids": [
+            "cochilco-daily-20261211",
+            "cochilco-daily-20261210"
+          ]
         }
       ],
       "timeline": [
@@ -6112,6 +6254,15 @@
             "cochilco-daily-20261209",
             "cochilco-daily-20261210"
           ]
+        },
+        {
+          "date": "2026-12-11",
+          "event": "铜铝镍同步回落，铜开盘库存增加；锂报价观察日期不变。",
+          "stage": "实际参考价观察，非采购价",
+          "source_ids": [
+            "cochilco-daily-20261211",
+            "cochilco-daily-20261210"
+          ]
         }
       ],
       "material_exposure": [
@@ -6210,7 +6361,8 @@
             "cochilco-daily-20261203",
             "cochilco-daily-20261208",
             "cochilco-daily-20261209",
-            "cochilco-daily-20261210"
+            "cochilco-daily-20261210",
+            "cochilco-daily-20261211"
           ]
         },
         {
@@ -6251,7 +6403,8 @@
         "cochilco-daily-20261207",
         "cochilco-daily-20261208",
         "cochilco-daily-20261209",
-        "cochilco-daily-20261210"
+        "cochilco-daily-20261210",
+        "cochilco-daily-20261211"
       ],
       "claimconfidence": {
         "facts": "高：政府公开价格汇编与上市公司原始年报；价格保留真实观察日",
@@ -6260,7 +6413,7 @@
       "decision_checkpoints": [
         {
           "signal": "金属降价传到合格铜箔采购成本",
-          "current_reading": "12月10日铜较9日上涨0.62%，开盘库存下降1.62%；金属反弹不支持升级持续降本判断。",
+          "current_reading": "12月11日铜较10日回落2.14%，开盘库存增加0.54%；单日价格下跌支持更新金属基价方向，但不足以证明持续降本或实际铜箔合同价下降。",
           "upgrade_when": "金属基价持续下降，且实际适用品种的加工费与合同定价窗口支持降价传导。",
           "downgrade_when": "加工费、产品结构、定价时差或认证要求抵消金属降价时，削弱直接降本判断。",
           "decision_use": "分别观察金属基价、加工价值与采购时间窗口；采购端结论还需内部合同。",
@@ -6278,7 +6431,8 @@
             "cochilco-daily-20261207",
             "cochilco-daily-20261208",
             "cochilco-daily-20261209",
-            "cochilco-daily-20261210"
+            "cochilco-daily-20261210",
+            "cochilco-daily-20261211"
           ]
         },
         {
