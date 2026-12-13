@@ -1,15 +1,15 @@
 {
   "meta": {
-    "as_of": "2026-12-12",
+    "as_of": "2026-12-13",
     "title": "CATL产业链决策洞察",
     "scope": "公开产业投资视角；把事实、工程阶段和经营研判分别标识",
     "method": "企业/政府原文与独立研究交叉检查；时间轴保留发生日、披露日、未来目标的区别；不编造内部采购、船货或投资敞口",
-    "insight_count": 27,
-    "source_count": 139,
-    "review_notes": "12月11日澳洲公布拟收紧户储STC激励，法规未制定；官方仅列日期，精确24小时边界未确认。更新现有澳洲户储议题及铜箔议题，新增3个12月11日LME金属报价；锂仍为12月9日。未取得钴恢复、分矿种新许可或HPAL实产证据，NOVONIX复核受限。",
-    "generated_at": "2026-12-12T08:10:38+08:00",
+    "insight_count": 28,
+    "source_count": 146,
+    "review_notes": "美国232电池调查原件预览12月11日17:05 EST归档（北京时间12月12日06:05），11月3日启动、计划12月16日正式刊登；非新关税。补录NSW 12月10日第9轮9.048GWh锂电和3.254GWh抽蓄LTESA；两项均为近期补录，未确认严格24小时内新增原件。价格保持原观察日。钴、镍、海外负极未取得足以升级判断的证据。",
+    "generated_at": "2026-12-13T08:26:00+08:00",
     "editorial_note": "重点议题连接事实、时间线、材料节点、经营问题及判断更新条件；条件为研究规则，不表示已触发自动预警或掌握内部敞口。",
-    "decision_checkpoint_count": 61
+    "decision_checkpoint_count": 63
   },
   "sources": [
     {
@@ -1398,9 +1398,289 @@
       "ref": "turn474713view0",
       "type": "政府价格汇编",
       "verified_at": "2026-12-12"
+    },
+    {
+      "id": "us-bis-battery-232-public-inspection-20261211",
+      "title": "FR Doc 2026-25552: Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and their Derivatives",
+      "publisher": "美国商务部BIS / Federal Register公开预览",
+      "published_at": "2026-12-11",
+      "url": "https://public-inspection.federalregister.gov/2026-25552.pdf",
+      "type": "政府原件公开预览（非正式刊登）",
+      "verified_at": "2026-12-13",
+      "filed_at": "2026-12-11T17:05:00-05:00",
+      "scheduled_publication_date": "2026-12-16",
+      "document_number": "2026-25552",
+      "note": "published_at字段指公开预览归档日；正式刊登预计12月16日。文件首页、第三、四、五页图像及全文文本核对。"
+    },
+    {
+      "id": "us-bis-232-procedure",
+      "title": "Section 232 Investigations",
+      "publisher": "美国商务部BIS",
+      "published_at": null,
+      "url": "https://media.bis.gov/about-bis/bis-leadership-and-offices/sies/section-232-investigations",
+      "type": "政府程序说明",
+      "verified_at": "2026-12-13"
+    },
+    {
+      "id": "reuters-battery-232-20261211",
+      "title": "US opens tariff probes into imported batteries, storage systems",
+      "publisher": "Reuters",
+      "published_at": "2026-12-11",
+      "url": "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/",
+      "type": "独立媒体报道",
+      "verified_at": "2026-12-13"
+    },
+    {
+      "id": "asl-nsw-tender9-results-20261210",
+      "title": "NSW Roadmap Tender Round 9 — Long Duration Storage Infrastructure",
+      "publisher": "AusEnergy Services Limited",
+      "published_at": "2026-12-10",
+      "url": "https://asl.org.au/tenders/nsw-tender-9-long-duration-storage-infrastructure",
+      "type": "招标方原始结果",
+      "verified_at": "2026-12-13"
+    },
+    {
+      "id": "eku-wongalea-ltesa-20261210",
+      "title": "Eku Energy advances its second long duration battery project in Australia",
+      "publisher": "Eku Energy",
+      "published_at": "2026-12-10",
+      "url": "https://www.ekuenergy.com/en-nz/news-and-blogs/ltesa-wongalea",
+      "type": "开发商原始披露",
+      "verified_at": "2026-12-13"
+    },
+    {
+      "id": "nsw-ltesa-framework",
+      "title": "ASL tenders",
+      "publisher": "NSW Government",
+      "published_at": null,
+      "url": "https://www.energy.nsw.gov.au/nsw-plans-and-progress/major-state-projects/electricity-infrastructure-roadmap/asl-tenders",
+      "type": "政府机制说明",
+      "verified_at": "2026-12-13"
+    },
+    {
+      "id": "asl-nsw-tenders8-9-release-20261210",
+      "title": "Record NSW energy tender backs major wave of wind, solar and storage investment",
+      "publisher": "AusEnergy Services Limited",
+      "published_at": "2026-12-10",
+      "url": "https://asl.org.au/news/media-release/261210--record-nsw-energy-tender-backs-major-wave-of-wind-solar-and-storage-investment",
+      "type": "招标方公告",
+      "verified_at": "2026-12-13"
     }
   ],
   "insights": [
+    {
+      "id": "us-battery-232-supply-chain-market-access",
+      "title": "美国232调查覆盖电池材料到储能系统：市场准入需要分产品及交付边界评估",
+      "thesis": "公开预览证实电池及衍生品已被纳入232调查；风险从电芯延伸至材料、功率转换设备及BMS相关软件。仅增强政策风险具体化判断，未形成新增关税或已确认的CATL经营损失。",
+      "why_now": "12月11日美国东部时间公开预览归档，12月12日北京时区可见；原件说明实际启动在11月3日。该披露早于本轮严格24小时起点，按近期补录，不称今日启动。",
+      "timeline": [
+        {
+          "date": "2026-11-03",
+          "event": "商务部长启动电池及衍生品进口国家安全调查",
+          "stage": "调查启动",
+          "source_ids": [
+            "us-bis-battery-232-public-inspection-20261211"
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "event": "FR Doc 2026-25552归档17:05 EST（北京时间12月12日06:05），Reuters同日报道",
+          "stage": "公开预览/媒体报道",
+          "source_ids": [
+            "us-bis-battery-232-public-inspection-20261211",
+            "reuters-battery-232-20261211"
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "event": "预览文件列示预计正式刊登日，意见截止为刊登后21日",
+          "stage": "未来计划，尚未正式刊登",
+          "source_ids": [
+            "us-bis-battery-232-public-inspection-20261211"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "text": "原件Docket 261210-0014、X-RIN 0694-XC148，调查启动日11月3日；12月11日公开预览不等于该日启动。",
+          "source_ids": [
+            "us-bis-battery-232-public-inspection-20261211"
+          ]
+        },
+        {
+          "text": "调查范围包括正负极、电解液、电芯及相关组件；BESS、PCS/逆变器、电容器、BMS与相关软件也列入调查。",
+          "source_ids": [
+            "us-bis-battery-232-public-inspection-20261211",
+            "reuters-battery-232-20261211"
+          ]
+        },
+        {
+          "text": "征询关注美国需求、国内产能、进口集中、补贴、供应风险、额外关税或配额的必要性及外国控制；这些是调查问题，不是已经认定的事实。",
+          "source_ids": [
+            "us-bis-battery-232-public-inspection-20261211"
+          ]
+        },
+        {
+          "text": "BIS通用程序说明商务部长在启动后270日内向总统提交报告，总统可选择是否接受建议；该通知没有公布任何新增税率或最终产品税号。",
+          "source_ids": [
+            "us-bis-battery-232-public-inspection-20261211",
+            "us-bis-232-procedure"
+          ]
+        }
+      ],
+      "effect_chain": [
+        {
+          "step": "调查范围",
+          "text": "正负极、电解液、电芯及完整储能相关部件列入范围，不能只盯电池包。",
+          "kind": "事实",
+          "source_ids": [
+            "us-bis-battery-232-public-inspection-20261211"
+          ]
+        },
+        {
+          "step": "成本传导",
+          "text": "若未来按产品税号和原产地实施关税，进口材料或部件可能经当地制造与系统集成进入交付成本；合同定价与责任决定谁承担。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "us-bis-battery-232-public-inspection-20261211",
+            "us-bis-232-procedure"
+          ]
+        },
+        {
+          "step": "供应与准入",
+          "text": "若最终措施涉及来源或控制要求，需比较合格本地/多元供应、验证周期与成本；没有现行新增限制可直接套用。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "us-bis-battery-232-public-inspection-20261211",
+            "us-bis-232-procedure"
+          ]
+        },
+        {
+          "step": "资本配置",
+          "text": "按进口电芯、当地组装、当地材料供应及技术合作各自的实际贸易口径比较现金流；海外建厂并非天然豁免。",
+          "kind": "投资研究",
+          "source_ids": [
+            "us-bis-battery-232-public-inspection-20261211",
+            "us-bis-232-procedure",
+            "reuters-battery-232-20261211"
+          ]
+        }
+      ],
+      "catl_relevance": [
+        {
+          "dimension": "成本",
+          "point": "在合法授权环境内按材料、电芯、DC舱、AC系统分别核实进口价值、税号、原产地及合同税负承担。"
+        },
+        {
+          "dimension": "市场与技术",
+          "point": "跟踪BMS、PCS及相关软件的最终适用范围，区分产品认证、贸易规则与数据安全责任。"
+        },
+        {
+          "dimension": "资本",
+          "point": "将政策情景纳入美国及海外产能、合作模式和交付结构的经济性，而非根据调查公告就决定投资。"
+        }
+      ],
+      "counterpoint": "调查不是最终措施；未确认税率、税号、国别例外、原产地条件和CATL实际合同。LFP不含镍钴正极，但同样有正极、负极、电解液、电芯与系统部件；NMC另涉及镍钴链间接需求。不能把调查范围直接解释为所有矿石均征税，或认定软件本身承担关税。",
+      "watch_signals": [
+        {
+          "indicator": "正式刊登、意见期及最终调查报告",
+          "interpretation": "区分预览、调查意见与最终政策。",
+          "observation_source": "Federal Register FR Doc 2026-25552、BIS程序公告",
+          "frequency": "按公告及关键节点",
+          "decision_use": "更新市场准入风险情景",
+          "source_ids": [
+            "us-bis-battery-232-public-inspection-20261211",
+            "us-bis-232-procedure",
+            "reuters-battery-232-20261211"
+          ]
+        },
+        {
+          "indicator": "最终措施适用的产品、税号、原产地、例外和起始日",
+          "interpretation": "识别材料与系统实际贸易范围；尚未确定。",
+          "observation_source": "BIS、Federal Register与后续官方实施文件",
+          "frequency": "按政策披露",
+          "decision_use": "比较不同生产和交付边界的经济性",
+          "source_ids": [
+            "us-bis-battery-232-public-inspection-20261211",
+            "us-bis-232-procedure"
+          ]
+        }
+      ],
+      "management_question": "同一项目如果采取电芯进口、本地系统集成或材料本地采购，各自最终涉及哪些进口产品和责任？需何种可审计来源及认证证据才足以判断实际风险？",
+      "source_ids": [
+        "us-bis-battery-232-public-inspection-20261211",
+        "us-bis-232-procedure",
+        "reuters-battery-232-20261211"
+      ],
+      "claimconfidence": {
+        "facts": "高：官方公开预览全文及页面图像、BIS程序说明、Reuters交叉核对；正式刊登仍为计划。",
+        "analysis": "条件性研究，未估算实际税率、订单、成本或持股敞口。"
+      },
+      "categories": [
+        "贸易与政策",
+        "竞争与合作"
+      ],
+      "tags": [
+        "Section 232",
+        "美国",
+        "市场准入",
+        "储能系统"
+      ],
+      "chain_routes": [
+        "lfp",
+        "nmc",
+        "anode",
+        "ess"
+      ],
+      "chain_node_ids": [
+        "lfp",
+        "nmc",
+        "natural_anode",
+        "synthetic_anode",
+        "electrolyte",
+        "formation",
+        "ev_pack",
+        "ess_dc",
+        "ess_ac"
+      ],
+      "related_event_ids": [
+        "us-battery-232-public-inspection-20261211"
+      ],
+      "as_of": "2026-12-13",
+      "material_exposure": [
+        {
+          "material": "正极、负极、电解液",
+          "mechanism": "调查覆盖材料；如最终政策提高进口成本，可能经本地制造和采购合同传导。",
+          "boundary": "LFP正极无镍钴；三元镍钴间接暴露；矿石、石墨精矿和合格AAM不同，不能推导最终税号。",
+          "source_ids": [
+            "us-bis-battery-232-public-inspection-20261211"
+          ]
+        },
+        {
+          "material": "电芯、DC/AC系统与功率转换/BMS",
+          "mechanism": "调查覆盖电芯和储能系统相关组件及软件；需按最终规则区分进口设备与服务。",
+          "boundary": "无新增税率或正式实施条件，不能计算实际利润或断言软件关税。",
+          "source_ids": [
+            "us-bis-battery-232-public-inspection-20261211",
+            "us-bis-232-procedure"
+          ]
+        }
+      ],
+      "decision_checkpoints": [
+        {
+          "signal": "美国电池及衍生品新增贸易限制风险",
+          "current_reading": "调查已启动并公开预览征求意见，范围明确；未出台本调查新增措施。",
+          "upgrade_when": "正式报告及总统/实施文件确立适用范围和额外限制，增强风险判断。",
+          "downgrade_when": "报告否定威胁或决定不采取额外措施、适用范围缩小或明确相关例外，削弱风险判断。",
+          "decision_use": "按阶段及产品建立情景，不直接改变实际合规税率",
+          "source_ids": [
+            "us-bis-battery-232-public-inspection-20261211",
+            "us-bis-232-procedure",
+            "reuters-battery-232-20261211"
+          ]
+        }
+      ]
+    },
     {
       "id": "egypt-standalone-bess-capacity-finance",
       "title": "埃及独立储能：20年容量合同与多边融资推动1.5GWh项目管道兑现",
@@ -5168,9 +5448,9 @@
     },
     {
       "id": "australia-storage-fid-dispatch-economics",
-      "title": "澳洲储能：CIS新增6.5GWh项目管道，FID、订单与电网收益须分别评估",
-      "thesis": "条件性研判：CIS第9轮选择约6.5GWh配套储能，增加可追踪的项目管道；早期FID与投运仍属于不同阶段。储能渗透率及合同结构会改变项目收益，不从入选容量推算设备订单。",
-      "why_now": "12月2日政府公布CIS第9轮名单；Edify两个光储项目各800MWh，提供具体开发商及系统设计线索。此前CER与AEMO的FID及运行基线继续有效。",
+      "title": "澳洲储能：NSW长时锂电9.048GWh获授收入支持，FID、订单与电网收益分别评估",
+      "thesis": "条件性研判：CIS第9轮选择约6.5GWh配套储能，增加可追踪的项目管道；早期FID与投运仍属于不同阶段。储能渗透率及合同结构会改变项目收益，不从入选容量推算设备订单。 12月10日NSW第9轮另公布长时储能项目，五个锂离子BESS合计9.048GWh，明确9小时以上系统机会，但不能视作新增FID或订单，也不能与抽蓄混算。",
+      "why_now": "12月2日政府公布CIS第9轮名单；Edify两个光储项目各800MWh，提供具体开发商及系统设计线索。此前CER与AEMO的FID及运行基线继续有效。 本轮回溯核验12月10日ASL及Eku原始披露，增加长时系统设计与合同期满后功率调整的案例。",
       "timeline": [
         {
           "date": "2026-10-23",
@@ -5203,6 +5483,17 @@
           "source_ids": [
             "au-cis9-ministers-20261202",
             "au-cis-closed-tenders-20261202"
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "event": "NSW第9轮授予6个LTESA：5个锂电、1个抽蓄；Wongalea披露预计2029投运",
+          "stage": "收入支持授予；未来投运目标",
+          "source_ids": [
+            "asl-nsw-tender9-results-20261210",
+            "eku-wongalea-ltesa-20261210",
+            "nsw-ltesa-framework",
+            "asl-nsw-tenders8-9-release-20261210"
           ]
         }
       ],
@@ -5250,6 +5541,26 @@
           "source_ids": [
             "edify-financial-close-20260813",
             "edify-cis9-20261202"
+          ]
+        },
+        {
+          "text": "ASL逐项目表：Armidale 150MW/1425MWh、Bannaby 02 233/2400、Bells Mountain 250/2625、Goonumbla 140/1280、Wongalea 130/1318；合计903MW/9048MWh。Lake Lyell抽蓄385MW/3254MWh另计。BESS时长9.1–10.5小时。",
+          "source_ids": [
+            "asl-nsw-tender9-results-20261210"
+          ]
+        },
+        {
+          "text": "NSW政府说明LTESA是符合条件的项目可选择获得竞争性最低价格的机制；ASL称授予支持旨在推动FID和建设，不是设备采购合同。",
+          "source_ids": [
+            "nsw-ltesa-framework",
+            "asl-nsw-tenders8-9-release-20261210"
+          ]
+        },
+        {
+          "text": "Eku披露Wongalea协议期内计划130MW、10小时以上，期满后可维持长时或调整至300MW约4小时，预计2029投运；均非已运行。",
+          "source_ids": [
+            "eku-wongalea-ltesa-20261210",
+            "asl-nsw-tender9-results-20261210"
           ]
         }
       ],
@@ -5300,6 +5611,17 @@
             "edify-cis9-20261202",
             "edify-financial-close-20260813"
           ]
+        },
+        {
+          "step": "长时系统合同与设计",
+          "text": "较长放电任务提高能量容量、寿命、效率、补容和调度的重要性；Wongalea期满后可调功率方案提示合同期与设备寿命可分开规划，需按实际合同和工程约束测算。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "asl-nsw-tender9-results-20261210",
+            "eku-wongalea-ltesa-20261210",
+            "nsw-ltesa-framework",
+            "asl-nsw-tenders8-9-release-20261210"
+          ]
         }
       ],
       "catl_relevance": [
@@ -5316,7 +5638,7 @@
           "point": "项目股权投资需要现金流与合同收益证据；电芯或系统供货则需按验收、担保与收款责任评价。"
         }
       ],
-      "counterpoint": "批发均价下降并不等于每个电站套利收入下降；区域、小时级价差、辅助服务、容量或其他合同收入可不同。未披露电池化学配方、供应商及项目现金流，不推算CATL份额、利润或锂盐吨数。 CIS入选不等于新增FID；与此前CER统计或未来设备合同可能重叠，不加总。",
+      "counterpoint": "批发均价下降并不等于每个电站套利收入下降；区域、小时级价差、辅助服务、容量或其他合同收入可不同。未披露电池化学配方、供应商及项目现金流，不推算CATL份额、利润或锂盐吨数。 CIS入选不等于新增FID；与此前CER统计或未来设备合同可能重叠，不加总。 NSW 12.302GWh中3.254GWh为抽蓄，不属于电池需求；锂离子不等于已确认LFP，未确认设备供应商、合格交付和项目成本。",
       "watch_signals": [
         {
           "indicator": "已FID项目的系统采购、施工及投运节点",
@@ -5361,6 +5683,19 @@
             "edify-cis9-20261202",
             "edify-financial-close-20260813"
           ]
+        },
+        {
+          "indicator": "NSW第9轮项目FID、设备合同及COD可用时长",
+          "interpretation": "确认收入支持转换为实际长时系统交付。",
+          "observation_source": "ASL、Eku及各开发商公告",
+          "frequency": "项目里程碑或季度",
+          "decision_use": "按可用容量和寿命评价长时系统机会",
+          "source_ids": [
+            "asl-nsw-tender9-results-20261210",
+            "eku-wongalea-ltesa-20261210",
+            "nsw-ltesa-framework",
+            "asl-nsw-tenders8-9-release-20261210"
+          ]
         }
       ],
       "management_question": "澳洲大储的20GWh FID与户储获批量分别对应何种可追踪采购入口？在电池参与调度改变收益曲线时，系统方案及投资收益模型是否采用实际分时价格和合同边界？",
@@ -5371,7 +5706,11 @@
         "au-cis9-ministers-20261202",
         "au-cis-closed-tenders-20261202",
         "edify-cis9-20261202",
-        "edify-financial-close-20260813"
+        "edify-financial-close-20260813",
+        "asl-nsw-tender9-results-20261210",
+        "eku-wongalea-ltesa-20261210",
+        "nsw-ltesa-framework",
+        "asl-nsw-tenders8-9-release-20261210"
       ],
       "claimconfidence": {
         "facts": "高：CER监管报告网页摘要、AEMO运行披露及CEC行业协会投运统计；不同阶段不相加。",
@@ -5400,9 +5739,10 @@
       ],
       "related_event_ids": [
         "australia-cer-storage-pipeline-20261126",
-        "australia-cis9-hybrid-awards-20261202"
+        "australia-cis9-hybrid-awards-20261202",
+        "nsw-tender9-long-duration-awards-20261210"
       ],
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-13",
       "material_exposure": [
         {
           "material": "储能电芯 / 直流舱",
@@ -5420,6 +5760,15 @@
           "source_ids": [
             "aemo-qed-q3-20261023",
             "cer-qcmr-q3-20261126"
+          ]
+        },
+        {
+          "material": "长时锂离子BESS",
+          "mechanism": "9.048GWh规划锂电容量形成可研究项目管道，潜在材料需求经化学体系和实际采购兑现。",
+          "boundary": "未披露LFP/NMC配方或订单，抽蓄不计电芯，不换算材料吨数。",
+          "source_ids": [
+            "asl-nsw-tender9-results-20261210",
+            "eku-wongalea-ltesa-20261210"
           ]
         }
       ],
@@ -5457,6 +5806,19 @@
             "au-cis-closed-tenders-20261202",
             "edify-cis9-20261202",
             "edify-financial-close-20260813"
+          ]
+        },
+        {
+          "signal": "NSW长时锂电项目向设备需求转化的确定性",
+          "current_reading": "第9轮LTESA已授予，5个锂电项目9.048GWh，尚未验证各项目FID及采购。",
+          "upgrade_when": "项目融资/FID、约束性设备订单及并网可用时长验收，增强兑现判断。",
+          "downgrade_when": "项目撤销、缩量、延期或融资无法落实，削弱兑现判断。",
+          "decision_use": "将收入支持、采购与投运分开管理",
+          "source_ids": [
+            "asl-nsw-tender9-results-20261210",
+            "eku-wongalea-ltesa-20261210",
+            "nsw-ltesa-framework",
+            "asl-nsw-tenders8-9-release-20261210"
           ]
         }
       ]

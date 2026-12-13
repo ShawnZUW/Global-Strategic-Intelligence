@@ -1,67 +1,91 @@
 {
   "meta": {
-    "as_of": "2026-12-12",
-    "generated_at": "2026-12-12T08:10:38+08:00",
+    "as_of": "2026-12-13",
+    "generated_at": "2026-12-13T08:26:00+08:00",
     "scope": "面向宁德时代产业投资视角的公开产业观察样本；不代表宁德时代内部口径、实际投资清单或已知业务敞口。",
     "mode": "原始证据核验与产业链因果研究",
-    "update_note": "12月11日澳洲公布拟收紧户储STC激励，法规未制定；官方仅列日期，精确24小时边界未确认。更新现有澳洲户储议题及铜箔议题，新增3个12月11日LME金属报价；锂仍为12月9日。未取得钴恢复、分矿种新许可或HPAL实产证据，NOVONIX复核受限。",
+    "update_note": "美国232电池调查原件预览12月11日17:05 EST归档（北京时间12月12日06:05），11月3日启动、计划12月16日正式刊登；非新关税。补录NSW 12月10日第9轮9.048GWh锂电和3.254GWh抽蓄LTESA；两项均为近期补录，未确认严格24小时内新增原件。价格保持原观察日。钴、镍、海外负极未取得足以升级判断的证据。",
     "research_audit": {
-      "window": "北京时间2026-12-11约08:10至12-12约08:10；仅日期的公告不猜测发布时刻。",
-      "focus": "澳洲户储政策与实际需求、价格、钴与镍、海外负极",
+      "window": "北京时间2026-12-12 08:26至12-13 08:26；公开预览归档时间早于窗口，近期补录。",
+      "focus": "232贸易政策、NSW长时储能、钴镍与海外负极、价格",
       "checked_sources": [
         {
-          "name": "CER户储调整",
-          "url": "https://cer.gov.au/news-and-media/news/2026/december/changes-announced-to-cheaper-home-batteries-program",
+          "name": "BIS公开预览",
+          "url": "https://public-inspection.federalregister.gov/2026-25552.pdf",
           "status": "成功",
-          "note": "12月11日拟议规则，待制定法规"
+          "note": "全文文本及第1、3、4、5页图像；归档时间与未来正式刊登日分开"
         },
         {
-          "name": "澳洲能源部长",
-          "url": "https://minister.dcceew.gov.au/bowen/media-releases/sustainable-changes-provide-ongoing-support-labors-successful-cheaper-home-batteries",
+          "name": "BIS程序说明",
+          "url": "https://media.bis.gov/about-bis/bis-leadership-and-offices/sies/section-232-investigations",
           "status": "成功",
-          "note": "12月11日预计节支及市场数据；无具体发布时间"
+          "note": "270日通用程序；未用其作为本调查启动公告"
         },
         {
-          "name": "DCCEEW户储政策",
-          "url": "https://www.dcceew.gov.au/energy/programs/cheaper-home-batteries?trk=article-ssr-frontend-pulse_little-text-block",
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/",
           "status": "成功",
-          "note": "读分档和系数表，安装日适用"
+          "note": "12月11日报道，原件优先"
         },
         {
-          "name": "Cochilco日报索引",
-          "url": "https://www.cochilco.cl/web/la-rueda-diaria/",
+          "name": "ASL第9轮",
+          "url": "https://asl.org.au/tenders/nsw-tender-9-long-duration-storage-infrastructure",
           "status": "成功",
-          "note": "最新11日"
+          "note": "12月10日逐项目表"
         },
         {
-          "name": "Cochilco 11日PDF",
-          "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17169/rueda-11-12-2026.pdf",
+          "name": "Eku Wongalea",
+          "url": "https://www.ekuenergy.com/en-nz/news-and-blogs/ltesa-wongalea",
           "status": "成功",
-          "note": "文本与第1页图像核对"
+          "note": "开发商计划2029投运与期满后功率选项"
         },
         {
-          "name": "Merdeka披露",
+          "name": "NSW政府LTESA",
+          "url": "https://www.energy.nsw.gov.au/nsw-plans-and-progress/major-state-projects/electricity-infrastructure-roadmap/asl-tenders",
+          "status": "成功",
+          "note": "机制说明"
+        },
+        {
+          "name": "ASL新闻",
+          "url": "https://asl.org.au/news/media-release/261210--record-nsw-energy-tender-backs-major-wave-of-wind-solar-and-storage-investment",
+          "status": "成功",
+          "note": "第8/9轮支持推进FID"
+        },
+        {
+          "name": "ACP钴",
+          "url": "https://acp.cd/economie/la-rdc-suspend-la-commercialisation-du-cobalt-des-le-30-novembre-2026/",
+          "status": "成功",
+          "note": "11月24日旧公告；未取得新恢复决定"
+        },
+        {
+          "name": "Merdeka",
           "url": "https://merdekabattery.com/en/investor/announcements/information-disclosure",
           "status": "成功",
-          "note": "可见最新12月9日债券计划公告，非实产"
+          "note": "可见最新12月9日融资事项"
         },
         {
-          "name": "Syrah新闻",
+          "name": "Syrah",
           "url": "https://www.syrahresources.com.au/news",
           "status": "成功",
           "note": "最新可见11月29日"
         },
         {
-          "name": "NOVONIX新闻",
+          "name": "NOVONIX",
           "url": "https://ir.novonixgroup.com/news-events/news-releases",
-          "status": "失败",
-          "note": "直连失败，不确认无新增"
+          "status": "部分可读",
+          "note": "初次页面导航可读，进一步读取失败，不能确认最新披露"
         },
         {
-          "name": "ACP钴公告",
-          "url": "https://acp.cd/economie/la-rdc-suspend-la-commercialisation-du-cobalt-des-le-30-novembre-2026/",
+          "name": "Cochilco日报",
+          "url": "https://www.cochilco.cl/web/la-rueda-diaria/",
           "status": "成功",
-          "note": "11月24日旧公告复核，非恢复决定"
+          "note": "最新可见12月11日"
+        },
+        {
+          "name": "Cochilco周报",
+          "url": "https://www.cochilco.cl/web/informe-del-mercado-internacional-del-cobre-semana-del-7-al-11-de-diciembre-de-2026/",
+          "status": "部分可读",
+          "note": "页面导航与平台提示可见，未取得报告正文，不新增数据"
         },
         {
           "name": "Dashboard",
@@ -76,13 +100,75 @@
           "note": "发布前直连失败"
         }
       ],
-      "social": "公开索引查询目录CATL与Benchmark X账号，未取得相关可读原帖；其余未检查。",
-      "coverage": "未全量检查136家机构；独立feed 2026-12-11T12:18:52Z，40/45成功，687累计，21首次发现。NYPA、Saft等通过公开索引发现，未进一步完成原件核验；不进入事实层。",
-      "prices": "新增3个12月11日LME实际观察；碳酸锂仍12月9日；铜库存独立口径。",
-      "limitations": "本地git ls-remote DNS失败，无法直接执行原Python脚本；使用等效JS断言。线上预检失败。未掌握实际订单、库存、合同、认证及材料流。"
+      "social": "公开搜索CATL目录X账号；未取得可读原帖，其他账号未检查。",
+      "coverage": "未全扫136家目录；独立feed 2026-12-12T12:28:23Z，38/45成功、695条线索、13首次发现；部分周末论坛更新不作为事实。",
+      "prices": "无新增同口径价格，LME观察日12月11日，南美FOB锂12月9日。",
+      "limitations": "本地git ls-remote DNS失败，原Python脚本未直接运行；等效JS断言。网页预检失败。未取得真实合同、库存、批次良率、船货。"
     }
   },
   "events": [
+    {
+      "id": "us-battery-232-public-inspection-20261211",
+      "category": "贸易与政策",
+      "title": "美国电池及衍生品232调查公开征求意见预览：涵盖材料、电芯及储能系统",
+      "summary": "BIS原件明确11月3日启动调查；FR Doc 2026-25552于美国东部时间12月11日17:05归档公开预览（北京12月12日06:05），计划12月16日正式刊登，征求意见截止为正式刊登后21日。范围包括正负极、电解液、电芯、BESS、逆变器/功率转换系统、电容器、BMS及相关软件。尚无本调查新增关税税率、最终税号或实施日期。",
+      "impact": "条件性研判：若最终措施覆盖材料或系统部件，单纯海外电芯制造或美国本地组装并不能自动消除进口成本和准入风险；需分产品、来源地、合同承担与最终规则测算。",
+      "action": "跟踪正式刊登、公开意见、商务部报告、总统决定及实施税号、原产地与例外；分别评估材料、电芯、DC/AC交付。",
+      "entity": "美国商务部BIS",
+      "country": "美国",
+      "published_at": "2026-12-11",
+      "event_date": "2026-11-03",
+      "priority": "P0",
+      "evidence_level": "官方原文",
+      "source_name": "美国商务部BIS / Federal Register公开预览",
+      "source_url": "https://public-inspection.federalregister.gov/2026-25552.pdf",
+      "verified_at": "2026-12-13T08:26:00+08:00",
+      "metrics": [
+        {
+          "label": "公开征求意见期限（拟正式刊登后）",
+          "value": "21",
+          "unit": "日"
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "id": "nsw-tender9-long-duration-awards-20261210",
+      "category": "供需平衡",
+      "title": "澳洲NSW第9轮长时储能授予12.302GWh收入支持，其中锂电9.048GWh",
+      "summary": "ASL于12月10日公布6个LTESA获授项目，5个锂离子BESS合计903MW/9048MWh、1个抽水蓄能385MW/3254MWh；BESS列示COD时长9.1–10.5小时。非已投运容量、非已采购电芯。",
+      "impact": "条件性研判：长时锂电项目管道有具体开发商可追踪；储能时长、可用容量、补容、效率与合同服务边界决定设备竞争力。抽蓄容量不能当作电池需求。",
+      "action": "按项目追踪FID、设备采购、并网和验收，避免与全国FID及CIS项目重复计数；比较长期收入支持与商用调度。",
+      "entity": "AusEnergy Services Limited",
+      "country": "澳大利亚",
+      "published_at": "2026-12-10",
+      "event_date": "2026-12-10",
+      "priority": "P1",
+      "evidence_level": "官方原文",
+      "source_name": "AusEnergy Services Limited",
+      "source_url": "https://asl.org.au/tenders/nsw-tender-9-long-duration-storage-infrastructure",
+      "verified_at": "2026-12-13T08:26:00+08:00",
+      "metrics": [
+        {
+          "label": "锂离子BESS规划容量",
+          "value": "9048",
+          "unit": "MWh"
+        },
+        {
+          "label": "抽水蓄能规划容量",
+          "value": "3254",
+          "unit": "MWh"
+        },
+        {
+          "label": "BESS规划功率",
+          "value": "903",
+          "unit": "MW"
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
     {
       "id": "au-home-battery-stc-proposed-reduction-20261211",
       "category": "贸易与政策",
@@ -4941,6 +5027,126 @@
       "note": "发布前直连失败",
       "category": "发布验收",
       "last_checked": "2026-12-12T08:10:38+08:00"
+    },
+    {
+      "name": "BIS公开预览",
+      "url": "https://public-inspection.federalregister.gov/2026-25552.pdf",
+      "status": "成功",
+      "note": "全文文本及第1、3、4、5页图像；归档时间与未来正式刊登日分开",
+      "category": "研究核验",
+      "last_checked": "2026-12-13T08:26:00+08:00"
+    },
+    {
+      "name": "BIS程序说明",
+      "url": "https://media.bis.gov/about-bis/bis-leadership-and-offices/sies/section-232-investigations",
+      "status": "成功",
+      "note": "270日通用程序；未用其作为本调查启动公告",
+      "category": "研究核验",
+      "last_checked": "2026-12-13T08:26:00+08:00"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/",
+      "status": "成功",
+      "note": "12月11日报道，原件优先",
+      "category": "研究核验",
+      "last_checked": "2026-12-13T08:26:00+08:00"
+    },
+    {
+      "name": "ASL第9轮",
+      "url": "https://asl.org.au/tenders/nsw-tender-9-long-duration-storage-infrastructure",
+      "status": "成功",
+      "note": "12月10日逐项目表",
+      "category": "研究核验",
+      "last_checked": "2026-12-13T08:26:00+08:00"
+    },
+    {
+      "name": "Eku Wongalea",
+      "url": "https://www.ekuenergy.com/en-nz/news-and-blogs/ltesa-wongalea",
+      "status": "成功",
+      "note": "开发商计划2029投运与期满后功率选项",
+      "category": "研究核验",
+      "last_checked": "2026-12-13T08:26:00+08:00"
+    },
+    {
+      "name": "NSW政府LTESA",
+      "url": "https://www.energy.nsw.gov.au/nsw-plans-and-progress/major-state-projects/electricity-infrastructure-roadmap/asl-tenders",
+      "status": "成功",
+      "note": "机制说明",
+      "category": "研究核验",
+      "last_checked": "2026-12-13T08:26:00+08:00"
+    },
+    {
+      "name": "ASL新闻",
+      "url": "https://asl.org.au/news/media-release/261210--record-nsw-energy-tender-backs-major-wave-of-wind-solar-and-storage-investment",
+      "status": "成功",
+      "note": "第8/9轮支持推进FID",
+      "category": "研究核验",
+      "last_checked": "2026-12-13T08:26:00+08:00"
+    },
+    {
+      "name": "ACP钴",
+      "url": "https://acp.cd/economie/la-rdc-suspend-la-commercialisation-du-cobalt-des-le-30-novembre-2026/",
+      "status": "成功",
+      "note": "11月24日旧公告；未取得新恢复决定",
+      "category": "研究核验",
+      "last_checked": "2026-12-13T08:26:00+08:00"
+    },
+    {
+      "name": "Merdeka",
+      "url": "https://merdekabattery.com/en/investor/announcements/information-disclosure",
+      "status": "成功",
+      "note": "可见最新12月9日融资事项",
+      "category": "研究核验",
+      "last_checked": "2026-12-13T08:26:00+08:00"
+    },
+    {
+      "name": "Syrah",
+      "url": "https://www.syrahresources.com.au/news",
+      "status": "成功",
+      "note": "最新可见11月29日",
+      "category": "研究核验",
+      "last_checked": "2026-12-13T08:26:00+08:00"
+    },
+    {
+      "name": "NOVONIX",
+      "url": "https://ir.novonixgroup.com/news-events/news-releases",
+      "status": "部分可读",
+      "note": "初次页面导航可读，进一步读取失败，不能确认最新披露",
+      "category": "研究核验",
+      "last_checked": "2026-12-13T08:26:00+08:00"
+    },
+    {
+      "name": "Cochilco日报",
+      "url": "https://www.cochilco.cl/web/la-rueda-diaria/",
+      "status": "成功",
+      "note": "最新可见12月11日",
+      "category": "研究核验",
+      "last_checked": "2026-12-13T08:26:00+08:00"
+    },
+    {
+      "name": "Cochilco周报",
+      "url": "https://www.cochilco.cl/web/informe-del-mercado-internacional-del-cobre-semana-del-7-al-11-de-diciembre-de-2026/",
+      "status": "部分可读",
+      "note": "页面导航与平台提示可见，未取得报告正文，不新增数据",
+      "category": "研究核验",
+      "last_checked": "2026-12-13T08:26:00+08:00"
+    },
+    {
+      "name": "Dashboard",
+      "url": "https://shawnzuw.github.io/Global-Strategic-Intelligence/",
+      "status": "失败",
+      "note": "发布前直连失败",
+      "category": "发布验收",
+      "last_checked": "2026-12-13T08:26:00+08:00"
+    },
+    {
+      "name": "Dashboard latest",
+      "url": "https://shawnzuw.github.io/Global-Strategic-Intelligence/data/latest.json",
+      "status": "失败",
+      "note": "发布前直连失败",
+      "category": "发布验收",
+      "last_checked": "2026-12-13T08:26:00+08:00"
     }
   ],
   "price_history": [
