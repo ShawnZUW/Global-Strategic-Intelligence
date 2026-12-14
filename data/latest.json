@@ -1,112 +1,151 @@
 {
   "meta": {
-    "as_of": "2026-12-13",
-    "generated_at": "2026-12-13T08:26:00+08:00",
+    "as_of": "2026-12-14",
+    "generated_at": "2026-12-14T08:36:22+08:00",
     "scope": "面向宁德时代产业投资视角的公开产业观察样本；不代表宁德时代内部口径、实际投资清单或已知业务敞口。",
     "mode": "原始证据核验与产业链因果研究",
-    "update_note": "美国232电池调查原件预览12月11日17:05 EST归档（北京时间12月12日06:05），11月3日启动、计划12月16日正式刊登；非新关税。补录NSW 12月10日第9轮9.048GWh锂电和3.254GWh抽蓄LTESA；两项均为近期补录，未确认严格24小时内新增原件。价格保持原观察日。钴、镍、海外负极未取得足以升级判断的证据。",
+    "update_note": "补录12月10日CATL钠电系统首批发运及任丘40MWh钠电、360MWh LFP招标与EPC计划；未确认实发容量、并网验收。12月13日Syrah Balama地方政府交流为新日期披露，发布时间及访问日期未知；不升级矿山产销或负极认证。钴镍维持，价格保留原日期。",
     "research_audit": {
-      "window": "北京时间2026-12-12 08:26至12-13 08:26；公开预览归档时间早于窗口，近期补录。",
-      "focus": "232贸易政策、NSW长时储能、钴镍与海外负极、价格",
+      "window": "北京时间2026-12-13 08:36至12-14 08:36；Syrah发布时间未知，任丘为历史补录。",
+      "focus": "钠电交付、海外负极、钴镍与价格",
       "checked_sources": [
         {
-          "name": "BIS公开预览",
-          "url": "https://public-inspection.federalregister.gov/2026-25552.pdf",
+          "name": "Syrah新闻",
+          "url": "https://www.syrahresources.com.au/news",
           "status": "成功",
-          "note": "全文文本及第1、3、4、5页图像；归档时间与未来正式刊登日分开"
+          "note": "最新12月13日"
         },
         {
-          "name": "BIS程序说明",
-          "url": "https://media.bis.gov/about-bis/bis-leadership-and-offices/sies/section-232-investigations",
+          "name": "Syrah Balama公告",
+          "url": "https://www.syrahresources.com.au/news/balama-welcomes-cabo-delgado-secretary-of-state",
           "status": "成功",
-          "note": "270日通用程序；未用其作为本调查启动公告"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/",
-          "status": "成功",
-          "note": "12月11日报道，原件优先"
-        },
-        {
-          "name": "ASL第9轮",
-          "url": "https://asl.org.au/tenders/nsw-tender-9-long-duration-storage-infrastructure",
-          "status": "成功",
-          "note": "12月10日逐项目表"
-        },
-        {
-          "name": "Eku Wongalea",
-          "url": "https://www.ekuenergy.com/en-nz/news-and-blogs/ltesa-wongalea",
-          "status": "成功",
-          "note": "开发商计划2029投运与期满后功率选项"
-        },
-        {
-          "name": "NSW政府LTESA",
-          "url": "https://www.energy.nsw.gov.au/nsw-plans-and-progress/major-state-projects/electricity-infrastructure-roadmap/asl-tenders",
-          "status": "成功",
-          "note": "机制说明"
-        },
-        {
-          "name": "ASL新闻",
-          "url": "https://asl.org.au/news/media-release/261210--record-nsw-energy-tender-backs-major-wave-of-wind-solar-and-storage-investment",
-          "status": "成功",
-          "note": "第8/9轮支持推进FID"
-        },
-        {
-          "name": "ACP钴",
-          "url": "https://acp.cd/economie/la-rdc-suspend-la-commercialisation-du-cobalt-des-le-30-novembre-2026/",
-          "status": "成功",
-          "note": "11月24日旧公告；未取得新恢复决定"
+          "note": "实际访问日未披露；无认证或出货证据"
         },
         {
           "name": "Merdeka",
           "url": "https://merdekabattery.com/en/investor/announcements/information-disclosure",
           "status": "成功",
-          "note": "可见最新12月9日融资事项"
-        },
-        {
-          "name": "Syrah",
-          "url": "https://www.syrahresources.com.au/news",
-          "status": "成功",
-          "note": "最新可见11月29日"
+          "note": "最新可见12月9日融资"
         },
         {
           "name": "NOVONIX",
           "url": "https://ir.novonixgroup.com/news-events/news-releases",
-          "status": "部分可读",
-          "note": "初次页面导航可读，进一步读取失败，不能确认最新披露"
+          "status": "成功",
+          "note": "最新可见11月18日；无新最终认证"
         },
         {
-          "name": "Cochilco日报",
+          "name": "ACP钴",
+          "url": "https://acp.cd/economie/la-rdc-suspend-la-commercialisation-du-cobalt-des-le-30-novembre-2026/",
+          "status": "成功",
+          "note": "11月24日旧报道；未获恢复决定"
+        },
+        {
+          "name": "Cochilco",
           "url": "https://www.cochilco.cl/web/la-rueda-diaria/",
           "status": "成功",
           "note": "最新可见12月11日"
         },
         {
-          "name": "Cochilco周报",
-          "url": "https://www.cochilco.cl/web/informe-del-mercado-internacional-del-cobre-semana-del-7-al-11-de-diciembre-de-2026/",
-          "status": "部分可读",
-          "note": "页面导航与平台提示可见，未取得报告正文，不新增数据"
+          "name": "任丘钠电招标",
+          "url": "https://ggzyfw.beijing.gov.cn/xtgghbzbgg/20260807/5659674.html",
+          "status": "成功",
+          "note": "40MWh钠电、360MWh LFP"
+        },
+        {
+          "name": "任丘EPC结果",
+          "url": "https://ggzyfw.beijing.gov.cn/xtgghbzbjg/20260901/5692392.html",
+          "status": "成功",
+          "note": "未来并网和竣工计划"
+        },
+        {
+          "name": "CATL披露转载",
+          "url": "https://www.escn.com.cn/news/show-2344485.html",
+          "status": "成功",
+          "note": "明确署名转载；未取得官网原帖"
+        },
+        {
+          "name": "RenewEconomy户储",
+          "url": "https://reneweconomy.com.au/regulator-says-consumers-can-be-confident-as-home-battery-complaints-less-than-1-pct-of-installs/",
+          "status": "成功",
+          "note": "12月13日报道；未核验监管统计原始分母"
         },
         {
           "name": "Dashboard",
           "url": "https://shawnzuw.github.io/Global-Strategic-Intelligence/",
           "status": "失败",
-          "note": "发布前直连失败"
+          "note": "预检直连失败"
         },
         {
           "name": "Dashboard latest",
           "url": "https://shawnzuw.github.io/Global-Strategic-Intelligence/data/latest.json",
           "status": "失败",
-          "note": "发布前直连失败"
+          "note": "预检直连失败"
+        },
+        {
+          "name": "Dashboard insights",
+          "url": "https://shawnzuw.github.io/Global-Strategic-Intelligence/data/insights.json",
+          "status": "失败",
+          "note": "预检直连失败"
         }
       ],
-      "social": "公开搜索CATL目录X账号；未取得可读原帖，其他账号未检查。",
-      "coverage": "未全扫136家目录；独立feed 2026-12-12T12:28:23Z，38/45成功、695条线索、13首次发现；部分周末论坛更新不作为事实。",
-      "prices": "无新增同口径价格，LME观察日12月11日，南美FOB锂12月9日。",
-      "limitations": "本地git ls-remote DNS失败，原Python脚本未直接运行；等效JS断言。网页预检失败。未取得真实合同、库存、批次良率、船货。"
+      "social": "公开搜索CATL及QuantumScape目录X账号，未取得相关可读原帖；其他账号未检查。",
+      "coverage": "未全扫136家目录；独立feed 2026-12-13T10:16:20Z，41/45成功、698条线索、13首次发现；论坛内容不作事实。",
+      "prices": "无新增同口径观察；LME 12月11日，南美FOB锂12月9日。",
+      "limitations": "本地git DNS失败，未直接运行原Python校验；等效JS断言。设备中标金额见公开镜像和媒体，未取得官方中标结果原页且LFP转述金额口径不一致，不写入报价。网站预检失败。"
     }
   },
   "events": [
+    {
+      "verified_at": "2026-12-14T08:36:22+08:00",
+      "lat": null,
+      "lon": null,
+      "event_date": null,
+      "id": "catl-renqiu-hybrid-sodium-dispatch-20261210",
+      "category": "技术突破",
+      "title": "CATL披露首批钠电储能发运：任丘项目钠电标段规划40MWh",
+      "summary": "12月10日公司披露（中国储能网署名转载）首批钠电储能系统发运。8月7日业主招标文件明确任丘总100MW/400MWh，分360MWh LFP及40MWh钠电。9月1日EPC公示列明12月25日全容量并网与2027年2月23日前竣工验收目标。首批发运容量及实际验收未披露；本次属近期补录。",
+      "impact": "条件性研判：具体项目发运增强交付进展证据；同场址可研究两类体系，但需分系统核实可用能量、效率、工况和质保。",
+      "action": "跟踪全量到场、并网及客户验收；40MWh为招标范围，非已发运容量。",
+      "entity": "宁德时代；沧州市智弘新能源发展有限公司",
+      "country": "中国",
+      "published_at": "2026-12-10",
+      "priority": "P1",
+      "evidence_level": "企业披露（公开转载）",
+      "source_name": "宁德时代 / 中国储能网",
+      "source_url": "https://www.escn.com.cn/news/show-2344485.html",
+      "metrics": [
+        {
+          "label": "项目规划总容量（招标）",
+          "value": "400",
+          "unit": "MWh"
+        },
+        {
+          "label": "钠电标段规划容量（招标）",
+          "value": "40",
+          "unit": "MWh"
+        }
+      ]
+    },
+    {
+      "verified_at": "2026-12-14T08:36:22+08:00",
+      "lat": null,
+      "lon": null,
+      "event_date": null,
+      "id": "syrah-balama-government-visit-20261213",
+      "category": "资源与矿权",
+      "title": "Syrah披露Balama与莫桑比克地方政府社区合作交流",
+      "summary": "12月13日企业公告称Cabo Delgado省国务秘书及地方政府代表近期访问Balama石墨矿，讨论社区发展协议、增收及社会基础设施项目。实际访问日期未披露。",
+      "impact": "条件性研判：社区与政府关系可能影响天然石墨矿端经营连续性；此次访问不证明增产、运输畅通、Vidalia AAM最终客户认证或新商业承诺。",
+      "action": "按季度观察矿山实际产销、物流及Vidalia合格出货；社区合作与客户认证分别观察。",
+      "entity": "Syrah Resources",
+      "country": "莫桑比克",
+      "published_at": "2026-12-13",
+      "priority": "P2",
+      "evidence_level": "企业披露",
+      "source_name": "Syrah Resources",
+      "source_url": "https://www.syrahresources.com.au/news/balama-welcomes-cabo-delgado-secretary-of-state",
+      "metrics": []
+    },
     {
       "id": "us-battery-232-public-inspection-20261211",
       "category": "贸易与政策",
@@ -5147,6 +5186,110 @@
       "note": "发布前直连失败",
       "category": "发布验收",
       "last_checked": "2026-12-13T08:26:00+08:00"
+    },
+    {
+      "name": "Syrah新闻",
+      "url": "https://www.syrahresources.com.au/news",
+      "status": "成功",
+      "note": "最新12月13日",
+      "category": "研究核验",
+      "last_checked": "2026-12-14T08:36:22+08:00"
+    },
+    {
+      "name": "Syrah Balama公告",
+      "url": "https://www.syrahresources.com.au/news/balama-welcomes-cabo-delgado-secretary-of-state",
+      "status": "成功",
+      "note": "实际访问日未披露；无认证或出货证据",
+      "category": "研究核验",
+      "last_checked": "2026-12-14T08:36:22+08:00"
+    },
+    {
+      "name": "Merdeka",
+      "url": "https://merdekabattery.com/en/investor/announcements/information-disclosure",
+      "status": "成功",
+      "note": "最新可见12月9日融资",
+      "category": "研究核验",
+      "last_checked": "2026-12-14T08:36:22+08:00"
+    },
+    {
+      "name": "NOVONIX",
+      "url": "https://ir.novonixgroup.com/news-events/news-releases",
+      "status": "成功",
+      "note": "最新可见11月18日；无新最终认证",
+      "category": "研究核验",
+      "last_checked": "2026-12-14T08:36:22+08:00"
+    },
+    {
+      "name": "ACP钴",
+      "url": "https://acp.cd/economie/la-rdc-suspend-la-commercialisation-du-cobalt-des-le-30-novembre-2026/",
+      "status": "成功",
+      "note": "11月24日旧报道；未获恢复决定",
+      "category": "研究核验",
+      "last_checked": "2026-12-14T08:36:22+08:00"
+    },
+    {
+      "name": "Cochilco",
+      "url": "https://www.cochilco.cl/web/la-rueda-diaria/",
+      "status": "成功",
+      "note": "最新可见12月11日",
+      "category": "研究核验",
+      "last_checked": "2026-12-14T08:36:22+08:00"
+    },
+    {
+      "name": "任丘钠电招标",
+      "url": "https://ggzyfw.beijing.gov.cn/xtgghbzbgg/20260807/5659674.html",
+      "status": "成功",
+      "note": "40MWh钠电、360MWh LFP",
+      "category": "研究核验",
+      "last_checked": "2026-12-14T08:36:22+08:00"
+    },
+    {
+      "name": "任丘EPC结果",
+      "url": "https://ggzyfw.beijing.gov.cn/xtgghbzbjg/20260901/5692392.html",
+      "status": "成功",
+      "note": "未来并网和竣工计划",
+      "category": "研究核验",
+      "last_checked": "2026-12-14T08:36:22+08:00"
+    },
+    {
+      "name": "CATL披露转载",
+      "url": "https://www.escn.com.cn/news/show-2344485.html",
+      "status": "成功",
+      "note": "明确署名转载；未取得官网原帖",
+      "category": "研究核验",
+      "last_checked": "2026-12-14T08:36:22+08:00"
+    },
+    {
+      "name": "RenewEconomy户储",
+      "url": "https://reneweconomy.com.au/regulator-says-consumers-can-be-confident-as-home-battery-complaints-less-than-1-pct-of-installs/",
+      "status": "成功",
+      "note": "12月13日报道；未核验监管统计原始分母",
+      "category": "研究核验",
+      "last_checked": "2026-12-14T08:36:22+08:00"
+    },
+    {
+      "name": "Dashboard",
+      "url": "https://shawnzuw.github.io/Global-Strategic-Intelligence/",
+      "status": "失败",
+      "note": "预检直连失败",
+      "category": "研究核验",
+      "last_checked": "2026-12-14T08:36:22+08:00"
+    },
+    {
+      "name": "Dashboard latest",
+      "url": "https://shawnzuw.github.io/Global-Strategic-Intelligence/data/latest.json",
+      "status": "失败",
+      "note": "预检直连失败",
+      "category": "研究核验",
+      "last_checked": "2026-12-14T08:36:22+08:00"
+    },
+    {
+      "name": "Dashboard insights",
+      "url": "https://shawnzuw.github.io/Global-Strategic-Intelligence/data/insights.json",
+      "status": "失败",
+      "note": "预检直连失败",
+      "category": "研究核验",
+      "last_checked": "2026-12-14T08:36:22+08:00"
     }
   ],
   "price_history": [

@@ -1,13 +1,13 @@
 {
   "meta": {
-    "as_of": "2026-12-13",
+    "as_of": "2026-12-14",
     "title": "CATL产业链决策洞察",
     "scope": "公开产业投资视角；把事实、工程阶段和经营研判分别标识",
     "method": "企业/政府原文与独立研究交叉检查；时间轴保留发生日、披露日、未来目标的区别；不编造内部采购、船货或投资敞口",
     "insight_count": 28,
-    "source_count": 146,
-    "review_notes": "美国232电池调查原件预览12月11日17:05 EST归档（北京时间12月12日06:05），11月3日启动、计划12月16日正式刊登；非新关税。补录NSW 12月10日第9轮9.048GWh锂电和3.254GWh抽蓄LTESA；两项均为近期补录，未确认严格24小时内新增原件。价格保持原观察日。钴、镍、海外负极未取得足以升级判断的证据。",
-    "generated_at": "2026-12-13T08:26:00+08:00",
+    "source_count": 150,
+    "review_notes": "补录12月10日CATL钠电系统首批发运及任丘40MWh钠电、360MWh LFP招标与EPC计划；未确认实发容量、并网验收。12月13日Syrah Balama地方政府交流为新日期披露，发布时间及访问日期未知；不升级矿山产销或负极认证。钴镍维持，价格保留原日期。",
+    "generated_at": "2026-12-14T08:36:22+08:00",
     "editorial_note": "重点议题连接事实、时间线、材料节点、经营问题及判断更新条件；条件为研究规则，不表示已触发自动预警或掌握内部敞口。",
     "decision_checkpoint_count": 63
   },
@@ -1465,6 +1465,42 @@
       "url": "https://asl.org.au/news/media-release/261210--record-nsw-energy-tender-backs-major-wave-of-wind-solar-and-storage-investment",
       "type": "招标方公告",
       "verified_at": "2026-12-13"
+    },
+    {
+      "id": "renqiu-sodium-tender-20260807",
+      "title": "任丘智弘钠电池储能系统设备招标",
+      "publisher": "沧州市智弘新能源发展有限公司；河北省公共资源交易服务平台，北京市公共资源交易服务平台发布",
+      "published_at": "2026-08-07",
+      "type": "项目招标原文",
+      "url": "https://ggzyfw.beijing.gov.cn/xtgghbzbgg/20260807/5659674.html",
+      "verified_at": "2026-12-14"
+    },
+    {
+      "id": "renqiu-epc-award-20260901",
+      "title": "任丘智弘混合储能项目EPC中标结果",
+      "publisher": "河北省公共资源交易服务平台；北京市公共资源交易服务平台发布",
+      "published_at": "2026-09-01",
+      "type": "项目中标原文",
+      "url": "https://ggzyfw.beijing.gov.cn/xtgghbzbjg/20260901/5692392.html",
+      "verified_at": "2026-12-14"
+    },
+    {
+      "id": "catl-renqiu-sodium-dispatch-20261210",
+      "title": "宁德时代钠电储能系统批量下线、首批发运",
+      "publisher": "宁德时代（中国储能网明确署名的公开转载）",
+      "published_at": "2026-12-10",
+      "type": "企业披露公开转载；非独立性能验证",
+      "url": "https://www.escn.com.cn/news/show-2344485.html",
+      "verified_at": "2026-12-14"
+    },
+    {
+      "id": "syrah-balama-government-visit-20261213",
+      "title": "Balama welcomes Cabo Delgado Secretary of State",
+      "publisher": "Syrah Resources",
+      "published_at": "2026-12-13",
+      "type": "企业原始公告",
+      "url": "https://www.syrahresources.com.au/news/balama-welcomes-cabo-delgado-secretary-of-state",
+      "verified_at": "2026-12-14"
     }
   ],
   "insights": [
@@ -6811,11 +6847,11 @@
     },
     {
       "id": "sodium-material-system-economics",
-      "title": "钠电改变锂、石墨与铜箔需求，竞争力最终落在硬碳、合格制造和系统效率",
+      "title": "钠电储能进入具体混合项目交付：40MWh标段与全站400MWh必须分开",
       "category": "钠电 / 材料替代 / 储能",
-      "thesis": "研判：钠电把部分资源风险转移到硬碳、专用材料与制造控制。CATL的材料投资应同时看被替代环节和新瓶颈；同口径项目全寿命成本与客户验收，比钠盐单价更能判断替代速度。 补充：美国Peak Energy融资与外贸区申请显示竞争者推进本地系统制造，但产能、提款、关税待遇和客户交付仍需分别核实。 三星SDI企业研发披露提示另一种无负极钠金属路线；若后续验证成立，硬碳并非所有钠体系的必要物料。",
-      "why_now": "CATL已把工程化进展、储能产品平台和欧洲合作目标分别披露。接近此前公布的2026年底节点，应把观察从技术发布推进到合格供货、实际项目采用和应用条件。 11月24日的两份披露由本轮回溯补录，说明钠电竞争同时涉及资本与贸易制度，不是29日新事件。 12月1日新增三星SDI公司披露；尚未取得论文全文，不扩大性能结论。",
-      "as_of": "2026-12-02",
+      "thesis": "研判：钠电把部分资源风险转移到硬碳、专用材料与制造控制。CATL的材料投资应同时看被替代环节和新瓶颈；同口径项目全寿命成本与客户验收，比钠盐单价更能判断替代速度。 补充：美国Peak Energy融资与外贸区申请显示竞争者推进本地系统制造，但产能、提款、关税待遇和客户交付仍需分别核实。 三星SDI企业研发披露提示另一种无负极钠金属路线；若后续验证成立，硬碳并非所有钠体系的必要物料。 12月10日公司披露首批系统发运，任丘招标分列40MWh钠电和360MWh LFP，增强交付进展判断；尚未证明全量到场、并网或经济性。",
+      "why_now": "CATL已把工程化进展、储能产品平台和欧洲合作目标分别披露。接近此前公布的2026年底节点，应把观察从技术发布推进到合格供货、实际项目采用和应用条件。 11月24日的两份披露由本轮回溯补录，说明钠电竞争同时涉及资本与贸易制度，不是29日新事件。 12月1日新增三星SDI公司披露；尚未取得论文全文，不扩大性能结论。 本轮回溯12月10日披露及8月招标、9月EPC结果，将既有年底目标连接具体项目；非过去24小时新增事件。",
+      "as_of": "2026-12-14",
       "categories": [
         "技术突破",
         "供需平衡",
@@ -6851,7 +6887,8 @@
         "catl-intilion-mou-20261027",
         "peak-sodium-series-b-20261124",
         "peak-sodium-ftz-application-20261124",
-        "samsung-sdi-anode-free-sodium-20261201"
+        "samsung-sdi-anode-free-sodium-20261201",
+        "catl-renqiu-hybrid-sodium-dispatch-20261210"
       ],
       "facts": [
         {
@@ -6903,6 +6940,24 @@
           "source_ids": [
             "sdi-sodium-metal-coating-20261201"
           ]
+        },
+        {
+          "text": "8月7日设备招标：全站100MW/400MWh，规划30MW/120MWh大容量LFP、60MW/240MWh长寿命LFP及10MW/40MWh钠离子，占规划能量10%；设备范围包括BMS、PCS、EMS。",
+          "source_ids": [
+            "renqiu-sodium-tender-20260807"
+          ]
+        },
+        {
+          "text": "9月1日EPC结果列12月25日全容量并网、2027年2月23日前竣工验收计划；不代表完成。",
+          "source_ids": [
+            "renqiu-epc-award-20260901"
+          ]
+        },
+        {
+          "text": "12月10日宁德时代披露（署名转载）首批钠电系统发运指向任丘项目，并披露控水与产气等工艺进展。实际发运量、合格率和独立长期运行测试未披露。",
+          "source_ids": [
+            "catl-renqiu-sodium-dispatch-20261210"
+          ]
         }
       ],
       "timeline": [
@@ -6952,6 +7007,24 @@
           ]
         },
         {
+          "date": "2026-08-07",
+          "event": "任丘业主公开设备招标，钠电10MW/40MWh、LFP90MW/360MWh。",
+          "track": "混合储能项目",
+          "stage": "招标设计范围",
+          "source_ids": [
+            "renqiu-sodium-tender-20260807"
+          ]
+        },
+        {
+          "date": "2026-09-01",
+          "event": "EPC中标公示列明未来并网与竣工日期。",
+          "track": "混合储能项目",
+          "stage": "EPC中标及计划",
+          "source_ids": [
+            "renqiu-epc-award-20260901"
+          ]
+        },
+        {
           "date": "2026-10-27",
           "event": "CATL公布与INTILION的欧洲部署MoU。",
           "track": "市场采用",
@@ -6983,6 +7056,15 @@
           "stage": "企业研发披露；非商业量产",
           "source_ids": [
             "sdi-sodium-metal-coating-20261201"
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "event": "公司披露首批钠电系统发运。",
+          "track": "混合储能项目",
+          "stage": "企业披露；未确认全量交付并网",
+          "source_ids": [
+            "catl-renqiu-sodium-dispatch-20261210"
           ]
         }
       ],
@@ -7040,6 +7122,15 @@
             "sdi-sodium-metal-coating-20261201",
             "tech-na-cell-characterization-20250401"
           ]
+        },
+        {
+          "material": "任丘混合储能的钠电、LFP及系统边界",
+          "mechanism": "40MWh钠电与360MWh LFP并列；硬碳与钠正极及电极工程只对应具体钠电系统，LFP仍需要锂盐及相应负极材料。",
+          "boundary": "40MWh非实际发运量；未披露具体配方、BOM或供应商，不换算材料吨数；400MWh非CATL钠电订单。",
+          "source_ids": [
+            "renqiu-sodium-tender-20260807",
+            "catl-renqiu-sodium-dispatch-20261210"
+          ]
         }
       ],
       "effect_chain": [
@@ -7095,6 +7186,16 @@
           "source_ids": [
             "sdi-sodium-metal-coating-20261201"
           ]
+        },
+        {
+          "step": "项目交付",
+          "text": "区分化学体系及DC/AC范围，跟踪发运、到场、验收及调度；同场址有利于研究，但实际工况和质保未必相同。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "renqiu-sodium-tender-20260807",
+            "renqiu-epc-award-20260901",
+            "catl-renqiu-sodium-dispatch-20261210"
+          ]
         }
       ],
       "catl_relevance": [
@@ -7113,9 +7214,13 @@
         {
           "dimension": "北美竞争",
           "point": "区分本地系统制造与本地电芯/硬碳等材料制造，比较同工况验收和当地贸易安排的实际经济性。"
+        },
+        {
+          "dimension": "混合储能系统",
+          "point": "按体系比较可用能量、温度、辅助耗能、系统适配及质保；项目验收比发运声明更能支持商业采用。"
         }
       ],
-      "counterpoint": "如果硬碳成本或良率改善慢、LFP继续降本，或目标工况下可用能量和效率不足，钠电的替代速度会放缓。反之，若同口径验收显示寿命、低温或供应风险优势能被客户付费接受，采用可能早于单看电芯价格的判断。2025模型不是对CATL 2026成本的估计。 Peak所披露的融资和计划不能证明工厂达到目标产能或贸易优惠已经取得；也不将其材料设计外推到所有钠电。",
+      "counterpoint": "如果硬碳成本或良率改善慢、LFP继续降本，或目标工况下可用能量和效率不足，钠电的替代速度会放缓。反之，若同口径验收显示寿命、低温或供应风险优势能被客户付费接受，采用可能早于单看电芯价格的判断。2025模型不是对CATL 2026成本的估计。 Peak所披露的融资和计划不能证明工厂达到目标产能或贸易优惠已经取得；也不将其材料设计外推到所有钠电。 招标标段与首批发运不是同一口径；寿命自述未获独立同工况验证。",
       "watch_signals": [
         {
           "indicator": "钠电具体项目的产品确认、到场、并网与性能验收",
@@ -7181,6 +7286,18 @@
           "source_ids": [
             "sdi-sodium-metal-coating-20261201"
           ]
+        },
+        {
+          "indicator": "任丘钠电和LFP标段实际到场、并网及分系统运行",
+          "interpretation": "设计比例已知，须实际验收和同工况有效交付电量才可增强经济性判断。",
+          "observation_source": "项目业主、公共资源交易平台、CATL公开公告与验收文件",
+          "frequency": "按事件；计划并网与验收节点复核",
+          "decision_use": "区分新增材料需求、系统适配和真实商业交付",
+          "source_ids": [
+            "renqiu-sodium-tender-20260807",
+            "renqiu-epc-award-20260901",
+            "catl-renqiu-sodium-dispatch-20261210"
+          ]
         }
       ],
       "management_question": "我们要通过钠电解决的是锂资源风险、某类工况性能，还是项目全寿命成本？当前最限制商业化的环节是硬碳、合格制造、系统适配还是客户采用？",
@@ -7194,34 +7311,42 @@
         "peak-sacramento-factory-20260708",
         "peak-ftz-application-20261124",
         "sacramento-peak-factory-20260708",
-        "sdi-sodium-metal-coating-20261201"
+        "sdi-sodium-metal-coating-20261201",
+        "renqiu-sodium-tender-20260807",
+        "renqiu-epc-award-20260901",
+        "catl-renqiu-sodium-dispatch-20261210"
       ],
       "claimconfidence": {
-        "facts": "高：CATL原始公告、开放原始论文；产品性能与里程碑分别保留企业披露和实验样品口径 Peak企业融资与工厂目标为企业披露，县政府与FTZ通知分别支持项目存在及申请阶段。；三星SDI新数据仅为企业披露，未读论文全文，不计独立验证。",
+        "facts": "高：CATL原始公告、开放原始论文；产品性能与里程碑分别保留企业披露和实验样品口径 Peak企业融资与工厂目标为企业披露，县政府与FTZ通知分别支持项目存在及申请阶段。；三星SDI新数据仅为企业披露，未读论文全文，不计独立验证。 任丘组成和EPC计划来自公开交易原文；发运来自署名企业披露转载，不是独立测试。",
         "analysis": "材料替换与商业化路径研判；不估计未披露成本、供应份额或实际订单转化率"
       },
       "decision_checkpoints": [
         {
           "signal": "钠电工程目标转成客户实际采用",
-          "current_reading": "Naxtra与TENER Sodium披露了工程和交付目标；INTILION合作为五年3GWh谅解备忘录，不能计为已交付钠电。",
+          "current_reading": "Naxtra与TENER Sodium披露了工程和交付目标；INTILION合作为五年3GWh谅解备忘录，不能计为已交付钠电。 12月10日首批发运披露增强交付进展证据，尚未取得全部40MWh到场、并网或客户验收，商业替代判断仍有条件。",
           "upgrade_when": "具体型号完成客户验收、持续商业交付或项目运行验证后，再增强其替代相应用途锂电的判断。",
           "downgrade_when": "交付目标延后、认证或运行性能不足，或仍只有合作意向而缺少实际应用证据时，应放缓采用预期。",
           "decision_use": "按动力与储能各自用途安排材料和系统观察，区分产品进度与市场订单。",
           "source_ids": [
             "tech-catl-naxtra-20260421",
             "tech-catl-tener-sodium-20260622",
-            "tech-catl-intilion-20261027"
+            "tech-catl-intilion-20261027",
+            "renqiu-sodium-tender-20260807",
+            "renqiu-epc-award-20260901",
+            "catl-renqiu-sodium-dispatch-20261210"
           ]
         },
         {
           "signal": "材料替代能否形成同工况系统经济性",
-          "current_reading": "公开研究说明成本受硬碳、制造、能量及规模共同影响；一个商用钠电样本的双铝方案不能代表所有产品。",
+          "current_reading": "公开研究说明成本受硬碳、制造、能量及规模共同影响；一个商用钠电样本的双铝方案不能代表所有产品。 任丘同站分列两类电池，尚无同口径运行或完整成本证据。",
           "upgrade_when": "同用途、同寿命和可用能量口径的项目表现支持经济性，且关键材料制造兑现，可增强商业采用判断。",
           "downgrade_when": "只展示钠源便宜或单项性能，系统效率、材料收率或寿命仍不支持应用时，削弱成本领先判断。",
           "decision_use": "同时观察新增硬碳等材料机会及锂、石墨、铜需求的具体替代范围。",
           "source_ids": [
             "tech-na-cost-nature-20250113",
-            "tech-na-cell-characterization-20250401"
+            "tech-na-cell-characterization-20250401",
+            "renqiu-sodium-tender-20260807",
+            "renqiu-epc-award-20260901"
           ]
         },
         {
