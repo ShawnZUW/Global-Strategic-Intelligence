@@ -1,100 +1,135 @@
 {
   "meta": {
-    "as_of": "2026-12-14",
-    "generated_at": "2026-12-14T08:36:22+08:00",
+    "as_of": "2026-12-15",
+    "generated_at": "2026-12-15T08:42:51+08:00",
     "scope": "面向宁德时代产业投资视角的公开产业观察样本；不代表宁德时代内部口径、实际投资清单或已知业务敞口。",
     "mode": "原始证据核验与产业链因果研究",
-    "update_note": "补录12月10日CATL钠电系统首批发运及任丘40MWh钠电、360MWh LFP招标与EPC计划；未确认实发容量、并网验收。12月13日Syrah Balama地方政府交流为新日期披露，发布时间及访问日期未知；不升级矿山产销或负极认证。钴镍维持，价格保留原日期。",
+    "update_note": "12月14日Fraunhofer欧洲BEV电芯来源研究，交叉核验IAA草案及立法阶段，区别产品原产地和外资审查，动力与储能分开。补证12月9日CATL印尼电池及材料设施阶段，非新增事件；钴镍及海外负极不升级。未取得新同口径官方行情原件，价格日期不变。",
     "research_audit": {
-      "window": "北京时间2026-12-13 08:36至12-14 08:36；Syrah发布时间未知，任丘为历史补录。",
-      "focus": "钠电交付、海外负极、钴镍与价格",
+      "window": "北京时间12月14日08:42至12月15日08:42；研究feed发布日期12月14日17:00，CATL为历史补证。",
+      "focus": "欧盟IAA、印尼分项建设、钴镍、海外负极、价格",
       "checked_sources": [
+        {
+          "name": "Fraunhofer ISI",
+          "url": "https://www.isi.fraunhofer.de/en/blog/themen/batterie-update/batterie-zellen-herkunft-industrial-accelerator-act-eu.html",
+          "status": "部分可读",
+          "note": "搜索索引返回研究正文，直连失败；非独立双来源的德英版本"
+        },
+        {
+          "name": "EUR-Lex",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM:2026:100:FIN",
+          "status": "成功",
+          "note": "第17条、车辆附件III、储能原产地条款"
+        },
+        {
+          "name": "欧洲议会程序",
+          "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F0068%28COD%29",
+          "status": "成功",
+          "note": "公开索引可读，待委员会决定"
+        },
+        {
+          "name": "CATL",
+          "url": "https://www.catl.com/en/news/7101.html",
+          "status": "部分可读",
+          "note": "搜索索引返回12月9日原文，直连失败；历史补证"
+        },
         {
           "name": "Syrah新闻",
           "url": "https://www.syrahresources.com.au/news",
           "status": "成功",
-          "note": "最新12月13日"
-        },
-        {
-          "name": "Syrah Balama公告",
-          "url": "https://www.syrahresources.com.au/news/balama-welcomes-cabo-delgado-secretary-of-state",
-          "status": "成功",
-          "note": "实际访问日未披露；无认证或出货证据"
-        },
-        {
-          "name": "Merdeka",
-          "url": "https://merdekabattery.com/en/investor/announcements/information-disclosure",
-          "status": "成功",
-          "note": "最新可见12月9日融资"
+          "note": "最新可见12月13日"
         },
         {
           "name": "NOVONIX",
           "url": "https://ir.novonixgroup.com/news-events/news-releases",
           "status": "成功",
-          "note": "最新可见11月18日；无新最终认证"
+          "note": "最新可见11月18日"
+        },
+        {
+          "name": "Merdeka",
+          "url": "https://merdekabattery.com/en/investor/announcements/information-disclosure",
+          "status": "成功",
+          "note": "最新12月9日融资"
         },
         {
           "name": "ACP钴",
           "url": "https://acp.cd/economie/la-rdc-suspend-la-commercialisation-du-cobalt-des-le-30-novembre-2026/",
           "status": "成功",
-          "note": "11月24日旧报道；未获恢复决定"
+          "note": "11月24日旧通知，未取得正式恢复决定"
         },
         {
           "name": "Cochilco",
           "url": "https://www.cochilco.cl/web/la-rueda-diaria/",
           "status": "成功",
-          "note": "最新可见12月11日"
-        },
-        {
-          "name": "任丘钠电招标",
-          "url": "https://ggzyfw.beijing.gov.cn/xtgghbzbgg/20260807/5659674.html",
-          "status": "成功",
-          "note": "40MWh钠电、360MWh LFP"
-        },
-        {
-          "name": "任丘EPC结果",
-          "url": "https://ggzyfw.beijing.gov.cn/xtgghbzbjg/20260901/5692392.html",
-          "status": "成功",
-          "note": "未来并网和竣工计划"
-        },
-        {
-          "name": "CATL披露转载",
-          "url": "https://www.escn.com.cn/news/show-2344485.html",
-          "status": "成功",
-          "note": "明确署名转载；未取得官网原帖"
-        },
-        {
-          "name": "RenewEconomy户储",
-          "url": "https://reneweconomy.com.au/regulator-says-consumers-can-be-confident-as-home-battery-complaints-less-than-1-pct-of-installs/",
-          "status": "成功",
-          "note": "12月13日报道；未核验监管统计原始分母"
+          "note": "可见索引仍为12月11日；12月14日媒体报价未取得对应官方日报原件"
         },
         {
           "name": "Dashboard",
           "url": "https://shawnzuw.github.io/Global-Strategic-Intelligence/",
           "status": "失败",
-          "note": "预检直连失败"
+          "note": "发布前直连失败"
         },
         {
           "name": "Dashboard latest",
           "url": "https://shawnzuw.github.io/Global-Strategic-Intelligence/data/latest.json",
           "status": "失败",
-          "note": "预检直连失败"
+          "note": "发布前直连失败"
         },
         {
           "name": "Dashboard insights",
           "url": "https://shawnzuw.github.io/Global-Strategic-Intelligence/data/insights.json",
           "status": "失败",
-          "note": "预检直连失败"
+          "note": "发布前直连失败"
         }
       ],
-      "social": "公开搜索CATL及QuantumScape目录X账号，未取得相关可读原帖；其他账号未检查。",
-      "coverage": "未全扫136家目录；独立feed 2026-12-13T10:16:20Z，41/45成功、698条线索、13首次发现；论坛内容不作事实。",
-      "prices": "无新增同口径观察；LME 12月11日，南美FOB锂12月9日。",
-      "limitations": "本地git DNS失败，未直接运行原Python校验；等效JS断言。设备中标金额见公开镜像和媒体，未取得官方中标结果原页且LFP转述金额口径不一致，不写入报价。网站预检失败。"
+      "social": "公开搜索CATL目录X账号，未取得相关可读原帖；其他账号未检查。",
+      "coverage": "未全扫136家目录；独立feed 2026-12-14T10:58:46Z，40/45成功、706条线索、15首次发现。",
+      "prices": "无新增官方同口径报价；LME 12月11日，南美FOB锂12月9日。媒体12月14日铜报价仅线索。",
+      "limitations": "本地git DNS失败；无法直接运行Python，使用JS检查主要断言。网站预检直连失败；其他候选未深入核验。"
     }
   },
   "events": [
+    {
+      "id": "eu-fraunhofer-cell-origin-20261214",
+      "category": "贸易与政策",
+      "title": "Fraunhofer欧洲BEV样本：约58%车辆搭载欧洲生产电芯，制造地与总部国别明显分离",
+      "summary": "12月14日Fraunhofer ISI研究覆盖20个品牌、9个集团、约180万辆2025年欧洲新注册纯电车（约70%市场）。按车辆数而非电池容量，韩系电芯57%、中系37%；约58%的车辆搭载欧洲工厂电芯，工厂匹配为估算。欧委会3月4日IAA草案拟对特定公共采购及支持设置分阶段原产地要求，另有FDI审查；议会程序仍待委员会决定。",
+      "impact": "条件性研判：本地电芯、正极及BMS能力可能决定特定政策支持市场资格；现有工厂与新增投资的适用规则须分别核实。",
+      "action": "追踪议会及理事会文本、原产地认定和客户认证；分动力与储能比较当地合格产出及投资模式。",
+      "entity": "Fraunhofer ISI；European Commission",
+      "country": "欧洲/欧盟",
+      "published_at": "2026-12-14",
+      "event_date": null,
+      "priority": "P1",
+      "evidence_level": "研究报告与官方提案",
+      "source_name": "Fraunhofer ISI",
+      "source_url": "https://www.isi.fraunhofer.de/en/blog/themen/batterie-update/batterie-zellen-herkunft-industrial-accelerator-act-eu.html",
+      "verified_at": "2026-12-15T08:42:51+08:00",
+      "lat": null,
+      "lon": null,
+      "metrics": [
+        {
+          "label": "2025年研究覆盖新注册BEV",
+          "value": "约180",
+          "unit": "万辆"
+        },
+        {
+          "label": "样本中韩系电芯供应商车辆占比",
+          "value": "57",
+          "unit": "%"
+        },
+        {
+          "label": "样本中中系电芯供应商车辆占比",
+          "value": "37",
+          "unit": "%"
+        },
+        {
+          "label": "估算搭载欧洲生产电芯车辆占比",
+          "value": "约58",
+          "unit": "%"
+        }
+      ]
+    },
     {
       "verified_at": "2026-12-14T08:36:22+08:00",
       "lat": null,
@@ -5290,6 +5325,42 @@
       "note": "预检直连失败",
       "category": "研究核验",
       "last_checked": "2026-12-14T08:36:22+08:00"
+    },
+    {
+      "id": "fraunhofer-eu-cell-origin-20261214",
+      "name": "Planned EU Industrial Accelerator Act: Who will supply the cells for Europe's electric cars in future?",
+      "url": "https://www.isi.fraunhofer.de/en/blog/themen/batterie-update/batterie-zellen-herkunft-industrial-accelerator-act-eu.html",
+      "category": "贸易与政策",
+      "status": "verified",
+      "last_checked": "2026-12-15T08:42:51+08:00",
+      "note": "科研机构研究原文（公开搜索索引正文可读，直连失败）"
+    },
+    {
+      "id": "eu-iaa-com2026-100",
+      "name": "COM(2026)100 final：Industrial Accelerator Act提案及附件",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM:2026:100:FIN",
+      "category": "贸易与政策",
+      "status": "verified",
+      "last_checked": "2026-12-15T08:42:51+08:00",
+      "note": "欧盟立法提案原文（非已生效法律）"
+    },
+    {
+      "id": "eu-iaa-oeil-2026-0068",
+      "name": "2026/0068(COD) Legislative Observatory",
+      "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F0068%28COD%29",
+      "category": "贸易与政策",
+      "status": "verified",
+      "last_checked": "2026-12-15T08:42:51+08:00",
+      "note": "官方立法程序动态页面"
+    },
+    {
+      "id": "catl-idn-inauguration-20261209",
+      "name": "CATL and Partners Celebrate Inauguration of Indonesia Battery Plant",
+      "url": "https://www.catl.com/en/news/7101.html",
+      "category": "竞争与合作",
+      "status": "verified",
+      "last_checked": "2026-12-15T08:42:51+08:00",
+      "note": "企业原始公告（公开搜索索引正文可读，直连失败）"
     }
   ],
   "price_history": [
