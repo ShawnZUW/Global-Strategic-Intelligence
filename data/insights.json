@@ -1,13 +1,13 @@
 {
   "meta": {
-    "as_of": "2026-12-15",
+    "as_of": "2026-12-16",
     "title": "CATL产业链决策洞察",
     "scope": "公开产业投资视角；把事实、工程阶段和经营研判分别标识",
     "method": "企业/政府原文与独立研究交叉检查；时间轴保留发生日、披露日、未来目标的区别；不编造内部采购、船货或投资敞口",
     "insight_count": 29,
-    "source_count": 154,
-    "review_notes": "12月14日Fraunhofer欧洲BEV电芯来源研究，交叉核验IAA草案及立法阶段，区别产品原产地和外资审查，动力与储能分开。补证12月9日CATL印尼电池及材料设施阶段，非新增事件；钴镍及海外负极不升级。未取得新同口径官方行情原件，价格日期不变。",
-    "generated_at": "2026-12-15T08:42:51+08:00",
+    "source_count": 156,
+    "review_notes": "新增12月14/15日七条同口径价格观察。刚果海关扣留媒体报道未取得原件，未入结论；232调查已有记录。Vianode 12月8日战略项目认定为历史补证，本轮未写入卡片。",
+    "generated_at": "2026-12-16T08:51:24+08:00",
     "editorial_note": "重点议题连接事实、时间线、材料节点、经营问题及判断更新条件；条件为研究规则，不表示已触发自动预警或掌握内部敞口。",
     "decision_checkpoint_count": 65
   },
@@ -1537,6 +1537,24 @@
       "type": "企业原始公告（公开搜索索引正文可读，直连失败）",
       "url": "https://www.catl.com/en/news/7101.html",
       "verified_at": "2026-12-15"
+    },
+    {
+      "id": "cochilco-daily-20261214",
+      "title": "Cochilco La Rueda 2026-12-14",
+      "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17195/rueda-14-12-2026.pdf",
+      "publisher": "Cochilco",
+      "published_at": "2026-12-14",
+      "type": "官方原文",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "cochilco-daily-20261215",
+      "title": "Cochilco La Rueda 2026-12-15",
+      "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17201/rueda-15-12-2026.pdf",
+      "publisher": "Cochilco",
+      "published_at": "2026-12-15",
+      "type": "官方原文",
+      "verified_at": "2026-12-16"
     }
   ],
   "insights": [
@@ -6626,8 +6644,8 @@
       "id": "copper-price-foil-conversion-working-capital",
       "title": "铜铝镍回落：金属基价、加工费与库存周期不能混为实际成本",
       "thesis": "研判：12月11日LME铜12007、铝2975、镍15025美元/吨，较10日分别下降2.14%、3.41%、1.41%；铜开盘库存332850吨，增加1775吨。单日下跌不足以升级实际材料降本判断，仍需看加工费、规格和合同窗口。",
-      "why_now": "12月11日Cochilco日度原表新增3个金属报价；南美FOB碳酸锂重复12月9日观察，不重复计价。",
-      "as_of": "2026-12-12",
+      "why_now": "12月11日Cochilco日度原表新增3个金属报价；南美FOB碳酸锂重复12月9日观察，不重复计价。 15日铝参考价较14日下降9.80%，不能直接视为箔材成本下降。",
+      "as_of": "2026-12-16",
       "categories": [
         "原材料",
         "供需平衡"
@@ -6777,6 +6795,13 @@
             "cochilco-daily-20261211",
             "cochilco-daily-20261210"
           ]
+        },
+        {
+          "text": "12月14/15日LME铜11696/11510.5、铝3071/2770、镍14940/14830美元每吨。15日南美FOB最低99.5%碳酸锂15.25美元每公斤，与9日相同。14日文件仍引用9日锂价。",
+          "source_ids": [
+            "cochilco-daily-20261214",
+            "cochilco-daily-20261215"
+          ]
         }
       ],
       "timeline": [
@@ -6916,6 +6941,15 @@
           "source_ids": [
             "cochilco-daily-20261211",
             "cochilco-daily-20261210"
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "event": "新金属参考价及锂价观察",
+          "stage": "官方行情，非采购成交",
+          "source_ids": [
+            "cochilco-daily-20261214",
+            "cochilco-daily-20261215"
           ]
         }
       ],
@@ -7058,7 +7092,9 @@
         "cochilco-daily-20261208",
         "cochilco-daily-20261209",
         "cochilco-daily-20261210",
-        "cochilco-daily-20261211"
+        "cochilco-daily-20261211",
+        "cochilco-daily-20261214",
+        "cochilco-daily-20261215"
       ],
       "claimconfidence": {
         "facts": "高：政府公开价格汇编与上市公司原始年报；价格保留真实观察日",

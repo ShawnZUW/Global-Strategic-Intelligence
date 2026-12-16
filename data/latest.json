@@ -1,91 +1,55 @@
 {
   "meta": {
-    "as_of": "2026-12-15",
-    "generated_at": "2026-12-15T08:42:51+08:00",
+    "as_of": "2026-12-16",
+    "generated_at": "2026-12-16T08:51:24+08:00",
     "scope": "面向宁德时代产业投资视角的公开产业观察样本；不代表宁德时代内部口径、实际投资清单或已知业务敞口。",
     "mode": "原始证据核验与产业链因果研究",
-    "update_note": "12月14日Fraunhofer欧洲BEV电芯来源研究，交叉核验IAA草案及立法阶段，区别产品原产地和外资审查，动力与储能分开。补证12月9日CATL印尼电池及材料设施阶段，非新增事件；钴镍及海外负极不升级。未取得新同口径官方行情原件，价格日期不变。",
+    "update_note": "新增12月14/15日七条同口径价格观察。刚果海关扣留媒体报道未取得原件，未入结论；232调查已有记录。Vianode 12月8日战略项目认定为历史补证，本轮未写入卡片。",
     "research_audit": {
-      "window": "北京时间12月14日08:42至12月15日08:42；研究feed发布日期12月14日17:00，CATL为历史补证。",
-      "focus": "欧盟IAA、印尼分项建设、钴镍、海外负极、价格",
+      "window": "12月15日08:51至16日08:51北京时间",
+      "focus": "价格、钴、海外负极、印尼",
       "checked_sources": [
         {
-          "name": "Fraunhofer ISI",
-          "url": "https://www.isi.fraunhofer.de/en/blog/themen/batterie-update/batterie-zellen-herkunft-industrial-accelerator-act-eu.html",
-          "status": "部分可读",
-          "note": "搜索索引返回研究正文，直连失败；非独立双来源的德英版本"
-        },
-        {
-          "name": "EUR-Lex",
-          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM:2026:100:FIN",
+          "name": "Cochilco",
+          "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17201/rueda-15-12-2026.pdf",
           "status": "成功",
-          "note": "第17条、车辆附件III、储能原产地条款"
+          "note": "14及15日PDF可读"
         },
         {
-          "name": "欧洲议会程序",
-          "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F0068%28COD%29",
+          "name": "挪威政府",
+          "url": "https://www.regjeringen.no/en/whats-new/two-norwegian-projects-granted-strategic-status/id3196278/",
           "status": "成功",
-          "note": "公开索引可读，待委员会决定"
+          "note": "12月8日历史披露"
         },
         {
-          "name": "CATL",
-          "url": "https://www.catl.com/en/news/7101.html",
-          "status": "部分可读",
-          "note": "搜索索引返回12月9日原文，直连失败；历史补证"
-        },
-        {
-          "name": "Syrah新闻",
+          "name": "Syrah",
           "url": "https://www.syrahresources.com.au/news",
           "status": "成功",
-          "note": "最新可见12月13日"
+          "note": "最新12月13日"
         },
         {
           "name": "NOVONIX",
           "url": "https://ir.novonixgroup.com/news-events/news-releases",
           "status": "成功",
-          "note": "最新可见11月18日"
+          "note": "最新11月18日"
         },
         {
           "name": "Merdeka",
           "url": "https://merdekabattery.com/en/investor/announcements/information-disclosure",
           "status": "成功",
-          "note": "最新12月9日融资"
+          "note": "最新12月9日"
         },
         {
-          "name": "ACP钴",
-          "url": "https://acp.cd/economie/la-rdc-suspend-la-commercialisation-du-cobalt-des-le-30-novembre-2026/",
-          "status": "成功",
-          "note": "11月24日旧通知，未取得正式恢复决定"
-        },
-        {
-          "name": "Cochilco",
-          "url": "https://www.cochilco.cl/web/la-rueda-diaria/",
-          "status": "成功",
-          "note": "可见索引仍为12月11日；12月14日媒体报价未取得对应官方日报原件"
-        },
-        {
-          "name": "Dashboard",
-          "url": "https://shawnzuw.github.io/Global-Strategic-Intelligence/",
-          "status": "失败",
-          "note": "发布前直连失败"
-        },
-        {
-          "name": "Dashboard latest",
-          "url": "https://shawnzuw.github.io/Global-Strategic-Intelligence/data/latest.json",
-          "status": "失败",
-          "note": "发布前直连失败"
-        },
-        {
-          "name": "Dashboard insights",
-          "url": "https://shawnzuw.github.io/Global-Strategic-Intelligence/data/insights.json",
-          "status": "失败",
-          "note": "发布前直连失败"
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/africa/congo-restricts-exports-45-copper-cobalt-firms-over-fuel-use-2026-12-15/",
+          "status": "部分可读",
+          "note": "未取得海关原件"
         }
       ],
-      "social": "公开搜索CATL目录X账号，未取得相关可读原帖；其他账号未检查。",
-      "coverage": "未全扫136家目录；独立feed 2026-12-14T10:58:46Z，40/45成功、706条线索、15首次发现。",
-      "prices": "无新增官方同口径报价；LME 12月11日，南美FOB锂12月9日。媒体12月14日铜报价仅线索。",
-      "limitations": "本地git DNS失败；无法直接运行Python，使用JS检查主要断言。网站预检直连失败；其他候选未深入核验。"
+      "social": "公开搜索未取得可读X原帖",
+      "coverage": "未全扫目录；feed 40/45成功，729条线索，44首次发现",
+      "prices": "7个新观察，14日锂价未重复计点",
+      "limitations": "Pages及JSON预检失败；JS断言，未运行Python"
     }
   },
   "events": [
@@ -3127,18 +3091,18 @@
   "prices": [
     {
       "material": "铜 · LME现货",
-      "value": 12007,
+      "value": 11510.5,
       "unit": "美元/吨",
-      "date": "2026-12-11",
-      "change_pct": -2.14,
-      "comparison_basis": "2026-12-11与2026-12-10同口径实际观察值重算；LME现金参考价，非盘中报价",
-      "source_name": "Cochilco La Rueda 2026-12-11",
-      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17169/rueda-11-12-2026.pdf",
-      "source_id": "cochilco-daily-20261211",
-      "source_doc_date": "2026-12-11",
-      "comparison_date": "2026-12-10",
+      "date": "2026-12-15",
+      "change_pct": -1.59,
+      "comparison_basis": "2026-12-15与2026-12-14同口径实际观察值重算；LME现金参考价",
+      "source_name": "Cochilco La Rueda 2026-12-15",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17201/rueda-15-12-2026.pdf",
+      "source_id": "cochilco-daily-20261215",
+      "source_doc_date": "2026-12-15",
+      "comparison_date": "2026-12-14",
       "series_id": "copper-lme-cash",
-      "verified_at": "2026-12-12T08:10:38+08:00",
+      "verified_at": "2026-12-16T08:51:24+08:00",
       "market_basis": "LME现货金属铜；Cochilco公开汇编，非盘中行情。",
       "cost_transmission": "铜金属基价 → 铜箔基价；实际采购还叠加加工费、规格及定价窗口。材料厂营运资金和库存敞口可能与金属价格同向变化。",
       "related_insight_id": "copper-price-foil-conversion-working-capital",
@@ -3150,18 +3114,18 @@
     },
     {
       "material": "铝 · LME现货",
-      "value": 2975,
+      "value": 2770,
       "unit": "美元/吨",
-      "date": "2026-12-11",
-      "change_pct": -3.41,
-      "comparison_basis": "2026-12-11与2026-12-10同口径实际观察值重算；LME现金参考价，非盘中报价",
-      "source_name": "Cochilco La Rueda 2026-12-11",
-      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17169/rueda-11-12-2026.pdf",
-      "source_id": "cochilco-daily-20261211",
-      "source_doc_date": "2026-12-11",
-      "comparison_date": "2026-12-10",
+      "date": "2026-12-15",
+      "change_pct": -9.8,
+      "comparison_basis": "2026-12-15与2026-12-14同口径实际观察值重算；LME现金参考价",
+      "source_name": "Cochilco La Rueda 2026-12-15",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17201/rueda-15-12-2026.pdf",
+      "source_id": "cochilco-daily-20261215",
+      "source_doc_date": "2026-12-15",
+      "comparison_date": "2026-12-14",
       "series_id": "aluminium-lme-cash",
-      "verified_at": "2026-12-12T08:10:38+08:00",
+      "verified_at": "2026-12-16T08:51:24+08:00",
       "market_basis": "LME现货金属铝；不能直接当作电池铝箔或结构件报价。",
       "cost_transmission": "铝金属基价 → 适用集流体、壳体与结构件成本；电池级质量、表面处理、加工费与采购周期决定实际传导。",
       "chain_route": "lfp",
@@ -3174,18 +3138,18 @@
     },
     {
       "material": "镍 · LME现货",
-      "value": 15025,
+      "value": 14830,
       "unit": "美元/吨",
-      "date": "2026-12-11",
-      "change_pct": -1.41,
-      "comparison_basis": "2026-12-11与2026-12-10同口径实际观察值重算；LME现金参考价，非盘中报价",
-      "source_name": "Cochilco La Rueda 2026-12-11",
-      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17169/rueda-11-12-2026.pdf",
-      "source_id": "cochilco-daily-20261211",
-      "source_doc_date": "2026-12-11",
-      "comparison_date": "2026-12-10",
+      "date": "2026-12-15",
+      "change_pct": -0.74,
+      "comparison_basis": "2026-12-15与2026-12-14同口径实际观察值重算；LME现金参考价",
+      "source_name": "Cochilco La Rueda 2026-12-15",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17201/rueda-15-12-2026.pdf",
+      "source_id": "cochilco-daily-20261215",
+      "source_doc_date": "2026-12-15",
+      "comparison_date": "2026-12-14",
       "series_id": "nickel-lme-cash",
-      "verified_at": "2026-12-12T08:10:38+08:00",
+      "verified_at": "2026-12-16T08:51:24+08:00",
       "market_basis": "LME现货金属镍；与MHP、镍铁或电池级硫酸镍规格不同。",
       "cost_transmission": "镍市场变化需经中间品计价、杂质控制和硫酸盐转化传到三元前驱体；不能把金属镍报价直接作为NMC原料采购价。",
       "related_insight_id": "eu-indonesia-three-chains",
@@ -3200,16 +3164,16 @@
       "material": "碳酸锂 ≥99.5% · FOB南美",
       "value": 15.25,
       "unit": "美元/公斤",
-      "date": "2026-12-09",
-      "change_pct": 2.01,
-      "comparison_basis": "2026-12-09与2026-12-01同口径实际观察值重算；非日涨跌，南美FOB最低99.5%碳酸锂",
-      "source_name": "Cochilco La Rueda 2026-12-09",
-      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17157/rueda-09-12-2026.pdf",
-      "source_id": "cochilco-daily-20261209",
-      "source_doc_date": "2026-12-09",
-      "comparison_date": "2026-12-01",
+      "date": "2026-12-15",
+      "change_pct": 0,
+      "comparison_basis": "2026-12-15与2026-12-09同口径实际观察值重算；南美FOB最低99.5%碳酸锂，非日涨跌",
+      "source_name": "Cochilco La Rueda 2026-12-15",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17201/rueda-15-12-2026.pdf",
+      "source_id": "cochilco-daily-20261215",
+      "source_doc_date": "2026-12-15",
+      "comparison_date": "2026-12-09",
       "series_id": "lithium-carbonate-fob-south-america",
-      "verified_at": "2026-12-11T08:07:11+08:00",
+      "verified_at": "2026-12-16T08:51:24+08:00",
       "market_basis": "碳酸锂最低纯度99.5%，南美FOB；与中国现货、到厂价格及氢氧化锂分别观察。",
       "cost_transmission": "锂盐价格影响正极锂源成本，但合格品产出、包销权、运费、品质和库存周期共同决定可采购成本；不同地区价格不直接拼接。",
       "related_insight_id": "lithium-effective-supply-and-offtake",
@@ -5361,6 +5325,24 @@
       "status": "verified",
       "last_checked": "2026-12-15T08:42:51+08:00",
       "note": "企业原始公告（公开搜索索引正文可读，直连失败）"
+    },
+    {
+      "id": "cochilco-daily-20261214",
+      "name": "Cochilco La Rueda 2026-12-14",
+      "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17195/rueda-14-12-2026.pdf",
+      "category": "原材料",
+      "status": "verified",
+      "last_checked": "2026-12-16T08:51:24+08:00",
+      "note": "官方原件"
+    },
+    {
+      "id": "cochilco-daily-20261215",
+      "name": "Cochilco La Rueda 2026-12-15",
+      "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17201/rueda-15-12-2026.pdf",
+      "category": "原材料",
+      "status": "verified",
+      "last_checked": "2026-12-16T08:51:24+08:00",
+      "note": "官方原件"
     }
   ],
   "price_history": [
@@ -6377,6 +6359,172 @@
         "ncm_salts",
         "hpal",
         "pcam"
+      ]
+    },
+    {
+      "material": "铜 · LME现货",
+      "value": 11696,
+      "unit": "美元/吨",
+      "date": "2026-12-14",
+      "change_pct": -2.59,
+      "comparison_basis": "2026-12-14与2026-12-11同口径实际观察值重算；LME现金参考价",
+      "source_name": "Cochilco La Rueda 2026-12-14",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17195/rueda-14-12-2026.pdf",
+      "source_id": "cochilco-daily-20261214",
+      "source_doc_date": "2026-12-14",
+      "comparison_date": "2026-12-11",
+      "series_id": "copper-lme-cash",
+      "verified_at": "2026-12-16T08:51:24+08:00",
+      "market_basis": "LME现货金属铜；Cochilco公开汇编，非盘中行情。",
+      "cost_transmission": "铜金属基价 → 铜箔基价；实际采购还叠加加工费、规格及定价窗口。材料厂营运资金和库存敞口可能与金属价格同向变化。",
+      "related_insight_id": "copper-price-foil-conversion-working-capital",
+      "chain_route": "lfp",
+      "chain_node_ids": [
+        "collectors",
+        "cu_al_feed"
+      ]
+    },
+    {
+      "material": "铜 · LME现货",
+      "value": 11510.5,
+      "unit": "美元/吨",
+      "date": "2026-12-15",
+      "change_pct": -1.59,
+      "comparison_basis": "2026-12-15与2026-12-14同口径实际观察值重算；LME现金参考价",
+      "source_name": "Cochilco La Rueda 2026-12-15",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17201/rueda-15-12-2026.pdf",
+      "source_id": "cochilco-daily-20261215",
+      "source_doc_date": "2026-12-15",
+      "comparison_date": "2026-12-14",
+      "series_id": "copper-lme-cash",
+      "verified_at": "2026-12-16T08:51:24+08:00",
+      "market_basis": "LME现货金属铜；Cochilco公开汇编，非盘中行情。",
+      "cost_transmission": "铜金属基价 → 铜箔基价；实际采购还叠加加工费、规格及定价窗口。材料厂营运资金和库存敞口可能与金属价格同向变化。",
+      "related_insight_id": "copper-price-foil-conversion-working-capital",
+      "chain_route": "lfp",
+      "chain_node_ids": [
+        "collectors",
+        "cu_al_feed"
+      ]
+    },
+    {
+      "material": "铝 · LME现货",
+      "value": 3071,
+      "unit": "美元/吨",
+      "date": "2026-12-14",
+      "change_pct": 3.23,
+      "comparison_basis": "2026-12-14与2026-12-11同口径实际观察值重算；LME现金参考价",
+      "source_name": "Cochilco La Rueda 2026-12-14",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17195/rueda-14-12-2026.pdf",
+      "source_id": "cochilco-daily-20261214",
+      "source_doc_date": "2026-12-14",
+      "comparison_date": "2026-12-11",
+      "series_id": "aluminium-lme-cash",
+      "verified_at": "2026-12-16T08:51:24+08:00",
+      "market_basis": "LME现货金属铝；不能直接当作电池铝箔或结构件报价。",
+      "cost_transmission": "铝金属基价 → 适用集流体、壳体与结构件成本；电池级质量、表面处理、加工费与采购周期决定实际传导。",
+      "chain_route": "lfp",
+      "chain_node_ids": [
+        "collectors",
+        "cu_al_feed",
+        "ev_pack"
+      ],
+      "related_insight_id": "copper-price-foil-conversion-working-capital"
+    },
+    {
+      "material": "铝 · LME现货",
+      "value": 2770,
+      "unit": "美元/吨",
+      "date": "2026-12-15",
+      "change_pct": -9.8,
+      "comparison_basis": "2026-12-15与2026-12-14同口径实际观察值重算；LME现金参考价",
+      "source_name": "Cochilco La Rueda 2026-12-15",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17201/rueda-15-12-2026.pdf",
+      "source_id": "cochilco-daily-20261215",
+      "source_doc_date": "2026-12-15",
+      "comparison_date": "2026-12-14",
+      "series_id": "aluminium-lme-cash",
+      "verified_at": "2026-12-16T08:51:24+08:00",
+      "market_basis": "LME现货金属铝；不能直接当作电池铝箔或结构件报价。",
+      "cost_transmission": "铝金属基价 → 适用集流体、壳体与结构件成本；电池级质量、表面处理、加工费与采购周期决定实际传导。",
+      "chain_route": "lfp",
+      "chain_node_ids": [
+        "collectors",
+        "cu_al_feed",
+        "ev_pack"
+      ],
+      "related_insight_id": "copper-price-foil-conversion-working-capital"
+    },
+    {
+      "material": "镍 · LME现货",
+      "value": 14940,
+      "unit": "美元/吨",
+      "date": "2026-12-14",
+      "change_pct": -0.57,
+      "comparison_basis": "2026-12-14与2026-12-11同口径实际观察值重算；LME现金参考价",
+      "source_name": "Cochilco La Rueda 2026-12-14",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17195/rueda-14-12-2026.pdf",
+      "source_id": "cochilco-daily-20261214",
+      "source_doc_date": "2026-12-14",
+      "comparison_date": "2026-12-11",
+      "series_id": "nickel-lme-cash",
+      "verified_at": "2026-12-16T08:51:24+08:00",
+      "market_basis": "LME现货金属镍；与MHP、镍铁或电池级硫酸镍规格不同。",
+      "cost_transmission": "镍市场变化需经中间品计价、杂质控制和硫酸盐转化传到三元前驱体；不能把金属镍报价直接作为NMC原料采购价。",
+      "related_insight_id": "eu-indonesia-three-chains",
+      "chain_route": "nmc",
+      "chain_node_ids": [
+        "ncm_salts",
+        "hpal",
+        "pcam"
+      ]
+    },
+    {
+      "material": "镍 · LME现货",
+      "value": 14830,
+      "unit": "美元/吨",
+      "date": "2026-12-15",
+      "change_pct": -0.74,
+      "comparison_basis": "2026-12-15与2026-12-14同口径实际观察值重算；LME现金参考价",
+      "source_name": "Cochilco La Rueda 2026-12-15",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17201/rueda-15-12-2026.pdf",
+      "source_id": "cochilco-daily-20261215",
+      "source_doc_date": "2026-12-15",
+      "comparison_date": "2026-12-14",
+      "series_id": "nickel-lme-cash",
+      "verified_at": "2026-12-16T08:51:24+08:00",
+      "market_basis": "LME现货金属镍；与MHP、镍铁或电池级硫酸镍规格不同。",
+      "cost_transmission": "镍市场变化需经中间品计价、杂质控制和硫酸盐转化传到三元前驱体；不能把金属镍报价直接作为NMC原料采购价。",
+      "related_insight_id": "eu-indonesia-three-chains",
+      "chain_route": "nmc",
+      "chain_node_ids": [
+        "ncm_salts",
+        "hpal",
+        "pcam"
+      ]
+    },
+    {
+      "material": "碳酸锂 ≥99.5% · FOB南美",
+      "value": 15.25,
+      "unit": "美元/公斤",
+      "date": "2026-12-15",
+      "change_pct": 0,
+      "comparison_basis": "2026-12-15与2026-12-09同口径实际观察值重算；南美FOB最低99.5%碳酸锂，非日涨跌",
+      "source_name": "Cochilco La Rueda 2026-12-15",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17201/rueda-15-12-2026.pdf",
+      "source_id": "cochilco-daily-20261215",
+      "source_doc_date": "2026-12-15",
+      "comparison_date": "2026-12-09",
+      "series_id": "lithium-carbonate-fob-south-america",
+      "verified_at": "2026-12-16T08:51:24+08:00",
+      "market_basis": "碳酸锂最低纯度99.5%，南美FOB；与中国现货、到厂价格及氢氧化锂分别观察。",
+      "cost_transmission": "锂盐价格影响正极锂源成本，但合格品产出、包销权、运费、品质和库存周期共同决定可采购成本；不同地区价格不直接拼接。",
+      "related_insight_id": "lithium-effective-supply-and-offtake",
+      "chain_route": "lfp",
+      "chain_node_ids": [
+        "li_carbonate",
+        "hard_li_process",
+        "lfp"
       ]
     }
   ]
