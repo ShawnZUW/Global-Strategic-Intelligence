@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-16T10:17:04Z",
+  "updated_at": "2026-12-17T03:30:36Z",
   "retention_days": 30,
   "days": [
+    {
+      "date": "2026-12-17",
+      "path": "data/feed-history/2026-12-17.json",
+      "generated_at": "2026-12-17T03:30:36Z",
+      "item_count": 750,
+      "collection_status": "partial"
+    },
     {
       "date": "2026-12-16",
       "path": "data/feed-history/2026-12-16.json",
