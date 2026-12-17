@@ -1,15 +1,15 @@
 {
   "meta": {
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-17",
     "title": "CATL产业链决策洞察",
     "scope": "公开产业投资视角；把事实、工程阶段和经营研判分别标识",
     "method": "企业/政府原文与独立研究交叉检查；时间轴保留发生日、披露日、未来目标的区别；不编造内部采购、船货或投资敞口",
-    "insight_count": 29,
-    "source_count": 156,
-    "review_notes": "新增12月14/15日七条同口径价格观察。刚果海关扣留媒体报道未取得原件，未入结论；232调查已有记录。Vianode 12月8日战略项目认定为历史补证，本轮未写入卡片。",
-    "generated_at": "2026-12-16T08:51:24+08:00",
+    "insight_count": 30,
+    "source_count": 161,
+    "review_notes": "12月16日美国电池232正式征询刊登、截止2027-01-06，更新原事件而非重复新增；回溯12月10日Qair披露约800MWh CATL波兰供应合同，新增1项研究和1条历史事实；12月16日新增3个金属观察，锂仍12月15日。刚果海关原件未取得，不升级判断。",
+    "generated_at": "2026-12-17T08:03:51+08:00",
     "editorial_note": "重点议题连接事实、时间线、材料节点、经营问题及判断更新条件；条件为研究规则，不表示已触发自动预警或掌握内部敞口。",
-    "decision_checkpoint_count": 65
+    "decision_checkpoint_count": 66
   },
   "sources": [
     {
@@ -1555,9 +1555,233 @@
       "published_at": "2026-12-15",
       "type": "官方原文",
       "verified_at": "2026-12-16"
+    },
+    {
+      "id": "us-bis-battery-232-final-notice-20261216",
+      "title": "BIS电池及衍生品232调查正式刊登征询通知（91 FR 82999）",
+      "url": "https://www.federalregister.gov/d/2026-25552",
+      "publisher": "美国商务部BIS / Federal Register",
+      "published_at": "2026-12-16",
+      "type": "官方原文",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "qair-poland-catl-supply-20261210",
+      "title": "Qair与CATL签署波兰200MW/800MWh储能供应合同",
+      "url": "https://www.qair.energy/qair-signs-for-200-mw-800-mwh-of-battery-storage-in-poland-and-scales-its-european-storage-portfolio/",
+      "publisher": "Qair",
+      "published_at": "2026-12-10",
+      "type": "企业披露",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "qair-poland-capacity-20250128",
+      "title": "Qair波兰两项储能项目获得容量合同",
+      "url": "https://www.qair.energy/battery-storage-qair-establishes-its-position-in-the-european-storage-market-with-first-two-secured-projects-in-poland/",
+      "publisher": "Qair",
+      "published_at": "2025-01-28",
+      "type": "企业披露",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "ure-poland-2029-capacity-auction-results",
+      "title": "波兰URE公布2029交付年度主容量拍卖最终结果",
+      "url": "https://www.ure.gov.pl/en/communication/news/413,dok.html",
+      "publisher": "波兰能源监管局URE",
+      "published_at": null,
+      "type": "官方原文",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "cochilco-daily-20261216",
+      "title": "Cochilco La Rueda 2026-12-16",
+      "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17211/rueda-16-12-2026.pdf",
+      "publisher": "Cochilco",
+      "published_at": "2026-12-16",
+      "type": "官方原文",
+      "verified_at": "2026-12-17"
     }
   ],
   "insights": [
+    {
+      "id": "poland-qair-catl-capacity-contract-delivery",
+      "title": "波兰储能：容量合同向CATL系统供应合同转化，项目投资不等于设备收入",
+      "thesis": "Qair于12月10日披露CATL两项约800MWh供应合同，显示此前获得容量市场收入支持的项目已推进至明确设备供应安排。长期容量收入支持可能改善项目可融资性，但不能认定全部合同已履约或项目利润已实现。",
+      "why_now": "12月16日专业媒体被独立feed首次发现，回溯2026年12月10日及2025年1月28日企业披露和URE拍卖结果；新收录是历史补证，不是12月16日新签约。",
+      "timeline": [
+        {
+          "date": "2024-12-12",
+          "event": "PSE举行2029交付年度主容量拍卖；URE公布最终结果，波兰实体清算价264.90 PLN/kW/年",
+          "stage": "市场机制基线",
+          "source_ids": [
+            "ure-poland-2029-capacity-auction-results"
+          ]
+        },
+        {
+          "date": "2025-01-28",
+          "event": "Qair披露已获得Kowala和Radkowice两个100MW/400MWh项目的容量合同，最长17年",
+          "stage": "收入框架获授（企业披露）",
+          "source_ids": [
+            "qair-poland-capacity-20250128"
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "event": "Qair披露与CATL签署两个项目电池供应合同",
+          "stage": "签署披露，尚未确认交付验收",
+          "source_ids": [
+            "qair-poland-catl-supply-20261210"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "text": "Qair披露两项目合计约200MW/800MWh，约4小时；总投资超过1.2亿欧元，包含建设及电网连接，非CATL设备合同金额。",
+          "source_ids": [
+            "qair-poland-catl-supply-20261210"
+          ]
+        },
+        {
+          "text": "Qair两项目的容量合同最长17年、收入按通胀指数调整；2025年已披露容量拍卖获授，2026年新增供应合同阶段。",
+          "source_ids": [
+            "qair-poland-catl-supply-20261210",
+            "qair-poland-capacity-20250128"
+          ]
+        },
+        {
+          "text": "URE确认2024-12-12拍卖及波兰实体清算价264.90 PLN/kW/年；这是市场基准，不是Qair两个项目已核实的计费容量或项目实际收入。",
+          "source_ids": [
+            "ure-poland-2029-capacity-auction-results"
+          ]
+        }
+      ],
+      "effect_chain": [
+        {
+          "step": "收入机制",
+          "text": "容量市场按可用功率及履约义务提供收入，区别于电量套利收入，可能提高融资可预测性。",
+          "kind": "机制研判",
+          "source_ids": [
+            "ure-poland-2029-capacity-auction-results",
+            "qair-poland-catl-supply-20261210"
+          ]
+        },
+        {
+          "step": "设备采购",
+          "text": "项目从2025年获授容量合同推进至2026年披露CATL供应合同，订单阶段的证据增强。",
+          "kind": "事实",
+          "source_ids": [
+            "qair-poland-capacity-20250128",
+            "qair-poland-catl-supply-20261210"
+          ]
+        },
+        {
+          "step": "商业兑现",
+          "text": "若融资、建设与验收按期兑现，可能形成设备及服务收入；实际付款、可用率保证和长期质保影响经营质量。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "qair-poland-catl-supply-20261210",
+            "ure-poland-2029-capacity-auction-results"
+          ]
+        }
+      ],
+      "catl_relevance": [
+        {
+          "dimension": "市场",
+          "point": "按已有收入机制、签约项目、实际交付分别管理欧洲储能管道，避免将全部开发储备视作订单。"
+        },
+        {
+          "dimension": "资本",
+          "point": "比较容量市场、套利和长期服务收入的风险分担；核实设备合同与项目资产融资边界。"
+        },
+        {
+          "dimension": "技术",
+          "point": "按4小时任务的可用能量、衰减、可用率及质保评价系统价值，具体化学体系需实际型号确认。"
+        }
+      ],
+      "counterpoint": "Qair为合同方原始披露；URE仅独立支持容量市场机制与整体拍卖结果，不独立证实具体CATL合同条款。未取得合同全文、付款、化学体系、设备供应金额、实际并网及收入数据；不得推算CATL收入、利润、原材料吨数或实际持股。",
+      "watch_signals": [
+        {
+          "indicator": "项目融资、开工、系统到货及并网验收",
+          "interpretation": "区分签署与实际交付，观察收入框架能否转化为运营资产。",
+          "observation_source": "Qair项目公告及相关并网、许可或融资原文",
+          "frequency": "按重大披露及季度复核",
+          "decision_use": "调整订单兑现概率和系统服务研究",
+          "source_ids": [
+            "qair-poland-catl-supply-20261210",
+            "qair-poland-capacity-20250128"
+          ]
+        },
+        {
+          "indicator": "容量合同履约、计费容量、可用率及价格责任",
+          "interpretation": "合同名义功率不等于计费容量，项目收入和设备收入须分开。",
+          "observation_source": "URE容量市场文件、Qair项目披露；实际合同需授权取得",
+          "frequency": "按拍卖及项目运营披露",
+          "decision_use": "比较项目融资与系统质保风险",
+          "source_ids": [
+            "ure-poland-2029-capacity-auction-results",
+            "qair-poland-catl-supply-20261210"
+          ]
+        }
+      ],
+      "management_question": "如何将长期收入支持的项目储备筛选成可交付、可回款且符合系统质保约束的订单，并区分项目投资回报和设备供应回报？",
+      "source_ids": [
+        "qair-poland-catl-supply-20261210",
+        "qair-poland-capacity-20250128",
+        "ure-poland-2029-capacity-auction-results"
+      ],
+      "claimconfidence": {
+        "facts": "企业直接披露及独立监管市场机制原文；未取得双方合同全文，URE不独立核验具体订单。",
+        "analysis": "条件性推论，不估算CATL利润或化学材料用量。"
+      },
+      "categories": [
+        "竞争与合作",
+        "供需平衡",
+        "贸易与政策"
+      ],
+      "tags": [
+        "波兰",
+        "容量市场",
+        "储能",
+        "Qair",
+        "CATL"
+      ],
+      "chain_routes": [
+        "ess"
+      ],
+      "chain_node_ids": [
+        "ess_dc",
+        "ess_ac",
+        "grid_users"
+      ],
+      "related_event_ids": [
+        "qair-catl-poland-bess-capacity-contract-20261210"
+      ],
+      "as_of": "2026-12-17",
+      "material_exposure": [
+        {
+          "material": "储能电芯、DC舱、AC系统",
+          "mechanism": "实际交付若实现，将形成系统层级需求；采用LFP或NMC须核实具体型号与BOM后再关联材料。",
+          "boundary": "项目GWh是系统名义容量，未确认化学体系或材料采购，不能换算锂盐、石墨吨数。",
+          "source_ids": [
+            "qair-poland-catl-supply-20261210"
+          ]
+        }
+      ],
+      "decision_checkpoints": [
+        {
+          "signal": "波兰已签CATL储能供应项目的商业兑现能力",
+          "current_reading": "Qair披露设备合同签署，且此前容量合同已获授；未核实融资提款、合格交付或回款。",
+          "upgrade_when": "明确融资完成、设备交付、并网及履约验收或实际回款证据增强兑现判断。",
+          "downgrade_when": "合同撤销、项目缩量、融资失败、并网延误或付款违约削弱兑现判断。",
+          "decision_use": "以项目阶段而非开发储备评估可兑现的系统市场机会。",
+          "source_ids": [
+            "qair-poland-catl-supply-20261210",
+            "qair-poland-capacity-20250128",
+            "ure-poland-2029-capacity-auction-results"
+          ]
+        }
+      ]
+    },
     {
       "id": "eu-iaa-cell-origin-investment-gates",
       "title": "欧洲电池本地化：制造地与股权国别分离，IAA拟将准入延伸至正极与BMS",
@@ -1781,8 +2005,8 @@
     {
       "id": "us-battery-232-supply-chain-market-access",
       "title": "美国232调查覆盖电池材料到储能系统：市场准入需要分产品及交付边界评估",
-      "thesis": "公开预览证实电池及衍生品已被纳入232调查；风险从电芯延伸至材料、功率转换设备及BMS相关软件。仅增强政策风险具体化判断，未形成新增关税或已确认的CATL经营损失。",
-      "why_now": "12月11日美国东部时间公开预览归档，12月12日北京时区可见；原件说明实际启动在11月3日。该披露早于本轮严格24小时起点，按近期补录，不称今日启动。",
+      "thesis": "12月16日正式刊登证实电池及衍生品232调查进入公开征询，截止2027年1月6日；范围涵盖材料、电芯及储能系统部件和BMS相关软件。程序进展得到确认，但无新增关税或已确认CATL经营损失。",
+      "why_now": "美国东部时间12月11日预览归档，12月16日正式刊登（91 FR 82999–83000），公开意见期限和案卷号由预计转为确定；调查实际启动日仍为11月3日。",
       "timeline": [
         {
           "date": "2026-11-03",
@@ -1803,10 +2027,18 @@
         },
         {
           "date": "2026-12-16",
-          "event": "预览文件列示预计正式刊登日，意见截止为刊登后21日",
-          "stage": "未来计划，尚未正式刊登",
+          "event": "正式刊登FR Doc 2026-25552，案卷BIS-2026-0199，意见截止2027-01-06",
+          "stage": "正式征询通知；非最终措施",
           "source_ids": [
-            "us-bis-battery-232-public-inspection-20261211"
+            "us-bis-battery-232-final-notice-20261216"
+          ]
+        },
+        {
+          "date": "2027-01-06",
+          "event": "正式公告确定的公众意见提交截止日期",
+          "stage": "未来征询截止节点",
+          "source_ids": [
+            "us-bis-battery-232-final-notice-20261216"
           ]
         }
       ],
@@ -1835,6 +2067,12 @@
           "source_ids": [
             "us-bis-battery-232-public-inspection-20261211",
             "us-bis-232-procedure"
+          ]
+        },
+        {
+          "text": "12月16日正式刊登91 FR 82999–83000，明确2027年1月6日截止，Regulations.gov ID BIS-2026-0199。正式刊登没有新增关税、配额或实施税号。",
+          "source_ids": [
+            "us-bis-battery-232-final-notice-20261216"
           ]
         }
       ],
@@ -1893,15 +2131,16 @@
       "counterpoint": "调查不是最终措施；未确认税率、税号、国别例外、原产地条件和CATL实际合同。LFP不含镍钴正极，但同样有正极、负极、电解液、电芯与系统部件；NMC另涉及镍钴链间接需求。不能把调查范围直接解释为所有矿石均征税，或认定软件本身承担关税。",
       "watch_signals": [
         {
-          "indicator": "正式刊登、意见期及最终调查报告",
-          "interpretation": "区分预览、调查意见与最终政策。",
-          "observation_source": "Federal Register FR Doc 2026-25552、BIS程序公告",
+          "indicator": "2027年1月6日意见截止、公开意见及最终调查报告",
+          "interpretation": "正式刊登已确认；后续公开意见是利益相关方主张，报告和实施措施另行核验。",
+          "observation_source": "Federal Register 2026-25552、Regulations.gov BIS-2026-0199、BIS",
           "frequency": "按公告及关键节点",
           "decision_use": "更新市场准入风险情景",
           "source_ids": [
             "us-bis-battery-232-public-inspection-20261211",
             "us-bis-232-procedure",
-            "reuters-battery-232-20261211"
+            "reuters-battery-232-20261211",
+            "us-bis-battery-232-final-notice-20261216"
           ]
         },
         {
@@ -1920,10 +2159,11 @@
       "source_ids": [
         "us-bis-battery-232-public-inspection-20261211",
         "us-bis-232-procedure",
-        "reuters-battery-232-20261211"
+        "reuters-battery-232-20261211",
+        "us-bis-battery-232-final-notice-20261216"
       ],
       "claimconfidence": {
-        "facts": "高：官方公开预览全文及页面图像、BIS程序说明、Reuters交叉核对；正式刊登仍为计划。",
+        "facts": "高：正式刊登HTML与既有预览、BIS通用程序核对；正式GPO PDF/HTML及案卷页面本轮直连失败，不计不同承载为独立政策。",
         "analysis": "条件性研究，未估算实际税率、订单、成本或持股敞口。"
       },
       "categories": [
@@ -1956,7 +2196,7 @@
       "related_event_ids": [
         "us-battery-232-public-inspection-20261211"
       ],
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-17",
       "material_exposure": [
         {
           "material": "正极、负极、电解液",
@@ -1979,14 +2219,15 @@
       "decision_checkpoints": [
         {
           "signal": "美国电池及衍生品新增贸易限制风险",
-          "current_reading": "调查已启动并公开预览征求意见，范围明确；未出台本调查新增措施。",
+          "current_reading": "已正式刊登征询通知，截止2027-01-06；政策程序确定性增强，但新增贸易限制风险的最终措施条件尚未触发。",
           "upgrade_when": "正式报告及总统/实施文件确立适用范围和额外限制，增强风险判断。",
           "downgrade_when": "报告否定威胁或决定不采取额外措施、适用范围缩小或明确相关例外，削弱风险判断。",
           "decision_use": "按阶段及产品建立情景，不直接改变实际合规税率",
           "source_ids": [
             "us-bis-battery-232-public-inspection-20261211",
             "us-bis-232-procedure",
-            "reuters-battery-232-20261211"
+            "reuters-battery-232-20261211",
+            "us-bis-battery-232-final-notice-20261216"
           ]
         }
       ]
@@ -6642,10 +6883,10 @@
     },
     {
       "id": "copper-price-foil-conversion-working-capital",
-      "title": "铜铝镍回落：金属基价、加工费与库存周期不能混为实际成本",
-      "thesis": "研判：12月11日LME铜12007、铝2975、镍15025美元/吨，较10日分别下降2.14%、3.41%、1.41%；铜开盘库存332850吨，增加1775吨。单日下跌不足以升级实际材料降本判断，仍需看加工费、规格和合同窗口。",
-      "why_now": "12月11日Cochilco日度原表新增3个金属报价；南美FOB碳酸锂重复12月9日观察，不重复计价。 15日铝参考价较14日下降9.80%，不能直接视为箔材成本下降。",
-      "as_of": "2026-12-16",
+      "title": "铜铝反弹、镍持平：金属基价、加工费与库存周期不能混为实际成本",
+      "thesis": "12月16日LME铜11637、铝2925、镍14830美元/吨，较15日分别+1.10%、+5.60%、0.00%；铜开盘库存341700吨，增加3450吨（1.02%）。短期价格回升与库存增加并存，不能证明全球短缺或实际材料采购成本变化。",
+      "why_now": "12月16日Cochilco日度原表新增3个金属报价；南美FOB碳酸锂仍为12月15日15.25美元/公斤，不重复计价。15日铝下跌后16日反弹，需区分短期波动与采购合同传导。",
+      "as_of": "2026-12-17",
       "categories": [
         "原材料",
         "供需平衡"
@@ -6802,6 +7043,13 @@
             "cochilco-daily-20261214",
             "cochilco-daily-20261215"
           ]
+        },
+        {
+          "text": "12月16日铜11637、铝2925、镍14830美元/吨；较15日分别+1.10%、+5.60%、0.00%。LME铜开盘库存341700吨，较15日338250吨增3450吨。锂仍为15日15.25美元/公斤。",
+          "source_ids": [
+            "cochilco-daily-20261216",
+            "cochilco-daily-20261215"
+          ]
         }
       ],
       "timeline": [
@@ -6951,6 +7199,15 @@
             "cochilco-daily-20261214",
             "cochilco-daily-20261215"
           ]
+        },
+        {
+          "date": "2026-12-16",
+          "event": "铜与铝反弹、镍持平，LME铜开盘库存增加；锂观察日不变",
+          "stage": "官方行情观察，非实际采购成交",
+          "source_ids": [
+            "cochilco-daily-20261216",
+            "cochilco-daily-20261215"
+          ]
         }
       ],
       "material_exposure": [
@@ -7050,7 +7307,8 @@
             "cochilco-daily-20261208",
             "cochilco-daily-20261209",
             "cochilco-daily-20261210",
-            "cochilco-daily-20261211"
+            "cochilco-daily-20261211",
+            "cochilco-daily-20261216"
           ]
         },
         {
@@ -7094,7 +7352,8 @@
         "cochilco-daily-20261210",
         "cochilco-daily-20261211",
         "cochilco-daily-20261214",
-        "cochilco-daily-20261215"
+        "cochilco-daily-20261215",
+        "cochilco-daily-20261216"
       ],
       "claimconfidence": {
         "facts": "高：政府公开价格汇编与上市公司原始年报；价格保留真实观察日",
@@ -7103,7 +7362,7 @@
       "decision_checkpoints": [
         {
           "signal": "金属降价传到合格铜箔采购成本",
-          "current_reading": "12月11日铜较10日回落2.14%，开盘库存增加0.54%；单日价格下跌支持更新金属基价方向，但不足以证明持续降本或实际铜箔合同价下降。",
+          "current_reading": "12月16日铜较15日反弹1.10%，库存增加1.02%；短期金属基价反弹不支持升级持续降本判断，实际加工费和合同窗口仍需核实。",
           "upgrade_when": "金属基价持续下降，且实际适用品种的加工费与合同定价窗口支持降价传导。",
           "downgrade_when": "加工费、产品结构、定价时差或认证要求抵消金属降价时，削弱直接降本判断。",
           "decision_use": "分别观察金属基价、加工价值与采购时间窗口；采购端结论还需内部合同。",
@@ -7122,7 +7381,8 @@
             "cochilco-daily-20261208",
             "cochilco-daily-20261209",
             "cochilco-daily-20261210",
-            "cochilco-daily-20261211"
+            "cochilco-daily-20261211",
+            "cochilco-daily-20261216"
           ]
         },
         {
