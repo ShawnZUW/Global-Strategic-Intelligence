@@ -1,15 +1,15 @@
 {
   "meta": {
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "title": "CATL产业链决策洞察",
     "scope": "公开产业投资视角；把事实、工程阶段和经营研判分别标识",
     "method": "企业/政府原文与独立研究交叉检查；时间轴保留发生日、披露日、未来目标的区别；不编造内部采购、船货或投资敞口",
-    "insight_count": 30,
-    "source_count": 161,
-    "review_notes": "12月16日美国电池232正式征询刊登、截止2027-01-06，更新原事件而非重复新增；回溯12月10日Qair披露约800MWh CATL波兰供应合同，新增1项研究和1条历史事实；12月16日新增3个金属观察，锂仍12月15日。刚果海关原件未取得，不升级判断。",
-    "generated_at": "2026-12-17T08:03:51+08:00",
+    "insight_count": 31,
+    "source_count": 166,
+    "review_notes": "12月17日AirTrunk维州独家协议新研究，400MW发电及250MW储能功率；Merdeka回购期结束事实单列；12月14日刚果总统原文补证既有暂停，不重复新增；12月17日新增3条金属价格，锂仍15日。",
+    "generated_at": "2026-12-18T08:16:33+08:00",
     "editorial_note": "重点议题连接事实、时间线、材料节点、经营问题及判断更新条件；条件为研究规则，不表示已触发自动预警或掌握内部敞口。",
-    "decision_checkpoint_count": 66
+    "decision_checkpoint_count": 67
   },
   "sources": [
     {
@@ -1600,9 +1600,232 @@
       "published_at": "2026-12-16",
       "type": "官方原文",
       "verified_at": "2026-12-17"
+    },
+    {
+      "id": "airtrunk-victoria-20261217",
+      "title": "AirTrunk与European Energy推进维州650MW拟议能源项目",
+      "publisher": "AirTrunk",
+      "published_at": "2026-12-17",
+      "url": "https://airtrunk.com/airtrunk-and-european-energy-australia-progress-650mw-of-proposed-renewable-energy-and-storage-projects-in-victoria/",
+      "type": "企业原始披露",
+      "verified_at": "2026-12-18T08:16:33+08:00",
+      "locator": "正文：400MW发电、250MW储能；独家协议，最终谈判/审批/FID；非直供"
+    },
+    {
+      "id": "airtrunk-hunter-20261112",
+      "title": "AirTrunk与European Energy Hunter能源合作",
+      "publisher": "AirTrunk",
+      "published_at": "2026-11-12",
+      "url": "https://airtrunk.com/airtrunk-and-european-energy-australia-advance-1-gigawatt-hunter-renewables-and-storage-partnership/",
+      "type": "企业原始披露",
+      "verified_at": "2026-12-18T08:16:33+08:00",
+      "locator": "正文：260MW太阳能、最高350MW风电、800+MWh储能；潜在PPA及2030/2032目标"
+    },
+    {
+      "id": "drc-presidency-state-of-nation-20261214",
+      "title": "刚果（金）总统2026-12-14国情咨文",
+      "publisher": "刚果（金）总统府",
+      "published_at": "2026-12-14",
+      "url": "https://presidence.cd/uploads/files/DISCOURS%20SUR%20L%E2%80%99ETAT%20DE%20LA%20NATION.pdf",
+      "type": "政府原始讲话",
+      "verified_at": "2026-12-18T08:16:33+08:00",
+      "locator": "PDF第20页（索引19）确认11月30日起暂停钴出口；大加丹加前驱体项目准备中；封面及第20页图像核对"
+    },
+    {
+      "id": "cochilco-daily-20261217",
+      "title": "Cochilco La Rueda 2026-12-17",
+      "publisher": "智利铜业委员会 Cochilco",
+      "published_at": "2026-12-17",
+      "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17212/rueda-17-12-2026.pdf",
+      "type": "政府公开市场汇编",
+      "verified_at": "2026-12-18T08:16:33+08:00",
+      "locator": "PDF第1页，现货铜、铝、镍；铜开盘库存；锂观察日15日"
+    },
+    {
+      "id": "merdeka-buyback-period-complete-20261217",
+      "title": "Merdeka Battery Materials股份回购实施期结束公告",
+      "publisher": "PT Merdeka Battery Materials Tbk",
+      "published_at": "2026-12-17",
+      "url": "https://assets.merdekabattery.com/dist/documents/220.%20KI_Berakhirnya%20Periode%20Pelaksanaan%20Buyback_1712.pdf",
+      "type": "上市公司原始披露",
+      "verified_at": "2026-12-18T08:16:33+08:00",
+      "locator": "文件220/MBM-JKT/CORSEC/XII/2026，两页扫描，签署；实施期9月17日至12月16日，未列金额及数量"
     }
   ],
   "insights": [
+    {
+      "id": "australia-aidc-anchor-customer-grid-storage",
+      "title": "澳洲AIDC能源采购：锚定客户推进电网侧储能，年度绿电匹配不等于物理直供",
+      "thesis": "AirTrunk与European Energy拟推进维州400MW发电及250MW储能功率，在11月Hunter合作基础上扩展采购路径。大负荷客户可通过长期收入承诺推动新能源项目，但独家协议不等于PPA生效、FID或电池订单。",
+      "why_now": "12月17日原始公告（未列时刻）为近期新披露；11月12日Hunter公告作为历史背景。",
+      "timeline": [
+        {
+          "date": "2026-11-12",
+          "event": "Hunter独家协议，拟议260MW太阳能、最高350MW风电、800+MWh储能；潜在长期PPA",
+          "stage": "开发阶段",
+          "source_ids": [
+            "airtrunk-hunter-20261112"
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "event": "维州独家协议，拟议400MW发电与250MW储能",
+          "stage": "独家协议；最终合同、许可、FID未确认",
+          "source_ids": [
+            "airtrunk-victoria-20261217"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "text": "维州拟议400MW发电、250MW储能功率；未披露对应储能MWh、时长与具体系统供应商。",
+          "source_ids": [
+            "airtrunk-victoria-20261217"
+          ]
+        },
+        {
+          "text": "拟议协议购买项目电力产出及可再生能源证书以匹配MEL3用电，不是电站物理直供MEL3。",
+          "source_ids": [
+            "airtrunk-victoria-20261217"
+          ]
+        },
+        {
+          "text": "Hunter拟议800+MWh储能，太阳能和储能预计2030年、风电预计2032年运行；仍受接网安排、审批及技术评估约束。",
+          "source_ids": [
+            "airtrunk-hunter-20261112"
+          ]
+        },
+        {
+          "text": "12月17日公告明确最终谈判、审批、投资决定仍为先决条件。",
+          "source_ids": [
+            "airtrunk-victoria-20261217"
+          ]
+        }
+      ],
+      "effect_chain": [
+        {
+          "step": "需求锚定",
+          "text": "大负荷客户提出长期能源采购，潜在收入确定性改善可推动开发。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "airtrunk-victoria-20261217",
+            "airtrunk-hunter-20261112"
+          ]
+        },
+        {
+          "step": "电网侧配置",
+          "text": "储能可用于新能源并网与调度，实际收益取决于容量、时长、市场及合同，不等于园区UPS。",
+          "kind": "机制研判",
+          "source_ids": [
+            "airtrunk-victoria-20261217",
+            "airtrunk-hunter-20261112"
+          ]
+        },
+        {
+          "step": "设备兑现",
+          "text": "仅当融资、FID与设备合同落实，才形成可核实的储能系统需求；交付验收及服务决定实际商业价值。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "airtrunk-victoria-20261217",
+            "airtrunk-hunter-20261112"
+          ]
+        }
+      ],
+      "catl_relevance": [
+        {
+          "dimension": "市场",
+          "point": "区分电网侧储能、园区表后储能和UPS；按具体项目及收入机制筛选机会。"
+        },
+        {
+          "dimension": "资本",
+          "point": "研究锚定客户与开发商、电网的责任分担及收入信用；不把采购框架视为项目融资。"
+        },
+        {
+          "dimension": "技术",
+          "point": "核实MW/MWh、调度任务、可用率、接网和质保边界后再选型。"
+        }
+      ],
+      "counterpoint": "两份不同日期企业公告为同一合作方披露，非独立融资验证；维州未给出MWh，不能与Hunter MWh相加，亦不能认定CATL供应或材料需求。年度可再生能源匹配不等于每小时物理供电或离网可靠性。",
+      "watch_signals": [
+        {
+          "indicator": "最终购电及储能服务合同、许可、FID",
+          "interpretation": "判断独家谈判能否转为具约束力的收入与可融资项目",
+          "observation_source": "AirTrunk、European Energy及项目审批/并网文件",
+          "frequency": "按重大披露及季度复核",
+          "decision_use": "筛选可兑现储能开发机会",
+          "source_ids": [
+            "airtrunk-victoria-20261217",
+            "airtrunk-hunter-20261112"
+          ]
+        },
+        {
+          "indicator": "储能MW、MWh、系统供应及实际调度边界",
+          "interpretation": "确认配置与任务后才评估电芯和系统需求，区分电网资产与园区备用",
+          "observation_source": "项目招标、设备合同披露及接网文件",
+          "frequency": "按招标及FID节点",
+          "decision_use": "比较系统选型、寿命与交付范围",
+          "source_ids": [
+            "airtrunk-victoria-20261217",
+            "airtrunk-hunter-20261112"
+          ]
+        }
+      ],
+      "management_question": "如何将AIDC客户的年度绿电采购、物理供电可靠性及电网储能服务分别建模，识别真正可融资及可交付的项目？",
+      "source_ids": [
+        "airtrunk-victoria-20261217",
+        "airtrunk-hunter-20261112"
+      ],
+      "claimconfidence": {
+        "facts": "两份不同日期企业原文支持合作阶段及规划规模；无独立订单或融资证明。",
+        "analysis": "条件性产业研究，不估算内部收入、采购或持股。"
+      },
+      "categories": [
+        "竞争与合作",
+        "供需平衡"
+      ],
+      "tags": [
+        "AIDC",
+        "澳大利亚",
+        "储能",
+        "绿电采购"
+      ],
+      "chain_routes": [
+        "ess"
+      ],
+      "chain_node_ids": [
+        "ess_dc",
+        "ess_ac",
+        "grid_users"
+      ],
+      "related_event_ids": [
+        "airtrunk-victoria-renewable-storage-exclusivity-20261217"
+      ],
+      "as_of": "2026-12-18",
+      "material_exposure": [
+        {
+          "material": "储能电芯、DC系统、AC系统",
+          "mechanism": "若项目落实，将按确定的能量容量、调度与系统规格形成对应设备需求。",
+          "boundary": "250MW是功率，非MWh；未披露化学体系，不能推算锂盐、石墨或CATL采购。",
+          "source_ids": [
+            "airtrunk-victoria-20261217",
+            "airtrunk-hunter-20261112"
+          ]
+        }
+      ],
+      "decision_checkpoints": [
+        {
+          "signal": "澳洲AIDC锚定客户支持的储能项目兑现能力",
+          "current_reading": "已披露两州不同日期独家协议；维州400MW发电及250MW储能仅拟议，未核实PPA、FID或设备订单。",
+          "upgrade_when": "最终约束性收入合同、许可、FID、设备采购及实际交付得到确认。",
+          "downgrade_when": "谈判终止、审批或接网失败、项目缩量、融资或建设延误。",
+          "decision_use": "按收入与工程节点筛选AIDC能源合作机会，不将规划视为订单。",
+          "source_ids": [
+            "airtrunk-victoria-20261217",
+            "airtrunk-hunter-20261112"
+          ]
+        }
+      ]
+    },
     {
       "id": "poland-qair-catl-capacity-contract-delivery",
       "title": "波兰储能：容量合同向CATL系统供应合同转化，项目投资不等于设备收入",
@@ -4632,10 +4855,10 @@
     },
     {
       "id": "drc-cobalt-export-deliverability",
-      "title": "刚果钴出口进入规定暂停生效日：旧配额与境内库存不能替代已出境的可用料",
+      "title": "刚果钴出口：总统确认11月30日起暂停，恢复决定与实际出境仍需分别验证",
       "thesis": "研判：这轮变化首先改变钴的合法出境条件和交付时间。把矿中钴、溶液留钴、可销售氢氧化钴、出口资格、实际出运和电池级钴盐分开，才能识别三元链真正承压的环节；不能用矿山产量下降直接推算CATL缺料。",
-      "why_now": "ARECOMS于11月23日签署通知，规定11月30日起暂停出口。刚果当地已进入11月30日，11月29日规定的出口截止日已过；截至北京时间11月30日08:43，本轮未取得新的延期、恢复决定或实际口岸执行记录。法律时间阶段按原通知更新，实物流执行仍需独立证据。",
-      "as_of": "2026-11-30",
+      "why_now": "本轮回溯12月14日总统国情咨文原件（非12月18日新政策），复核11月24日ACP报道；总统确认11月30日起暂停，未取得正式恢复决定或具体实物流记录。",
+      "as_of": "2026-12-18",
       "categories": [
         "贸易与政策",
         "供需平衡",
@@ -4688,6 +4911,12 @@
           "source_ids": [
             "resource-nmc-process-baseline"
           ]
+        },
+        {
+          "text": "总统12月14日国情咨文确认ARECOMS已自11月30日起再次暂停钴出口；大加丹加电池前驱体项目仍处准备阶段，讲话未给出产能或投产日期。",
+          "source_ids": [
+            "drc-presidency-state-of-nation-20261214"
+          ]
         }
       ],
       "timeline": [
@@ -4724,6 +4953,15 @@
           "event": "暂停出口开始；四个月后的评估并非自动复航日期。",
           "stage": "已到通知规定生效日；实际执行尚未核验",
           "source_ids": [
+            "resource-arecoms-communique-20261123"
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "event": "总统国情咨文确认11月30日起暂停钴出口，并提及大加丹加电池前驱体项目准备中",
+          "stage": "官方政策状态补证；非新暂停决定",
+          "source_ids": [
+            "drc-presidency-state-of-nation-20261214",
             "resource-arecoms-communique-20261123"
           ]
         }
@@ -4823,7 +5061,8 @@
           "frequency": "生效窗口内按日；后续按政策事件",
           "decision_use": "更新可合法出境的时间假设与长单执行情景。",
           "source_ids": [
-            "resource-arecoms-communique-20261123"
+            "resource-arecoms-communique-20261123",
+            "drc-presidency-state-of-nation-20261214"
           ]
         },
         {
@@ -4852,13 +5091,14 @@
       "decision_checkpoints": [
         {
           "signal": "出口限制持续收紧的风险",
-          "current_reading": "11月23日原件规定11月30日生效，且旧配额不能豁免；现已到规定生效日，未取得新的延期或恢复决定，也未核验口岸实际执行。政策阶段更新，不把实物流中断标为已确认。",
+          "current_reading": "总统12月14日官方讲话确认暂停自11月30日起实施，补强政策持续性证据；未取得后续正式恢复决定、口岸执行或货物数量。",
           "upgrade_when": "暂停按期生效且没有正式恢复决定，或后续决定进一步收紧允许出境的条件。",
           "downgrade_when": "取得正式生效的恢复决定，并能将新条件对应到具体生产商及货物。",
           "decision_use": "调整未来可出境供应情景与合同执行安排；不以四个月评估日承诺复航。",
           "source_ids": [
             "resource-arecoms-communique-20261123",
-            "resource-acp-cobalt-20261124"
+            "resource-acp-cobalt-20261124",
+            "drc-presidency-state-of-nation-20261214"
           ]
         },
         {
@@ -4889,7 +5129,8 @@
         "resource-arecoms-communique-20261123",
         "resource-glencore-q3-20261029",
         "resource-nmc-process-baseline",
-        "resource-acp-cobalt-20261124"
+        "resource-acp-cobalt-20261124",
+        "drc-presidency-state-of-nation-20261214"
       ],
       "claimconfidence": {
         "facts": "高：监管机构三页签署原件已实际读取（公开媒体镜像）；企业原始报告已读并核对本地渲染。发布日期与未来生效日分开。 本轮重读官方通讯社正文，更新到规定生效日；实际执行未确认。",
@@ -6883,10 +7124,10 @@
     },
     {
       "id": "copper-price-foil-conversion-working-capital",
-      "title": "铜铝反弹、镍持平：金属基价、加工费与库存周期不能混为实际成本",
-      "thesis": "12月16日LME铜11637、铝2925、镍14830美元/吨，较15日分别+1.10%、+5.60%、0.00%；铜开盘库存341700吨，增加3450吨（1.02%）。短期价格回升与库存增加并存，不能证明全球短缺或实际材料采购成本变化。",
-      "why_now": "12月16日Cochilco日度原表新增3个金属报价；南美FOB碳酸锂仍为12月15日15.25美元/公斤，不重复计价。15日铝下跌后16日反弹，需区分短期波动与采购合同传导。",
-      "as_of": "2026-12-17",
+      "title": "铜镍反弹、铝回落：金属基价、加工费与库存周期不能混为实际成本",
+      "thesis": "12月17日LME铜11892.5、铝2872.5、镍14925美元/吨，较16日分别+2.20%、−1.79%、+0.64%；铜开盘库存340950吨，减少750吨（0.22%）。短期波动不代表合格材料采购成本变化。",
+      "why_now": "12月17日Cochilco原始日报及16日报同口径复核；新增三个金属价格观察，锂价仍为12月15日。",
+      "as_of": "2026-12-18",
       "categories": [
         "原材料",
         "供需平衡"
@@ -7050,6 +7291,13 @@
             "cochilco-daily-20261216",
             "cochilco-daily-20261215"
           ]
+        },
+        {
+          "text": "12月17日铜11892.5、铝2872.5、镍14925美元/吨；铜开盘库存340950吨，较16日下降750吨。南美FOB碳酸锂99.5% min仍为12月15日15.25美元/kg。",
+          "source_ids": [
+            "cochilco-daily-20261217",
+            "cochilco-daily-20261216"
+          ]
         }
       ],
       "timeline": [
@@ -7208,6 +7456,15 @@
             "cochilco-daily-20261216",
             "cochilco-daily-20261215"
           ]
+        },
+        {
+          "date": "2026-12-17",
+          "event": "铜镍参考价回升、铝回落；LME铜开盘库存340950吨",
+          "stage": "实际参考价与交易所库存观察",
+          "source_ids": [
+            "cochilco-daily-20261217",
+            "cochilco-daily-20261216"
+          ]
         }
       ],
       "material_exposure": [
@@ -7308,7 +7565,8 @@
             "cochilco-daily-20261209",
             "cochilco-daily-20261210",
             "cochilco-daily-20261211",
-            "cochilco-daily-20261216"
+            "cochilco-daily-20261216",
+            "cochilco-daily-20261217"
           ]
         },
         {
@@ -7353,7 +7611,8 @@
         "cochilco-daily-20261211",
         "cochilco-daily-20261214",
         "cochilco-daily-20261215",
-        "cochilco-daily-20261216"
+        "cochilco-daily-20261216",
+        "cochilco-daily-20261217"
       ],
       "claimconfidence": {
         "facts": "高：政府公开价格汇编与上市公司原始年报；价格保留真实观察日",
@@ -7362,7 +7621,7 @@
       "decision_checkpoints": [
         {
           "signal": "金属降价传到合格铜箔采购成本",
-          "current_reading": "12月16日铜较15日反弹1.10%，库存增加1.02%；短期金属基价反弹不支持升级持续降本判断，实际加工费和合同窗口仍需核实。",
+          "current_reading": "12月17日铜较16日反弹2.20%，LME铜库存下降0.22%；不升级持续降本判断。",
           "upgrade_when": "金属基价持续下降，且实际适用品种的加工费与合同定价窗口支持降价传导。",
           "downgrade_when": "加工费、产品结构、定价时差或认证要求抵消金属降价时，削弱直接降本判断。",
           "decision_use": "分别观察金属基价、加工价值与采购时间窗口；采购端结论还需内部合同。",
@@ -7382,7 +7641,8 @@
             "cochilco-daily-20261209",
             "cochilco-daily-20261210",
             "cochilco-daily-20261211",
-            "cochilco-daily-20261216"
+            "cochilco-daily-20261216",
+            "cochilco-daily-20261217"
           ]
         },
         {
