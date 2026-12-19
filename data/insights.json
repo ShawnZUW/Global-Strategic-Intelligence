@@ -1,15 +1,15 @@
 {
   "meta": {
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-19",
     "title": "CATL产业链决策洞察",
     "scope": "公开产业投资视角；把事实、工程阶段和经营研判分别标识",
     "method": "企业/政府原文与独立研究交叉检查；时间轴保留发生日、披露日、未来目标的区别；不编造内部采购、船货或投资敞口",
-    "insight_count": 31,
-    "source_count": 166,
-    "review_notes": "12月17日AirTrunk维州独家协议新研究，400MW发电及250MW储能功率；Merdeka回购期结束事实单列；12月14日刚果总统原文补证既有暂停，不重复新增；12月17日新增3条金属价格，锂仍15日。",
-    "generated_at": "2026-12-18T08:16:33+08:00",
+    "insight_count": 32,
+    "source_count": 172,
+    "review_notes": "12月18日CEFC风光储融资承诺新披露；回溯16日Yanara Mortlake一期融资关闭及17日Dürr干法全电芯验证；新增3条18日金属观察，锂仍15日。核心钴/镍/负极判断无足够新证据，不升级。",
+    "generated_at": "2026-12-19T08:22:57+08:00",
     "editorial_note": "重点议题连接事实、时间线、材料节点、经营问题及判断更新条件；条件为研究规则，不表示已触发自动预警或掌握内部敞口。",
-    "decision_checkpoint_count": 67
+    "decision_checkpoint_count": 69
   },
   "sources": [
     {
@@ -1650,9 +1650,264 @@
       "type": "上市公司原始披露",
       "verified_at": "2026-12-18T08:16:33+08:00",
       "locator": "文件220/MBM-JKT/CORSEC/XII/2026，两页扫描，签署；实施期9月17日至12月16日，未列金额及数量"
+    },
+    {
+      "id": "cefc-fy27-h1-20261218",
+      "title": "CEFC ends 2026 on a renewables high",
+      "publisher": "CEFC",
+      "published_at": "2026-12-18",
+      "url": "https://www.cefc.com.au/media/media-release/cefc-ends-2026-on-a-renewables-high/",
+      "type": "公共金融机构原始公告",
+      "verified_at": "2026-12-19"
+    },
+    {
+      "id": "yanara-mortlake-close-20261216",
+      "title": "Yanara Australia reaches financial close on Mortlake Energy Hub Stage 1",
+      "publisher": "Yanara",
+      "published_at": "2026-12-16",
+      "url": "https://yanarapower.com/yanara-australia-reaches-financial-close-on-mortlake-energy-hub-stage-1/",
+      "type": "企业原始公告",
+      "verified_at": "2026-12-19"
+    },
+    {
+      "id": "cefc-mortlake-close-20261216",
+      "title": "CEFC对Mortlake一期债务融资的独立说明及Yanara公告转载",
+      "publisher": "CEFC",
+      "published_at": "2026-12-16",
+      "url": "https://www.cefc.com.au/media/media-release/yanara-australia-reaches-financial-close-on-mortlake-energy-hub-stage-1/",
+      "type": "融资方原始说明；转载部分不算独立证据",
+      "verified_at": "2026-12-19"
+    },
+    {
+      "id": "durr-univercell-dry-20261217",
+      "title": "Dürr and UniverCell test dry coating technology for battery cells",
+      "publisher": "Dürr",
+      "published_at": "2026-12-17",
+      "url": "https://www.durr.com/en/media/news/news-detail/view/duerr-and-univercell-test-dry-coating-technology-for-battery-cells-144220",
+      "type": "企业原始公告",
+      "verified_at": "2026-12-19"
+    },
+    {
+      "id": "schumm-dry-electrode-20250506",
+      "title": "Dry Battery Electrode Technology: From Early Concepts to Industrial Applications",
+      "publisher": "Schumm et al., Advanced Energy Materials",
+      "published_at": "2025-05-06",
+      "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202406011",
+      "type": "独立开放获取综述",
+      "verified_at": "2026-12-19"
+    },
+    {
+      "id": "cochilco-daily-20261218",
+      "title": "La Rueda 18-12-2026",
+      "publisher": "Cochilco",
+      "published_at": "2026-12-18",
+      "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17214/rueda-18-12-2026.pdf",
+      "type": "政府原始行情",
+      "verified_at": "2026-12-19"
     }
   ],
   "insights": [
+    {
+      "id": "dry-electrode-industrial-cell-validation",
+      "title": "干法涂布进入成品电芯验证：降能耗机会取决于合格极片与电芯良率",
+      "thesis": "Dürr和UniverCell开展六个月从极片到圆柱电芯的验证，先LFP、工艺验证后NMC。设备方案缩减干燥与溶剂回收工序有降本潜力，但只有全电芯性能、连续生产良率及吞吐可比，才能证明合格kWh制造成本优势。",
+      "why_now": "12月17日企业原文；12月18日独立采集线索触发本轮历史补证。2025年开放综述解释干膜成形及粘结体系约束，不验证该供应商性能。",
+      "as_of": "2026-12-19",
+      "categories": [
+        "技术突破",
+        "竞争与合作"
+      ],
+      "tags": [
+        "干法电极",
+        "涂布",
+        "粘结剂",
+        "辊压",
+        "良率"
+      ],
+      "chain_routes": [
+        "lfp",
+        "nmc",
+        "anode",
+        "ess"
+      ],
+      "chain_node_ids": [
+        "lfp",
+        "nmc",
+        "binder",
+        "electrode_mix",
+        "coating",
+        "calender",
+        "collectors",
+        "cell_assembly",
+        "formation"
+      ],
+      "related_event_ids": [
+        "durr-univercell-dry-electrode-validation-20261217"
+      ],
+      "facts": [
+        {
+          "text": "Dürr公告：双方计划六个月验证从电极制造到成品圆柱电芯；此前中试完成，现阶段不是批量商业验证。",
+          "source_ids": [
+            "durr-univercell-dry-20261217"
+          ]
+        },
+        {
+          "text": "工艺依次为干混粉体形成自支撑膜、分级辊压调厚度/密度/孔隙率、双面复合集流体。企业自述占地约减少65%；未确认整厂面积或完整电芯单位成本。",
+          "source_ids": [
+            "durr-univercell-dry-20261217"
+          ]
+        },
+        {
+          "text": "先LFP；工艺验证后扩展NMC。未确认负极配方、两种正极等效质量或连续量产良率。",
+          "source_ids": [
+            "durr-univercell-dry-20261217"
+          ]
+        },
+        {
+          "text": "Schumm等2025年综述指出，PTFE纤维化依赖剪切和混料条件；薄膜机械强度、集流体附着及材料均匀性影响放大。石墨负极低电位下的PTFE还原须另行验证。Dürr本次未披露具体粘结剂。",
+          "source_ids": [
+            "schumm-dry-electrode-20250506"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2025-05-06",
+          "event": "开放综述梳理干电极的粘结剂、混料、辊压及放大约束",
+          "stage": "独立机理研究基线",
+          "source_ids": [
+            "schumm-dry-electrode-20250506"
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "event": "Dürr与UniverCell披露六个月全电芯验证合作",
+          "stage": "开发验证，非量产采购",
+          "source_ids": [
+            "durr-univercell-dry-20261217"
+          ]
+        }
+      ],
+      "effect_chain": [
+        {
+          "step": "工序变化",
+          "text": "干混和压膜代替对应湿法制浆、溶剂干燥及回收，可能减少该工序的能耗、面积及设备投入。",
+          "kind": "机制研判",
+          "source_ids": [
+            "durr-univercell-dry-20261217",
+            "schumm-dry-electrode-20250506"
+          ]
+        },
+        {
+          "step": "材料适配",
+          "text": "颗粒形貌、粘结剂和导电剂影响膜强度、附着、导电性及孔隙率；LFP与NMC及负极不能默认沿用相同参数。",
+          "kind": "机制研判",
+          "source_ids": [
+            "durr-univercell-dry-20261217",
+            "schumm-dry-electrode-20250506"
+          ]
+        },
+        {
+          "step": "制造放大",
+          "text": "连续长卷缺陷、辊压速度和电芯良率决定实际合格产量；取消烘箱不等于免除除水或其他电芯制造工序。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "durr-univercell-dry-20261217",
+            "schumm-dry-electrode-20250506"
+          ]
+        },
+        {
+          "step": "成本兑现",
+          "text": "在同等合格电芯质量、利用率与寿命下比较折旧、能耗、辅材、废料和停机成本，才可判断设备替代价值。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "durr-univercell-dry-20261217",
+            "schumm-dry-electrode-20250506"
+          ]
+        }
+      ],
+      "catl_relevance": [
+        {
+          "dimension": "技术",
+          "point": "评估LFP/NMC各自的电极配方及设备验证，不将试验路线当现有产线BOM。"
+        },
+        {
+          "dimension": "成本",
+          "point": "比较合格kWh而非单个设备占地；精密辊压、粘结剂与质量控制可能获得新增价值。"
+        },
+        {
+          "dimension": "资本",
+          "point": "区分新建产线与存量改造的实际节约，阶段性验收技术投资。"
+        }
+      ],
+      "counterpoint": "若干法膜良率下降、速度不足或全电芯性能不达标，能源和面积节约可能被抵消。企业占地65%为其工艺比较，非独立实测整厂数据；综述不是对该设备的认证。未确认CATL采购或采用。",
+      "material_exposure": [
+        {
+          "material": "LFP/NMC正极活性材料及粘结导电体系",
+          "mechanism": "粉体与粘结体系适配改变混料、压膜与极片质量要求。",
+          "boundary": "不改变正极基本化学计量；未披露Dürr具体粘结剂，不推定PTFE采购。",
+          "source_ids": [
+            "durr-univercell-dry-20261217",
+            "schumm-dry-electrode-20250506"
+          ]
+        },
+        {
+          "material": "石墨负极与集流体",
+          "mechanism": "干膜附着、粘结剂低电位稳定性及导电界面影响负极可用性。",
+          "boundary": "行业机理，不表示本合作已验证石墨负极或钠电。",
+          "source_ids": [
+            "schumm-dry-electrode-20250506",
+            "durr-univercell-dry-20261217"
+          ]
+        }
+      ],
+      "watch_signals": [
+        {
+          "indicator": "同配方湿/干法成品电芯测试",
+          "interpretation": "比较容量、寿命、阻抗和安全性；区别极片和成品电芯结果。",
+          "observation_source": "Dürr、UniverCell正式项目结果及独立测试",
+          "frequency": "项目里程碑；约六个月后",
+          "decision_use": "验证技术是否值得扩大试点。",
+          "source_ids": [
+            "durr-univercell-dry-20261217",
+            "schumm-dry-electrode-20250506"
+          ]
+        },
+        {
+          "indicator": "连续长卷合格率、速度、合格kWh能耗与设备成本",
+          "interpretation": "实际节约须按合格产出折算，公开资料不足时需授权尽调。",
+          "observation_source": "合作方技术报告及经授权产线数据",
+          "frequency": "试验节点；规模化前",
+          "decision_use": "比较新建/改造方案的资本效率。",
+          "source_ids": [
+            "durr-univercell-dry-20261217",
+            "schumm-dry-electrode-20250506"
+          ]
+        }
+      ],
+      "management_question": "在相同电芯性能与合格产量下，干法实际节省的制造成本能否抵消材料适配、良率和新设备成本？",
+      "source_ids": [
+        "durr-univercell-dry-20261217",
+        "schumm-dry-electrode-20250506"
+      ],
+      "claimconfidence": {
+        "facts": "企业原始合作披露；独立综述支持通用机理，不验证设备性能。",
+        "analysis": "条件性工程与经营分析；未取得商业良率和实际成本。"
+      },
+      "decision_checkpoints": [
+        {
+          "signal": "干法涂布在同等成品电芯质量下的产业化降本能力",
+          "current_reading": "新增六个月开发验证证据，尚无量产良率及可比合格kWh成本。",
+          "upgrade_when": "连续生产良率、吞吐、寿命及安全达到同等要求，且合格kWh成本下降。",
+          "downgrade_when": "膜缺陷、低吞吐、粘结不稳定或寿命下降抵消节约。",
+          "decision_use": "按材料、极片、成品电芯和规模生产阶段评价设备投资。",
+          "source_ids": [
+            "durr-univercell-dry-20261217",
+            "schumm-dry-electrode-20250506"
+          ]
+        }
+      ]
+    },
     {
       "id": "australia-aidc-anchor-customer-grid-storage",
       "title": "澳洲AIDC能源采购：锚定客户推进电网侧储能，年度绿电匹配不等于物理直供",
@@ -6240,9 +6495,9 @@
     },
     {
       "id": "australia-storage-fid-dispatch-economics",
-      "title": "澳洲储能：NSW长时锂电9.048GWh获授收入支持，FID、订单与电网收益分别评估",
-      "thesis": "条件性研判：CIS第9轮选择约6.5GWh配套储能，增加可追踪的项目管道；早期FID与投运仍属于不同阶段。储能渗透率及合同结构会改变项目收益，不从入选容量推算设备订单。 12月10日NSW第9轮另公布长时储能项目，五个锂离子BESS合计9.048GWh，明确9小时以上系统机会，但不能视作新增FID或订单，也不能与抽蓄混算。",
-      "why_now": "12月2日政府公布CIS第9轮名单；Edify两个光储项目各800MWh，提供具体开发商及系统设计线索。此前CER与AEMO的FID及运行基线继续有效。 本轮回溯核验12月10日ASL及Eku原始披露，增加长时系统设计与合同期满后功率调整的案例。",
+      "title": "澳洲储能：收入支持与公共融资推动项目兑现，Mortlake一期融资关闭",
+      "thesis": "条件性研判：CIS第9轮选择约6.5GWh配套储能，增加可追踪的项目管道；早期FID与投运仍属于不同阶段。储能渗透率及合同结构会改变项目收益，不从入选容量推算设备订单。 12月10日NSW第9轮另公布长时储能项目，五个锂离子BESS合计9.048GWh，明确9小时以上系统机会，但不能视作新增FID或订单，也不能与抽蓄混算。 12月18日CEFC披露FY27上半年风光储承诺超过6.7亿澳元；Mortlake一期已完成融资关闭，提供从长期购能合同到项目债务融资的样本。",
+      "why_now": "12月2日政府公布CIS第9轮名单；Edify两个光储项目各800MWh，提供具体开发商及系统设计线索。此前CER与AEMO的FID及运行基线继续有效。 本轮回溯核验12月10日ASL及Eku原始披露，增加长时系统设计与合同期满后功率调整的案例。 12月18日CEFC公告及12月16日Yanara融资关闭原文；一期项目资本阶段提高，设备采购仍按真实合同确认。",
       "timeline": [
         {
           "date": "2026-10-23",
@@ -6286,6 +6541,23 @@
             "eku-wongalea-ltesa-20261210",
             "nsw-ltesa-framework",
             "asl-nsw-tenders8-9-release-20261210"
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "event": "Mortlake一期公布融资关闭及15年购能合同支撑",
+          "stage": "融资关闭；未确认设备供应商及实际提款",
+          "source_ids": [
+            "yanara-mortlake-close-20261216",
+            "cefc-mortlake-close-20261216"
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "event": "CEFC披露半年超过6.7亿澳元风光储融资承诺",
+          "stage": "机构组合披露；非单独储能资金",
+          "source_ids": [
+            "cefc-fy27-h1-20261218"
           ]
         }
       ],
@@ -6354,6 +6626,27 @@
             "eku-wongalea-ltesa-20261210",
             "asl-nsw-tender9-results-20261210"
           ]
+        },
+        {
+          "text": "CEFC 12月18日披露FY27上半年风光储承诺超过6.7亿澳元，含风电等；其中另列昆州、新州两个光储和一个独立BESS合计2GWh储能，不是整个市场新增订单。",
+          "source_ids": [
+            "cefc-fy27-h1-20261218"
+          ]
+        },
+        {
+          "text": "Yanara 12月16日披露Mortlake一期融资关闭：11亿澳元项目、7.29亿澳元债务包、15年购能合同、316MW/4.5小时储能；CEFC独立说明其中2亿澳元。名义容量按功率时长算1422MWh。2027年1月推进施工、2029年初目标COD。",
+          "source_ids": [
+            "yanara-mortlake-close-20261216",
+            "cefc-mortlake-close-20261216"
+          ]
+        },
+        {
+          "text": "CEFC 18日汇总稿称光伏300MW，16日Yanara项目稿及CEFC融资稿为333MW（435MWp）；口径未解释，不把差异认定为缩量。二期CIS入选与一期融资关闭分开，不能与此前CIS统计相加。",
+          "source_ids": [
+            "cefc-fy27-h1-20261218",
+            "yanara-mortlake-close-20261216",
+            "cefc-mortlake-close-20261216"
+          ]
         }
       ],
       "effect_chain": [
@@ -6414,6 +6707,16 @@
             "nsw-ltesa-framework",
             "asl-nsw-tenders8-9-release-20261210"
           ]
+        },
+        {
+          "step": "融资缺口",
+          "text": "长期购能安排可提高收入可预测性，公共贷款与商业银行资金共同支持资本落实；储能合同可用容量、效率和调度能力仍决定项目履约。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "cefc-fy27-h1-20261218",
+            "yanara-mortlake-close-20261216",
+            "cefc-mortlake-close-20261216"
+          ]
         }
       ],
       "catl_relevance": [
@@ -6430,7 +6733,7 @@
           "point": "项目股权投资需要现金流与合同收益证据；电芯或系统供货则需按验收、担保与收款责任评价。"
         }
       ],
-      "counterpoint": "批发均价下降并不等于每个电站套利收入下降；区域、小时级价差、辅助服务、容量或其他合同收入可不同。未披露电池化学配方、供应商及项目现金流，不推算CATL份额、利润或锂盐吨数。 CIS入选不等于新增FID；与此前CER统计或未来设备合同可能重叠，不加总。 NSW 12.302GWh中3.254GWh为抽蓄，不属于电池需求；锂离子不等于已确认LFP，未确认设备供应商、合格交付和项目成本。",
+      "counterpoint": "批发均价下降并不等于每个电站套利收入下降；区域、小时级价差、辅助服务、容量或其他合同收入可不同。未披露电池化学配方、供应商及项目现金流，不推算CATL份额、利润或锂盐吨数。 CIS入选不等于新增FID；与此前CER统计或未来设备合同可能重叠，不加总。 NSW 12.302GWh中3.254GWh为抽蓄，不属于电池需求；锂离子不等于已确认LFP，未确认设备供应商、合格交付和项目成本。 Mortlake一期融资关闭不等于全部提款或系统订单；15年购能合同未披露具体计价、客户名称或储能收益分配，不能推定为AIDC客户。二期支持与一期不混计。",
       "watch_signals": [
         {
           "indicator": "已FID项目的系统采购、施工及投运节点",
@@ -6488,6 +6791,18 @@
             "nsw-ltesa-framework",
             "asl-nsw-tenders8-9-release-20261210"
           ]
+        },
+        {
+          "indicator": "Mortlake一期实际设备采购、进场、并网与可用容量",
+          "interpretation": "确认融资关闭向设备及运行兑现，二期单独跟踪。",
+          "observation_source": "Yanara与CEFC及项目工程方公开披露",
+          "frequency": "按项目里程碑或季度",
+          "decision_use": "优先筛选更成熟的可交付项目，不从融资额推算CATL订单。",
+          "source_ids": [
+            "cefc-fy27-h1-20261218",
+            "yanara-mortlake-close-20261216",
+            "cefc-mortlake-close-20261216"
+          ]
         }
       ],
       "management_question": "澳洲大储的20GWh FID与户储获批量分别对应何种可追踪采购入口？在电池参与调度改变收益曲线时，系统方案及投资收益模型是否采用实际分时价格和合同边界？",
@@ -6502,7 +6817,10 @@
         "asl-nsw-tender9-results-20261210",
         "eku-wongalea-ltesa-20261210",
         "nsw-ltesa-framework",
-        "asl-nsw-tenders8-9-release-20261210"
+        "asl-nsw-tenders8-9-release-20261210",
+        "cefc-fy27-h1-20261218",
+        "yanara-mortlake-close-20261216",
+        "cefc-mortlake-close-20261216"
       ],
       "claimconfidence": {
         "facts": "高：CER监管报告网页摘要、AEMO运行披露及CEC行业协会投运统计；不同阶段不相加。",
@@ -6532,9 +6850,11 @@
       "related_event_ids": [
         "australia-cer-storage-pipeline-20261126",
         "australia-cis9-hybrid-awards-20261202",
-        "nsw-tender9-long-duration-awards-20261210"
+        "nsw-tender9-long-duration-awards-20261210",
+        "cefc-renewables-financing-h1-20261218",
+        "yanara-mortlake-financial-close-20261216"
       ],
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-19",
       "material_exposure": [
         {
           "material": "储能电芯 / 直流舱",
@@ -6611,6 +6931,18 @@
             "eku-wongalea-ltesa-20261210",
             "nsw-ltesa-framework",
             "asl-nsw-tenders8-9-release-20261210"
+          ]
+        },
+        {
+          "signal": "Mortlake一期光储项目商业兑现能力",
+          "current_reading": "已披露融资关闭及15年购能合同；未确认设备供应商或提款。",
+          "upgrade_when": "采购、实际施工、设备交付及并网验收按期落实。",
+          "downgrade_when": "资金条件未满足、建设延误、缩量或购能合同终止。",
+          "decision_use": "按项目阶段配置市场研究和工程尽调。",
+          "source_ids": [
+            "cefc-fy27-h1-20261218",
+            "yanara-mortlake-close-20261216",
+            "cefc-mortlake-close-20261216"
           ]
         }
       ]
@@ -7124,10 +7456,10 @@
     },
     {
       "id": "copper-price-foil-conversion-working-capital",
-      "title": "铜镍反弹、铝回落：金属基价、加工费与库存周期不能混为实际成本",
-      "thesis": "12月17日LME铜11892.5、铝2872.5、镍14925美元/吨，较16日分别+2.20%、−1.79%、+0.64%；铜开盘库存340950吨，减少750吨（0.22%）。短期波动不代表合格材料采购成本变化。",
-      "why_now": "12月17日Cochilco原始日报及16日报同口径复核；新增三个金属价格观察，锂价仍为12月15日。",
-      "as_of": "2026-12-18",
+      "title": "铜镍回落、铝反弹：金属基价、加工费和库存周期分别判断",
+      "thesis": "12月18日LME铜11866、铝2925、镍14805美元/吨，较17日分别−0.22%、+1.83%、−0.80%；LME铜开盘库存345150吨，增加4200吨（1.23%）。单日波动不证明实际材料降本。",
+      "why_now": "12月18日Cochilco原始行情PDF及图像复核，新增三个同口径金属报价；南美FOB碳酸锂仍为12月15日观察。",
+      "as_of": "2026-12-19",
       "categories": [
         "原材料",
         "供需平衡"
@@ -7298,6 +7630,13 @@
             "cochilco-daily-20261217",
             "cochilco-daily-20261216"
           ]
+        },
+        {
+          "text": "12月18日铜11866、铝2925、镍14805美元/吨；铜开盘库存345150吨，较17日增4200吨（1.23%）；南美FOB最低99.5%碳酸锂仍为12月15日15.25美元/kg。",
+          "source_ids": [
+            "cochilco-daily-20261218",
+            "cochilco-daily-20261217"
+          ]
         }
       ],
       "timeline": [
@@ -7465,6 +7804,15 @@
             "cochilco-daily-20261217",
             "cochilco-daily-20261216"
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "event": "铜镍回落、铝反弹，铜开盘库存增加",
+          "stage": "公开实际报价及库存观察，非采购价",
+          "source_ids": [
+            "cochilco-daily-20261218",
+            "cochilco-daily-20261217"
+          ]
         }
       ],
       "material_exposure": [
@@ -7566,7 +7914,8 @@
             "cochilco-daily-20261210",
             "cochilco-daily-20261211",
             "cochilco-daily-20261216",
-            "cochilco-daily-20261217"
+            "cochilco-daily-20261217",
+            "cochilco-daily-20261218"
           ]
         },
         {
@@ -7612,7 +7961,8 @@
         "cochilco-daily-20261214",
         "cochilco-daily-20261215",
         "cochilco-daily-20261216",
-        "cochilco-daily-20261217"
+        "cochilco-daily-20261217",
+        "cochilco-daily-20261218"
       ],
       "claimconfidence": {
         "facts": "高：政府公开价格汇编与上市公司原始年报；价格保留真实观察日",
@@ -7621,7 +7971,7 @@
       "decision_checkpoints": [
         {
           "signal": "金属降价传到合格铜箔采购成本",
-          "current_reading": "12月17日铜较16日反弹2.20%，LME铜库存下降0.22%；不升级持续降本判断。",
+          "current_reading": "12月18日铜较17日回落0.22%，LME铜开盘库存增加1.23%；不升级持续降本判断。",
           "upgrade_when": "金属基价持续下降，且实际适用品种的加工费与合同定价窗口支持降价传导。",
           "downgrade_when": "加工费、产品结构、定价时差或认证要求抵消金属降价时，削弱直接降本判断。",
           "decision_use": "分别观察金属基价、加工价值与采购时间窗口；采购端结论还需内部合同。",
@@ -7642,7 +7992,8 @@
             "cochilco-daily-20261210",
             "cochilco-daily-20261211",
             "cochilco-daily-20261216",
-            "cochilco-daily-20261217"
+            "cochilco-daily-20261217",
+            "cochilco-daily-20261218"
           ]
         },
         {

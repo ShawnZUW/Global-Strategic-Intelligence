@@ -1,106 +1,236 @@
 {
   "meta": {
-    "as_of": "2026-12-18",
-    "generated_at": "2026-12-18T08:16:33+08:00",
+    "as_of": "2026-12-19",
+    "generated_at": "2026-12-19T08:22:57+08:00",
     "scope": "面向宁德时代产业投资视角的公开产业观察样本；不代表宁德时代内部口径、实际投资清单或已知业务敞口。",
     "mode": "原始证据核验与产业链因果研究",
-    "update_note": "12月17日AirTrunk维州独家协议新研究，400MW发电及250MW储能功率；Merdeka回购期结束事实单列；12月14日刚果总统原文补证既有暂停，不重复新增；12月17日新增3条金属价格，锂仍15日。",
+    "update_note": "12月18日CEFC风光储融资承诺新披露；回溯16日Yanara Mortlake一期融资关闭及17日Dürr干法全电芯验证；新增3条18日金属观察，锂仍15日。核心钴/镍/负极判断无足够新证据，不升级。",
     "research_audit": {
-      "window": "北京时间12月17日08:16至12月18日08:16约24小时；公告无具体时刻不保证严格窗口；历史补证另标日期",
-      "focus": "AIDC能源、钴政策、印尼镍、负极及行情",
+      "window": "北京时间12月18日08:22至19日08:22约24小时；无具体时刻的18日公告不保证严格窗口；16/17日为历史补证",
+      "focus": "澳洲融资兑现、干法涂布、钴/镍/负极重点和金属价格",
       "checked_sources": [
         {
-          "name": "AirTrunk维州",
-          "url": "https://airtrunk.com/airtrunk-and-european-energy-australia-progress-650mw-of-proposed-renewable-energy-and-storage-projects-in-victoria/",
+          "name": "CEFC半年披露",
+          "url": "https://www.cefc.com.au/media/media-release/cefc-ends-2026-on-a-renewables-high/",
           "status": "成功",
-          "note": "12月17日原始正文，独家协议而非最终合同"
+          "note": "18日原始公告；风光储总承诺，三个项目2GWh另列"
         },
         {
-          "name": "AirTrunk Hunter",
-          "url": "https://airtrunk.com/airtrunk-and-european-energy-australia-advance-1-gigawatt-hunter-renewables-and-storage-partnership/",
+          "name": "Yanara",
+          "url": "https://yanarapower.com/yanara-australia-reaches-financial-close-on-mortlake-energy-hub-stage-1/",
           "status": "成功",
-          "note": "11月12日原始正文，历史背景"
+          "note": "16日融资关闭原始公告；历史补证"
         },
         {
-          "name": "刚果总统府",
-          "url": "https://presidence.cd/uploads/files/DISCOURS%20SUR%20L%E2%80%99ETAT%20DE%20LA%20NATION.pdf",
+          "name": "CEFC项目融资",
+          "url": "https://www.cefc.com.au/media/media-release/yanara-australia-reaches-financial-close-on-mortlake-energy-hub-stage-1/",
           "status": "成功",
-          "note": "12月14日PDF封面及第20页核对"
+          "note": "独立贷款方说明2亿澳元；转引开发商公告不算独立"
         },
         {
-          "name": "ACP",
-          "url": "https://acp.cd/economie/la-rdc-suspend-la-commercialisation-du-cobalt-des-le-30-novembre-2026/",
+          "name": "Dürr",
+          "url": "https://www.durr.com/en/media/news/news-detail/view/duerr-and-univercell-test-dry-coating-technology-for-battery-cells-144220",
           "status": "成功",
-          "note": "11月24日旧通知报道复核"
+          "note": "17日原始合作正文；六个月验证"
+        },
+        {
+          "name": "Wiley开放综述",
+          "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202406011",
+          "status": "成功",
+          "note": "2025年机理研究；非设备独立测试"
         },
         {
           "name": "Cochilco",
-          "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17212/rueda-17-12-2026.pdf",
+          "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17214/rueda-18-12-2026.pdf",
           "status": "成功",
-          "note": "12月17日PDF文字及图像；锂仍15日"
-        },
-        {
-          "name": "Cochilco",
-          "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17211/rueda-16-12-2026.pdf",
-          "status": "成功",
-          "note": "16日PDF文字及图像"
-        },
-        {
-          "name": "Merdeka",
-          "url": "https://assets.merdekabattery.com/dist/documents/220.%20KI_Berakhirnya%20Periode%20Pelaksanaan%20Buyback_1712.pdf",
-          "status": "成功",
-          "note": "两页图像：回购期结束，无金额或实产信息"
-        },
-        {
-          "name": "Merdeka目录",
-          "url": "https://merdekabattery.com/en/investor/announcements/information-disclosure",
-          "status": "成功",
-          "note": "最新12月17日"
+          "note": "18日PDF及页面图像，三个报价；锂15日"
         },
         {
           "name": "Syrah",
           "url": "https://www.syrahresources.com.au/news",
           "status": "成功",
-          "note": "可见最新12月13日"
+          "note": "最新可见13日"
         },
         {
           "name": "NOVONIX",
           "url": "https://ir.novonixgroup.com/news-events/news-releases",
-          "status": "成功",
-          "note": "可见最新11月18日"
-        },
-        {
-          "name": "Amprius",
-          "url": "https://ir.amprius.com/news-events/press-releases/detail/179/amprius-advances-u-s-manufacturing-for-high-performance-ndaa-compliant-batteries",
-          "status": "成功",
-          "note": "16日硅负极试验线披露；未深入纳入研究"
-        },
-        {
-          "name": "Caterpillar",
-          "url": "https://www.cat.com/en_US/news/machine-press-releases/new-cat-6060-electric-mining-shovel-helps-mines-lower-emissions-boost-productivity.html",
           "status": "失败",
-          "note": "直连失败"
+          "note": "直连失败，搜索未取得新相关披露"
         },
         {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/africa/congo-restricts-exports-45-copper-cobalt-firms-over-fuel-use-2026-12-15/",
+          "name": "Merdeka",
+          "url": "https://merdekabattery.com/en/investor/announcements/information-disclosure",
+          "status": "成功",
+          "note": "可见最新17日回购期结束"
+        },
+        {
+          "name": "ACP",
+          "url": "https://acp.cd/economie/la-rdc-suspend-la-commercialisation-du-cobalt-des-le-30-novembre-2026/",
+          "status": "成功",
+          "note": "旧通知复核；公开搜索无新恢复原件"
+        },
+        {
+          "name": "ACP",
+          "url": "https://acp.cd/economie/partenariat-rdc-usa-des-resultats-tangibles-evoques-a-kinshasa-par-le-ministere-de-leconomie/",
           "status": "部分可读",
-          "note": "海关通知仍为报道，未取得原件"
+          "note": "18日公开索引有合作表述，未获得恢复决定，不入结论"
+        },
+        {
+          "name": "西澳政府",
+          "url": "https://www.wa.gov.au/government/announcements/preferred-proponent-selected-kalgoorlie-vanadium-battery-energy-storage-system",
+          "status": "部分可读",
+          "note": "14日公开索引正文；首选开发商，未深查融资，不入结论"
+        },
+        {
+          "name": "RSC",
+          "url": "https://pubs.rsc.org/en/content/articlehtml/2026/mh/d5mh02484f",
+          "status": "部分可读",
+          "note": "索引可见，直接访问失败，不作为新证据"
         },
         {
           "name": "Pages",
           "url": "https://shawnzuw.github.io/Global-Strategic-Intelligence/",
           "status": "失败",
-          "note": "发布前网页与两个JSON入口未取得"
+          "note": "网页及两个JSON预检均无法访问"
         }
       ],
-      "social": "公开索引查询目录CATL及Benchmark X账号，未取得可读原帖；其余未检查",
-      "coverage": "未全扫136机构；读取独立feed快照2026-12-17T03:30:36Z：40/45成功，750线索，25首次发现；其余候选未全面核验",
-      "prices": "三个12月17日新观察；12月15日锂重复引用不新增",
-      "limitations": "Pages及两个JSON发布前访问失败；本地GitHub DNS失败，原Python脚本未执行，使用JS结构、引用、价格与保留断言。"
+      "social": "公开搜索目录CATL账号，未取得可读原帖；其他未检查",
+      "coverage": "独立feed快照2026-12-18T02:42:17Z，40/45成功，758线索，28首次发现；未全扫136机构。另检索印尼分矿种许可及钴恢复，未取得新相关原件。",
+      "prices": "新增3个18日现金参考价；碳酸锂仍15日，历史17/18日快照合并按品种日期单位去重",
+      "limitations": "本地git DNS失败，未执行原Python校验，按脚本JS断言；Pages预检网页及两个JSON均不可访问，需区分提交与网页验收。"
     }
   },
   "events": [
+    {
+      "id": "cefc-renewables-financing-h1-20261218",
+      "category": "供需平衡",
+      "title": "澳洲CEFC披露FY27上半年超过6.7亿澳元新能源融资承诺",
+      "summary": "12月18日CEFC披露对大型风光及储能项目承诺超过6.7亿澳元；涉及多个州和项目，非单独储能融资。另列昆州、新州两个光储及一个独立储能项目合计超过900MW发电及2GWh储能。",
+      "impact": "条件性研判：针对融资缺口的公共资本可促进已有收入安排的项目进入建设；承诺不等于提款或设备订单。",
+      "action": "跟踪项目级融资关闭、采购、并网验收，避免汇总承诺与项目规模重复累计。",
+      "entity": "Clean Energy Finance Corporation",
+      "country": "澳大利亚",
+      "published_at": "2026-12-18",
+      "event_date": null,
+      "priority": "P1",
+      "evidence_level": "官方原文",
+      "source_name": "CEFC",
+      "source_url": "https://www.cefc.com.au/media/media-release/cefc-ends-2026-on-a-renewables-high/",
+      "source_ids": [
+        "cefc-fy27-h1-20261218"
+      ],
+      "verified_at": "2026-12-19T08:22:57+08:00",
+      "metrics": [
+        {
+          "label": "FY27上半年风光储融资承诺",
+          "value": "超过670",
+          "unit": "百万澳元"
+        },
+        {
+          "label": "所列三个昆州/新州项目储能容量",
+          "value": "2",
+          "unit": "GWh"
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "id": "yanara-mortlake-financial-close-20261216",
+      "category": "竞争与合作",
+      "title": "Mortlake一期光储项目披露融资关闭：316MW/4.5小时",
+      "summary": "12月16日Yanara披露一期11亿澳元项目完成融资关闭，债务融资包7.29亿澳元，包含CEFC的2亿澳元；15年购能合同支持融资。储能316MW×4.5小时，名义计算1422MWh；2027年1月计划推进建设、2029年初目标商业运行。",
+      "impact": "条件性研判：融资关闭提高项目兑现成熟度，但未确认电芯化学体系、供应商或实际提款。",
+      "action": "按同一项目ID核验设备合同、施工、性能验收和回款；二期CIS入选不与一期融资关闭混计。",
+      "entity": "Yanara / CEFC",
+      "country": "澳大利亚",
+      "published_at": "2026-12-16",
+      "event_date": null,
+      "priority": "P1",
+      "evidence_level": "企业披露",
+      "source_name": "Yanara",
+      "source_url": "https://yanarapower.com/yanara-australia-reaches-financial-close-on-mortlake-energy-hub-stage-1/",
+      "source_ids": [
+        "yanara-mortlake-close-20261216",
+        "cefc-mortlake-close-20261216",
+        "cefc-fy27-h1-20261218"
+      ],
+      "verified_at": "2026-12-19T08:22:57+08:00",
+      "metrics": [
+        {
+          "label": "一期项目投资",
+          "value": "1100",
+          "unit": "百万澳元"
+        },
+        {
+          "label": "债务融资包",
+          "value": "729",
+          "unit": "百万澳元"
+        },
+        {
+          "label": "其中CEFC融资",
+          "value": "200",
+          "unit": "百万澳元"
+        },
+        {
+          "label": "储能功率",
+          "value": "316",
+          "unit": "MW"
+        },
+        {
+          "label": "名义储能时长",
+          "value": "4.5",
+          "unit": "小时"
+        },
+        {
+          "label": "按功率时长计算的名义容量",
+          "value": "1422",
+          "unit": "MWh"
+        },
+        {
+          "label": "购能合同期限",
+          "value": "15",
+          "unit": "年"
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "id": "durr-univercell-dry-electrode-validation-20261217",
+      "category": "技术突破",
+      "title": "Dürr与UniverCell启动六个月干法涂布至成品电芯验证",
+      "summary": "12月17日Dürr披露双方从先前中试转向为期六个月的开发验证，先测试LFP电极，再在工艺验证后扩展NMC，覆盖成品圆柱电芯。企业称涂布方案占地约减少65%，未披露实际量产合格率或电芯成本。",
+      "impact": "条件性研判：若同等电芯性能及制造良率成立，取消溶剂干燥回收可降低部分设备、能源及厂房需求；粘结剂、精密辊压和在线质量控制的重要性可能提高。",
+      "action": "比较相同配方、负载及产线吞吐下的合格kWh成本、实际能耗、长卷良率和全电芯寿命。",
+      "entity": "Dürr / UniverCell",
+      "country": "德国",
+      "published_at": "2026-12-17",
+      "event_date": null,
+      "priority": "P1",
+      "evidence_level": "企业披露",
+      "source_name": "Dürr",
+      "source_url": "https://www.durr.com/en/media/news/news-detail/view/duerr-and-univercell-test-dry-coating-technology-for-battery-cells-144220",
+      "source_ids": [
+        "durr-univercell-dry-20261217",
+        "schumm-dry-electrode-20250506"
+      ],
+      "verified_at": "2026-12-19T08:22:57+08:00",
+      "metrics": [
+        {
+          "label": "开发验证计划周期",
+          "value": "6",
+          "unit": "月"
+        },
+        {
+          "label": "企业宣称涂布方案占地减少",
+          "value": "约65",
+          "unit": "%"
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
     {
       "id": "airtrunk-victoria-renewable-storage-exclusivity-20261217",
       "category": "竞争与合作",
@@ -3250,18 +3380,18 @@
   "prices": [
     {
       "material": "铜 · LME现货",
-      "value": 11892.5,
+      "value": 11866,
       "unit": "美元/吨",
-      "date": "2026-12-17",
-      "change_pct": 2.2,
-      "comparison_basis": "2026-12-17与2026-12-16同口径实际观察值重算；LME现金参考价",
-      "source_name": "Cochilco La Rueda 2026-12-17",
-      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17212/rueda-17-12-2026.pdf",
-      "source_id": "cochilco-daily-20261217",
-      "source_doc_date": "2026-12-17",
-      "comparison_date": "2026-12-16",
+      "date": "2026-12-18",
+      "change_pct": -0.22,
+      "comparison_basis": "2026-12-18与2026-12-17同口径实际观察值重算；LME现金参考价",
+      "source_name": "Cochilco La Rueda 2026-12-18",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17214/rueda-18-12-2026.pdf",
+      "source_id": "cochilco-daily-20261218",
+      "source_doc_date": "2026-12-18",
+      "comparison_date": "2026-12-17",
       "series_id": "copper-lme-cash",
-      "verified_at": "2026-12-18T08:16:33+08:00",
+      "verified_at": "2026-12-19T08:22:57+08:00",
       "market_basis": "LME现货金属铜；Cochilco公开汇编，非盘中行情。",
       "cost_transmission": "铜金属基价 → 铜箔基价；实际采购还叠加加工费、规格及定价窗口。材料厂营运资金和库存敞口可能与金属价格同向变化。",
       "related_insight_id": "copper-price-foil-conversion-working-capital",
@@ -3273,18 +3403,18 @@
     },
     {
       "material": "铝 · LME现货",
-      "value": 2872.5,
+      "value": 2925,
       "unit": "美元/吨",
-      "date": "2026-12-17",
-      "change_pct": -1.79,
-      "comparison_basis": "2026-12-17与2026-12-16同口径实际观察值重算；LME现金参考价",
-      "source_name": "Cochilco La Rueda 2026-12-17",
-      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17212/rueda-17-12-2026.pdf",
-      "source_id": "cochilco-daily-20261217",
-      "source_doc_date": "2026-12-17",
-      "comparison_date": "2026-12-16",
+      "date": "2026-12-18",
+      "change_pct": 1.83,
+      "comparison_basis": "2026-12-18与2026-12-17同口径实际观察值重算；LME现金参考价",
+      "source_name": "Cochilco La Rueda 2026-12-18",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17214/rueda-18-12-2026.pdf",
+      "source_id": "cochilco-daily-20261218",
+      "source_doc_date": "2026-12-18",
+      "comparison_date": "2026-12-17",
       "series_id": "aluminium-lme-cash",
-      "verified_at": "2026-12-18T08:16:33+08:00",
+      "verified_at": "2026-12-19T08:22:57+08:00",
       "market_basis": "LME现货金属铝；不能直接当作电池铝箔或结构件报价。",
       "cost_transmission": "铝金属基价 → 适用集流体、壳体与结构件成本；电池级质量、表面处理、加工费与采购周期决定实际传导。",
       "chain_route": "lfp",
@@ -3297,18 +3427,18 @@
     },
     {
       "material": "镍 · LME现货",
-      "value": 14925,
+      "value": 14805,
       "unit": "美元/吨",
-      "date": "2026-12-17",
-      "change_pct": 0.64,
-      "comparison_basis": "2026-12-17与2026-12-16同口径实际观察值重算；LME现金参考价",
-      "source_name": "Cochilco La Rueda 2026-12-17",
-      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17212/rueda-17-12-2026.pdf",
-      "source_id": "cochilco-daily-20261217",
-      "source_doc_date": "2026-12-17",
-      "comparison_date": "2026-12-16",
+      "date": "2026-12-18",
+      "change_pct": -0.8,
+      "comparison_basis": "2026-12-18与2026-12-17同口径实际观察值重算；LME现金参考价",
+      "source_name": "Cochilco La Rueda 2026-12-18",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17214/rueda-18-12-2026.pdf",
+      "source_id": "cochilco-daily-20261218",
+      "source_doc_date": "2026-12-18",
+      "comparison_date": "2026-12-17",
       "series_id": "nickel-lme-cash",
-      "verified_at": "2026-12-18T08:16:33+08:00",
+      "verified_at": "2026-12-19T08:22:57+08:00",
       "market_basis": "LME现货金属镍；与MHP、镍铁或电池级硫酸镍规格不同。",
       "cost_transmission": "镍市场变化需经中间品计价、杂质控制和硫酸盐转化传到三元前驱体；不能把金属镍报价直接作为NMC原料采购价。",
       "related_insight_id": "eu-indonesia-three-chains",
@@ -5659,6 +5789,118 @@
       "note": "发布前网页与两个JSON入口未取得",
       "category": "本轮研究审计",
       "last_checked": "2026-12-18T08:16:33+08:00"
+    },
+    {
+      "name": "CEFC半年披露",
+      "url": "https://www.cefc.com.au/media/media-release/cefc-ends-2026-on-a-renewables-high/",
+      "status": "成功",
+      "note": "18日原始公告；风光储总承诺，三个项目2GWh另列",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-19T08:22:57+08:00"
+    },
+    {
+      "name": "Yanara",
+      "url": "https://yanarapower.com/yanara-australia-reaches-financial-close-on-mortlake-energy-hub-stage-1/",
+      "status": "成功",
+      "note": "16日融资关闭原始公告；历史补证",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-19T08:22:57+08:00"
+    },
+    {
+      "name": "CEFC项目融资",
+      "url": "https://www.cefc.com.au/media/media-release/yanara-australia-reaches-financial-close-on-mortlake-energy-hub-stage-1/",
+      "status": "成功",
+      "note": "独立贷款方说明2亿澳元；转引开发商公告不算独立",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-19T08:22:57+08:00"
+    },
+    {
+      "name": "Dürr",
+      "url": "https://www.durr.com/en/media/news/news-detail/view/duerr-and-univercell-test-dry-coating-technology-for-battery-cells-144220",
+      "status": "成功",
+      "note": "17日原始合作正文；六个月验证",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-19T08:22:57+08:00"
+    },
+    {
+      "name": "Wiley开放综述",
+      "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202406011",
+      "status": "成功",
+      "note": "2025年机理研究；非设备独立测试",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-19T08:22:57+08:00"
+    },
+    {
+      "name": "Cochilco",
+      "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17214/rueda-18-12-2026.pdf",
+      "status": "成功",
+      "note": "18日PDF及页面图像，三个报价；锂15日",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-19T08:22:57+08:00"
+    },
+    {
+      "name": "Syrah",
+      "url": "https://www.syrahresources.com.au/news",
+      "status": "成功",
+      "note": "最新可见13日",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-19T08:22:57+08:00"
+    },
+    {
+      "name": "NOVONIX",
+      "url": "https://ir.novonixgroup.com/news-events/news-releases",
+      "status": "失败",
+      "note": "直连失败，搜索未取得新相关披露",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-19T08:22:57+08:00"
+    },
+    {
+      "name": "Merdeka",
+      "url": "https://merdekabattery.com/en/investor/announcements/information-disclosure",
+      "status": "成功",
+      "note": "可见最新17日回购期结束",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-19T08:22:57+08:00"
+    },
+    {
+      "name": "ACP",
+      "url": "https://acp.cd/economie/la-rdc-suspend-la-commercialisation-du-cobalt-des-le-30-novembre-2026/",
+      "status": "成功",
+      "note": "旧通知复核；公开搜索无新恢复原件",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-19T08:22:57+08:00"
+    },
+    {
+      "name": "ACP",
+      "url": "https://acp.cd/economie/partenariat-rdc-usa-des-resultats-tangibles-evoques-a-kinshasa-par-le-ministere-de-leconomie/",
+      "status": "部分可读",
+      "note": "18日公开索引有合作表述，未获得恢复决定，不入结论",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-19T08:22:57+08:00"
+    },
+    {
+      "name": "西澳政府",
+      "url": "https://www.wa.gov.au/government/announcements/preferred-proponent-selected-kalgoorlie-vanadium-battery-energy-storage-system",
+      "status": "部分可读",
+      "note": "14日公开索引正文；首选开发商，未深查融资，不入结论",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-19T08:22:57+08:00"
+    },
+    {
+      "name": "RSC",
+      "url": "https://pubs.rsc.org/en/content/articlehtml/2026/mh/d5mh02484f",
+      "status": "部分可读",
+      "note": "索引可见，直接访问失败，不作为新证据",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-19T08:22:57+08:00"
+    },
+    {
+      "name": "Pages",
+      "url": "https://shawnzuw.github.io/Global-Strategic-Intelligence/",
+      "status": "失败",
+      "note": "网页及两个JSON预检均无法访问",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-19T08:22:57+08:00"
     }
   ],
   "price_history": [
@@ -6975,6 +7217,77 @@
       "comparison_date": "2026-12-16",
       "series_id": "nickel-lme-cash",
       "verified_at": "2026-12-18T08:16:33+08:00",
+      "market_basis": "LME现货金属镍；与MHP、镍铁或电池级硫酸镍规格不同。",
+      "cost_transmission": "镍市场变化需经中间品计价、杂质控制和硫酸盐转化传到三元前驱体；不能把金属镍报价直接作为NMC原料采购价。",
+      "related_insight_id": "eu-indonesia-three-chains",
+      "chain_route": "nmc",
+      "chain_node_ids": [
+        "ncm_salts",
+        "hpal",
+        "pcam"
+      ]
+    },
+    {
+      "material": "铜 · LME现货",
+      "value": 11866,
+      "unit": "美元/吨",
+      "date": "2026-12-18",
+      "change_pct": -0.22,
+      "comparison_basis": "2026-12-18与2026-12-17同口径实际观察值重算；LME现金参考价",
+      "source_name": "Cochilco La Rueda 2026-12-18",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17214/rueda-18-12-2026.pdf",
+      "source_id": "cochilco-daily-20261218",
+      "source_doc_date": "2026-12-18",
+      "comparison_date": "2026-12-17",
+      "series_id": "copper-lme-cash",
+      "verified_at": "2026-12-19T08:22:57+08:00",
+      "market_basis": "LME现货金属铜；Cochilco公开汇编，非盘中行情。",
+      "cost_transmission": "铜金属基价 → 铜箔基价；实际采购还叠加加工费、规格及定价窗口。材料厂营运资金和库存敞口可能与金属价格同向变化。",
+      "related_insight_id": "copper-price-foil-conversion-working-capital",
+      "chain_route": "lfp",
+      "chain_node_ids": [
+        "collectors",
+        "cu_al_feed"
+      ]
+    },
+    {
+      "material": "铝 · LME现货",
+      "value": 2925,
+      "unit": "美元/吨",
+      "date": "2026-12-18",
+      "change_pct": 1.83,
+      "comparison_basis": "2026-12-18与2026-12-17同口径实际观察值重算；LME现金参考价",
+      "source_name": "Cochilco La Rueda 2026-12-18",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17214/rueda-18-12-2026.pdf",
+      "source_id": "cochilco-daily-20261218",
+      "source_doc_date": "2026-12-18",
+      "comparison_date": "2026-12-17",
+      "series_id": "aluminium-lme-cash",
+      "verified_at": "2026-12-19T08:22:57+08:00",
+      "market_basis": "LME现货金属铝；不能直接当作电池铝箔或结构件报价。",
+      "cost_transmission": "铝金属基价 → 适用集流体、壳体与结构件成本；电池级质量、表面处理、加工费与采购周期决定实际传导。",
+      "chain_route": "lfp",
+      "chain_node_ids": [
+        "collectors",
+        "cu_al_feed",
+        "ev_pack"
+      ],
+      "related_insight_id": "copper-price-foil-conversion-working-capital"
+    },
+    {
+      "material": "镍 · LME现货",
+      "value": 14805,
+      "unit": "美元/吨",
+      "date": "2026-12-18",
+      "change_pct": -0.8,
+      "comparison_basis": "2026-12-18与2026-12-17同口径实际观察值重算；LME现金参考价",
+      "source_name": "Cochilco La Rueda 2026-12-18",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17214/rueda-18-12-2026.pdf",
+      "source_id": "cochilco-daily-20261218",
+      "source_doc_date": "2026-12-18",
+      "comparison_date": "2026-12-17",
+      "series_id": "nickel-lme-cash",
+      "verified_at": "2026-12-19T08:22:57+08:00",
       "market_basis": "LME现货金属镍；与MHP、镍铁或电池级硫酸镍规格不同。",
       "cost_transmission": "镍市场变化需经中间品计价、杂质控制和硫酸盐转化传到三元前驱体；不能把金属镍报价直接作为NMC原料采购价。",
       "related_insight_id": "eu-indonesia-three-chains",
