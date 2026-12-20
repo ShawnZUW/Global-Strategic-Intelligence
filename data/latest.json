@@ -1,106 +1,215 @@
 {
   "meta": {
-    "as_of": "2026-12-19",
-    "generated_at": "2026-12-19T08:22:57+08:00",
+    "as_of": "2026-12-20",
+    "generated_at": "2026-12-20T08:44:56+08:00",
     "scope": "面向宁德时代产业投资视角的公开产业观察样本；不代表宁德时代内部口径、实际投资清单或已知业务敞口。",
     "mode": "原始证据核验与产业链因果研究",
-    "update_note": "12月18日CEFC风光储融资承诺新披露；回溯16日Yanara Mortlake一期融资关闭及17日Dürr干法全电芯验证；新增3条18日金属观察，锂仍15日。核心钴/镍/负极判断无足够新证据，不升级。",
+    "update_note": "本轮回溯12月9日贲安数据中心钠电投运公告及10月23日菏泽背景，补录12月18日Cochilco周报区域库存及现货溢价。两项既有深度分析更新；没有确认严格24小时内可入结论的新增原始披露。刚果放射性调查为官方通讯社引述，未取得会议纪要原件，不入结论；钴、镍、海外负极商业判断不升级。无新同口径价格。",
     "research_audit": {
-      "window": "北京时间12月18日08:22至19日08:22约24小时；无具体时刻的18日公告不保证严格窗口；16/17日为历史补证",
-      "focus": "澳洲融资兑现、干法涂布、钴/镍/负极重点和金属价格",
+      "window": "北京时间2026-12-19 08:44至2026-12-20 08:44；12月18日周报与9日企业公告是历史补证，19日ACP未提供具体发布时刻",
+      "focus": "钠电园区侧调度及区域铜交付、钴/镍/海外负极",
       "checked_sources": [
         {
-          "name": "CEFC半年披露",
-          "url": "https://www.cefc.com.au/media/media-release/cefc-ends-2026-on-a-renewables-high/",
+          "name": "贲安能源项目公告",
+          "url": "https://www.benanenergy.com/cn/site/news-detail/196",
           "status": "成功",
-          "note": "18日原始公告；风光储总承诺，三个项目2GWh另列"
+          "note": "12月9日原始披露；历史补录，性能为企业自述"
         },
         {
-          "name": "Yanara",
-          "url": "https://yanarapower.com/yanara-australia-reaches-financial-close-on-mortlake-energy-hub-stage-1/",
+          "name": "贲安能源菏泽公告",
+          "url": "https://www.benanenergy.com/cn/site/news-detail/195",
           "status": "成功",
-          "note": "16日融资关闭原始公告；历史补证"
+          "note": "10月23日不同项目原始披露，背景证据"
         },
         {
-          "name": "CEFC项目融资",
-          "url": "https://www.cefc.com.au/media/media-release/yanara-australia-reaches-financial-close-on-mortlake-energy-hub-stage-1/",
+          "name": "任丘设备招标",
+          "url": "https://ggzyfw.beijing.gov.cn/xtgghbzbgg/20260807/5659674.html",
           "status": "成功",
-          "note": "独立贷款方说明2亿澳元；转引开发商公告不算独立"
+          "note": "8月7日官方原文；核对40MWh钠电标段"
         },
         {
-          "name": "Dürr",
-          "url": "https://www.durr.com/en/media/news/news-detail/view/duerr-and-univercell-test-dry-coating-technology-for-battery-cells-144220",
+          "name": "pv magazine",
+          "url": "https://www.pv-magazine.com/2026/12/18/sodium-ion-battery-storage-enters-chinas-data-center-market/",
           "status": "成功",
-          "note": "17日原始合作正文；六个月验证"
+          "note": "12月18日媒体线索，非独立性能核验"
         },
         {
-          "name": "Wiley开放综述",
-          "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202406011",
+          "name": "Cochilco周报",
+          "url": "https://www.cochilco.cl/web/download/1006/2026/17215/informe-del-mercado-internacional-del-cobre-semana-del-14-al-18-de-diciembre-de-2026.pdf",
           "status": "成功",
-          "note": "2025年机理研究；非设备独立测试"
+          "note": "18日两页PDF及图像；区域库存和现货升水"
         },
         {
-          "name": "Cochilco",
+          "name": "Cochilco前周摘要",
+          "url": "https://www.cochilco.cl/web/informe-del-mercado-internacional-del-cobre-semana-del-7-al-11-de-diciembre-de-2026/",
+          "status": "成功",
+          "note": "11日摘要可读"
+        },
+        {
+          "name": "Cochilco日度索引",
+          "url": "https://www.cochilco.cl/web/la-rueda-diaria/",
+          "status": "成功",
+          "note": "最新可见18日"
+        },
+        {
+          "name": "Cochilco日报",
           "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17214/rueda-18-12-2026.pdf",
           "status": "成功",
-          "note": "18日PDF及页面图像，三个报价；锂15日"
+          "note": "直连首次失败，经官方索引链接成功读取同一原件及图像；无新报价"
         },
         {
           "name": "Syrah",
           "url": "https://www.syrahresources.com.au/news",
           "status": "成功",
-          "note": "最新可见13日"
+          "note": "最新可见13日；无新客户认证"
         },
         {
           "name": "NOVONIX",
           "url": "https://ir.novonixgroup.com/news-events/news-releases",
-          "status": "失败",
-          "note": "直连失败，搜索未取得新相关披露"
+          "status": "成功",
+          "note": "最新可见11月18日，访问恢复"
         },
         {
           "name": "Merdeka",
           "url": "https://merdekabattery.com/en/investor/announcements/information-disclosure",
           "status": "成功",
-          "note": "可见最新17日回购期结束"
+          "note": "披露目录可读；未获得新增实产证据"
         },
         {
-          "name": "ACP",
+          "name": "ACP钴通知",
           "url": "https://acp.cd/economie/la-rdc-suspend-la-commercialisation-du-cobalt-des-le-30-novembre-2026/",
           "status": "成功",
-          "note": "旧通知复核；公开搜索无新恢复原件"
+          "note": "既有通知报道可读；未取得恢复原件"
         },
         {
-          "name": "ACP",
-          "url": "https://acp.cd/economie/partenariat-rdc-usa-des-resultats-tangibles-evoques-a-kinshasa-par-le-ministere-de-leconomie/",
-          "status": "部分可读",
-          "note": "18日公开索引有合作表述，未获得恢复决定，不入结论"
+          "name": "ACP监管线索",
+          "url": "https://acp.cd/nation/mines-le-president-tshisekedi-ordonne-une-enquete-sur-la-presence-presumee-de-substances-radioactives/",
+          "status": "成功",
+          "note": "19日官方通讯社引述18日部长会议，调查涉嫌放射性物质；不认定污染或新增出口限制，未取得会议原件"
         },
         {
-          "name": "西澳政府",
-          "url": "https://www.wa.gov.au/government/announcements/preferred-proponent-selected-kalgoorlie-vanadium-battery-energy-storage-system",
-          "status": "部分可读",
-          "note": "14日公开索引正文；首选开发商，未深查融资，不入结论"
+          "name": "刚果总统府",
+          "url": "https://presidence.cd/actualiteune-detail/actualite/le_chef_de_letat_felix_antoine_tshisekedi_tshilombo_preside_ce_vendredi_18_decembre_2026_a_la_cite_de_lunion_africaine_la_105_reunion_du_conseil_des_ministres",
+          "status": "成功",
+          "note": "会议日期确认，网页不含调查指令细节"
         },
         {
-          "name": "RSC",
-          "url": "https://pubs.rsc.org/en/content/articlehtml/2026/mh/d5mh02484f",
+          "name": "刚果总理府",
+          "url": "https://www.primature.gouv.cd/compte-rendu-conseils-des-ministres/",
+          "status": "成功",
+          "note": "会议纪要索引可见最新11月20日，未取得12月18日纪要"
+        },
+        {
+          "name": "Nature Communications",
+          "url": "https://www.nature.com/articles/s41467-026-75910-z",
           "status": "部分可读",
-          "note": "索引可见，直接访问失败，不作为新证据"
+          "note": "7月30日研究搜索摘要可见，直连失败，不纳入结论"
+        },
+        {
+          "name": "SMM镍矿周报",
+          "url": "https://news.metal.com/newscontent/2S75BJA2KI2OVTIERCHURIYKN3BAN6CADFZFB5Y-nickel-ore-weekly-review-philippine-ore-prices-under-pressure-and-pulling-back-indonesias-saprolite-ore-sees-marginal-recovery-december-14%E2%80%93december-18",
+          "status": "成功",
+          "note": "专业市场线索；未取得ESDM新价格决定原件，未纳入价格序列或升级许可判断"
+        },
+        {
+          "name": "CATL",
+          "url": "https://www.catl.com/en/news/",
+          "status": "成功",
+          "note": "官网目录可读"
         },
         {
           "name": "Pages",
           "url": "https://shawnzuw.github.io/Global-Strategic-Intelligence/",
           "status": "失败",
-          "note": "网页及两个JSON预检均无法访问"
+          "note": "网页及两个JSON预检不可访问"
         }
       ],
-      "social": "公开搜索目录CATL账号，未取得可读原帖；其他未检查",
-      "coverage": "独立feed快照2026-12-18T02:42:17Z，40/45成功，758线索，28首次发现；未全扫136机构。另检索印尼分矿种许可及钴恢复，未取得新相关原件。",
-      "prices": "新增3个18日现金参考价；碳酸锂仍15日，历史17/18日快照合并按品种日期单位去重",
-      "limitations": "本地git DNS失败，未执行原Python校验，按脚本JS断言；Pages预检网页及两个JSON均不可访问，需区分提交与网页验收。"
+      "social": "公开搜索目录CATL @catl_official，未获得可读相关原帖；其他账号未检查",
+      "coverage": "独立feed 2026-12-19T02:38:40Z；38/45成功、762累计线索、23首次发现；未全扫136机构。未取得20日采集快照。",
+      "prices": "18日原PDF复核，铜铝镍观察仍18日，锂仍15日；18/19日历史快照合并去重，无新增价点。",
+      "limitations": "本地Git DNS解析失败，不能在原仓库直接运行Python校验；根据已读脚本执行JS断言。Pages预检三入口不可读，提交与线上验收分别报告。"
     }
   },
   "events": [
+    {
+      "id": "benan-aidc-sodium-dispatch-20261209",
+      "category": "竞争与合作",
+      "title": "贲安能源披露4.5MW/9.44MWh聚阴离子钠电数据中心项目已接入日常调度",
+      "summary": "12月9日贲安能源公告华东在运营数据中心项目已接入既有10kV配电系统，配置4套2.36MWh电池舱和2套2.25MW升压变流舱，用于分时电价管理与需求响应；企业称投运近两个月，未披露准确投运日、客户或独立长期运行数据。12月18日专业媒体报道为发现线索，不是新投运。",
+      "impact": "条件性研判：竞争者已披露园区侧钠电调度案例，提示区别于UPS的商业场景；系统效率、寿命、质保及真实收益仍须同工况验证。",
+      "action": "核验AC侧有效放电、辅助能耗、需量收益、可用率、故障隔离与客户验收；与同场景LFP比较，不能按企业性能自述测算CATL份额。",
+      "entity": "贲安能源",
+      "country": "中国",
+      "published_at": "2026-12-09",
+      "event_date": null,
+      "priority": "P1",
+      "evidence_level": "企业披露",
+      "source_name": "贲安能源",
+      "source_url": "https://www.benanenergy.com/cn/site/news-detail/196",
+      "source_ids": [
+        "benan-aidc-sodium-20261209"
+      ],
+      "verified_at": "2026-12-20T08:44:56+08:00",
+      "metrics": [
+        {
+          "label": "系统功率",
+          "value": "4.5",
+          "unit": "MW"
+        },
+        {
+          "label": "系统名义容量",
+          "value": "9.44",
+          "unit": "MWh"
+        },
+        {
+          "label": "接入电压",
+          "value": "10",
+          "unit": "kV"
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "id": "cochilco-copper-weekly-20261218",
+      "category": "原材料",
+      "title": "Cochilco周报：三交易所铜库存分布分化，洋山即期交付溢价仍高",
+      "summary": "12月18日周报列示三交易所合计库存1125495吨，周减2989吨；LME开盘库存345150吨（18日）、COMEX库存740839吨（17日）、SHFE库存39506吨（18日）。上海占合计约3.5%，周报称17日洋山即期交付溢价420美元/吨；不代表全部中国库存或采购报价。周末铜价约5.38美元/磅，已由日价记录覆盖。",
+      "impact": "条件性研判：全球参考价回落不保证中国即期交付同步宽松；区域库存、到港及加工报价可能使铜箔采购成本与LME方向偏离。",
+      "action": "跟踪同口径洋山升水、到港、铜箔加工费与定价窗口；不把交易所库存当企业库存。",
+      "entity": "Cochilco",
+      "country": "全球 / 中国",
+      "published_at": "2026-12-18",
+      "event_date": null,
+      "priority": "P1",
+      "evidence_level": "研究报告",
+      "source_name": "Cochilco",
+      "source_url": "https://www.cochilco.cl/web/download/1006/2026/17215/informe-del-mercado-internacional-del-cobre-semana-del-14-al-18-de-diciembre-de-2026.pdf",
+      "source_ids": [
+        "cochilco-weekly-20261218",
+        "cochilco-daily-20261218"
+      ],
+      "verified_at": "2026-12-20T08:44:56+08:00",
+      "metrics": [
+        {
+          "label": "三交易所库存合计（不同观察日）",
+          "value": "1125495",
+          "unit": "吨"
+        },
+        {
+          "label": "周度合计变动",
+          "value": "-2989",
+          "unit": "吨"
+        },
+        {
+          "label": "17日洋山即期交付溢价（周报）",
+          "value": "420",
+          "unit": "美元/吨"
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
     {
       "id": "cefc-renewables-financing-h1-20261218",
       "category": "供需平衡",
@@ -5901,6 +6010,158 @@
       "note": "网页及两个JSON预检均无法访问",
       "category": "研究访问审计",
       "last_checked": "2026-12-19T08:22:57+08:00"
+    },
+    {
+      "name": "贲安能源项目公告",
+      "url": "https://www.benanenergy.com/cn/site/news-detail/196",
+      "status": "成功",
+      "note": "12月9日原始披露；历史补录，性能为企业自述",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-20T08:44:56+08:00"
+    },
+    {
+      "name": "贲安能源菏泽公告",
+      "url": "https://www.benanenergy.com/cn/site/news-detail/195",
+      "status": "成功",
+      "note": "10月23日不同项目原始披露，背景证据",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-20T08:44:56+08:00"
+    },
+    {
+      "name": "任丘设备招标",
+      "url": "https://ggzyfw.beijing.gov.cn/xtgghbzbgg/20260807/5659674.html",
+      "status": "成功",
+      "note": "8月7日官方原文；核对40MWh钠电标段",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-20T08:44:56+08:00"
+    },
+    {
+      "name": "pv magazine",
+      "url": "https://www.pv-magazine.com/2026/12/18/sodium-ion-battery-storage-enters-chinas-data-center-market/",
+      "status": "成功",
+      "note": "12月18日媒体线索，非独立性能核验",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-20T08:44:56+08:00"
+    },
+    {
+      "name": "Cochilco周报",
+      "url": "https://www.cochilco.cl/web/download/1006/2026/17215/informe-del-mercado-internacional-del-cobre-semana-del-14-al-18-de-diciembre-de-2026.pdf",
+      "status": "成功",
+      "note": "18日两页PDF及图像；区域库存和现货升水",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-20T08:44:56+08:00"
+    },
+    {
+      "name": "Cochilco前周摘要",
+      "url": "https://www.cochilco.cl/web/informe-del-mercado-internacional-del-cobre-semana-del-7-al-11-de-diciembre-de-2026/",
+      "status": "成功",
+      "note": "11日摘要可读",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-20T08:44:56+08:00"
+    },
+    {
+      "name": "Cochilco日度索引",
+      "url": "https://www.cochilco.cl/web/la-rueda-diaria/",
+      "status": "成功",
+      "note": "最新可见18日",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-20T08:44:56+08:00"
+    },
+    {
+      "name": "Cochilco日报",
+      "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17214/rueda-18-12-2026.pdf",
+      "status": "成功",
+      "note": "直连首次失败，经官方索引链接成功读取同一原件及图像；无新报价",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-20T08:44:56+08:00"
+    },
+    {
+      "name": "Syrah",
+      "url": "https://www.syrahresources.com.au/news",
+      "status": "成功",
+      "note": "最新可见13日；无新客户认证",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-20T08:44:56+08:00"
+    },
+    {
+      "name": "NOVONIX",
+      "url": "https://ir.novonixgroup.com/news-events/news-releases",
+      "status": "成功",
+      "note": "最新可见11月18日，访问恢复",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-20T08:44:56+08:00"
+    },
+    {
+      "name": "Merdeka",
+      "url": "https://merdekabattery.com/en/investor/announcements/information-disclosure",
+      "status": "成功",
+      "note": "披露目录可读；未获得新增实产证据",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-20T08:44:56+08:00"
+    },
+    {
+      "name": "ACP钴通知",
+      "url": "https://acp.cd/economie/la-rdc-suspend-la-commercialisation-du-cobalt-des-le-30-novembre-2026/",
+      "status": "成功",
+      "note": "既有通知报道可读；未取得恢复原件",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-20T08:44:56+08:00"
+    },
+    {
+      "name": "ACP监管线索",
+      "url": "https://acp.cd/nation/mines-le-president-tshisekedi-ordonne-une-enquete-sur-la-presence-presumee-de-substances-radioactives/",
+      "status": "成功",
+      "note": "19日官方通讯社引述18日部长会议，调查涉嫌放射性物质；不认定污染或新增出口限制，未取得会议原件",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-20T08:44:56+08:00"
+    },
+    {
+      "name": "刚果总统府",
+      "url": "https://presidence.cd/actualiteune-detail/actualite/le_chef_de_letat_felix_antoine_tshisekedi_tshilombo_preside_ce_vendredi_18_decembre_2026_a_la_cite_de_lunion_africaine_la_105_reunion_du_conseil_des_ministres",
+      "status": "成功",
+      "note": "会议日期确认，网页不含调查指令细节",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-20T08:44:56+08:00"
+    },
+    {
+      "name": "刚果总理府",
+      "url": "https://www.primature.gouv.cd/compte-rendu-conseils-des-ministres/",
+      "status": "成功",
+      "note": "会议纪要索引可见最新11月20日，未取得12月18日纪要",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-20T08:44:56+08:00"
+    },
+    {
+      "name": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-75910-z",
+      "status": "部分可读",
+      "note": "7月30日研究搜索摘要可见，直连失败，不纳入结论",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-20T08:44:56+08:00"
+    },
+    {
+      "name": "SMM镍矿周报",
+      "url": "https://news.metal.com/newscontent/2S75BJA2KI2OVTIERCHURIYKN3BAN6CADFZFB5Y-nickel-ore-weekly-review-philippine-ore-prices-under-pressure-and-pulling-back-indonesias-saprolite-ore-sees-marginal-recovery-december-14%E2%80%93december-18",
+      "status": "成功",
+      "note": "专业市场线索；未取得ESDM新价格决定原件，未纳入价格序列或升级许可判断",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-20T08:44:56+08:00"
+    },
+    {
+      "name": "CATL",
+      "url": "https://www.catl.com/en/news/",
+      "status": "成功",
+      "note": "官网目录可读",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-20T08:44:56+08:00"
+    },
+    {
+      "name": "Pages",
+      "url": "https://shawnzuw.github.io/Global-Strategic-Intelligence/",
+      "status": "失败",
+      "note": "网页及两个JSON预检不可访问",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-20T08:44:56+08:00"
     }
   ],
   "price_history": [
