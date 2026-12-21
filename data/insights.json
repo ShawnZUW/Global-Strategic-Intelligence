@@ -1,14 +1,14 @@
 {
   "meta": {
-    "as_of": "2026-12-20",
+    "as_of": "2026-12-21",
     "title": "CATL产业链决策洞察",
     "scope": "公开产业投资视角；把事实、工程阶段和经营研判分别标识",
     "method": "企业/政府原文与独立研究交叉检查；时间轴保留发生日、披露日、未来目标的区别；不编造内部采购、船货或投资敞口",
     "insight_count": 32,
-    "source_count": 175,
+    "source_count": 180,
     "review_notes": "本轮回溯12月9日贲安数据中心钠电投运公告及10月23日菏泽背景，补录12月18日Cochilco周报区域库存及现货溢价。两项既有深度分析更新；没有确认严格24小时内可入结论的新增原始披露。刚果放射性调查为官方通讯社引述，未取得会议纪要原件，不入结论；钴、镍、海外负极商业判断不升级。无新同口径价格。",
-    "generated_at": "2026-12-20T08:44:56+08:00",
-    "editorial_note": "重点议题连接事实、时间线、材料节点、经营问题及判断更新条件；条件为研究规则，不表示已触发自动预警或掌握内部敞口。",
+    "generated_at": "2026-12-21T08:20:08+08:00",
+    "editorial_note": "更新印尼镍钴计价与美国AIDC市场；其他有效结论保留。",
     "decision_checkpoint_count": 70
   },
   "sources": [
@@ -1731,6 +1731,59 @@
       "url": "https://www.cochilco.cl/web/download/1006/2026/17215/informe-del-mercado-internacional-del-cobre-semana-del-14-al-18-de-diciembre-de-2026.pdf",
       "type": "政府原始周报",
       "verified_at": "2026-12-20"
+    },
+    {
+      "id": "esdm-hma-459-20261130",
+      "title": "ESDM 459.K/MB.01/MEM.B/2026",
+      "publisher": "印尼ESDM",
+      "published_at": null,
+      "document_date": "2026-11-30",
+      "effective_date": "2026-12-01",
+      "url": "https://jdih.esdm.go.id/dokumen/download?id=2026kmesdm459k.pdf#page=5",
+      "type": "政府原始决定公开索引正文",
+      "verified_at": "2026-12-21",
+      "note": "官网目录与索引PDF全文可读；原PDF直连与截图失败。发布日期未明。"
+    },
+    {
+      "id": "esdm-hma-481-20261214",
+      "title": "ESDM 481.K/MB.01/MEM.B/2026",
+      "publisher": "印尼ESDM",
+      "published_at": null,
+      "document_date": "2026-12-14",
+      "effective_date": "2026-12-15",
+      "url": "https://jdih.esdm.go.id/dokumen/download?id=2026kmesdm481k.pdf#page=5",
+      "type": "政府原始决定公开索引正文",
+      "verified_at": "2026-12-21",
+      "note": "官网目录与索引PDF全文可读；原PDF直连与截图失败。发布日期未明。"
+    },
+    {
+      "id": "woodmac-acp-q4-20261215",
+      "title": "U.S. Energy Storage Monitor Q4 2026 public release",
+      "publisher": "Wood Mackenzie / ACP",
+      "published_at": "2026-12-15",
+      "url": "https://www.woodmac.com/press-releases/u.s.-energy-storage-market-posts-another-record-quarter-with-62.7-gw-of-installations",
+      "type": "联合研究公开发布稿",
+      "verified_at": "2026-12-21",
+      "note": "ACP公开页为同一研究；付费全文未读。"
+    },
+    {
+      "id": "eia-storage-20260807",
+      "title": "Battery storage capacity averaged 70% growth over the last three years",
+      "publisher": "EIA",
+      "published_at": "2026-08-07",
+      "url": "https://www.eia.gov/TODAYinEnergy/detail.php?id=67925",
+      "type": "独立政府统计分析",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "woodmac-aidc-20261216",
+      "title": "Data centres are reshaping the US energy storage market. What comes next?",
+      "publisher": "Wood Mackenzie",
+      "published_at": "2026-12-16",
+      "url": "https://www.woodmac.com/news/opinion/data-centres-are-reshaping-the-us-energy-storage-market.-heres-what-comes-next",
+      "type": "研究机构分析",
+      "verified_at": "2026-12-21",
+      "note": "同一联合研究的分析，不计独立预测。"
     }
   ],
   "insights": [
@@ -3738,8 +3791,8 @@
       "id": "us-aidc-storage-grid-cost-market-access",
       "title": "美国AIDC供电责任与表后储能：新增电网成本和聚合收益要分开评估",
       "thesis": "研判：BAAJA将数据中心的增量供电成本责任与符合条件的表后资源市场准入分别制度化。AIDC能源方案可能因接电成本而更重视可调负荷、储能和当地能源合作；聚合市场另有规模、计量和调度门槛，不能直接套到大型数据中心。",
-      "why_now": "12月4日专业媒体线索引导本轮回溯12月3日签署公告与国会成法前最终文本；属于窗口前重要披露补录，不是12月5日新立法。",
-      "as_of": "2026-12-06",
+      "why_now": "12月4日专业媒体线索引导本轮回溯12月3日签署公告与国会成法前最终文本；属于窗口前重要披露补录，不是12月5日新立法。 12月15日联合研究公布Q3实际部署与远期预测；AIDC需求不仅来自现场，也来自异地签约储能。",
+      "as_of": "2026-12-21",
       "categories": [
         "贸易与政策",
         "供需平衡"
@@ -3760,7 +3813,8 @@
         "grid_users"
       ],
       "related_event_ids": [
-        "us-baaja-aidc-btm-storage-20261203"
+        "us-baaja-aidc-btm-storage-20261203",
+        "us-storage-monitor-q3-20261215"
       ],
       "timeline": [
         {
@@ -3787,6 +3841,22 @@
           "stage": "法定未来生效日推算",
           "source_ids": [
             "us-baaja-enrolled-20261203"
+          ]
+        },
+        {
+          "date": "2026-08-07",
+          "event": "EIA披露上半年公用事业级电池统计",
+          "stage": "历史统计基线",
+          "source_ids": [
+            "eia-storage-20260807"
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "event": "联合研究发布Q3实际部署及远期预测",
+          "stage": "统计与预测",
+          "source_ids": [
+            "woodmac-acp-q4-20261215"
           ]
         }
       ],
@@ -3822,6 +3892,18 @@
           "source_ids": [
             "us-baaja-enrolled-20261203"
           ]
+        },
+        {
+          "text": "Wood Mackenzie/ACP 12月15日公布Q3新增6.7GW/16.2GWh，公用事业级5.9GW/15.1GWh；全年预测上调18%。数据中心相关部署约占至2031年预测25%，含同址及异地签约。该比例不是当前市场份额或订单。",
+          "source_ids": [
+            "woodmac-acp-q4-20261215"
+          ]
+        },
+        {
+          "text": "EIA 8月7日披露截至6月底公用事业级电池名义功率近52GW，2026上半年新增8.3GW。范围和时点不同，不与联合研究直接相加。",
+          "source_ids": [
+            "eia-storage-20260807"
+          ]
         }
       ],
       "effect_chain": [
@@ -3855,6 +3937,15 @@
           "kind": "条件性研判",
           "source_ids": [
             "us-baaja-enrolled-20261203"
+          ]
+        },
+        {
+          "step": "市场需求与准入分离",
+          "text": "现场储能、异地签约电网资产和聚合资源可能支持大型负荷；需再经资格、经济性及采购合同才能成为CATL相关收益。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "woodmac-acp-q4-20261215",
+            "woodmac-aidc-20261216"
           ]
         }
       ],
@@ -3922,13 +4013,28 @@
           "source_ids": [
             "us-baaja-enrolled-20261203"
           ]
+        },
+        {
+          "indicator": "实际新增MW/MWh及AIDC同址与异地合同",
+          "interpretation": "区分实际安装、预测与不同应用场景，避免重复计量。",
+          "observation_source": "ACP/Wood Mackenzie公开季度摘要、EIA统计及项目公告",
+          "frequency": "建议季度；项目合同按事件",
+          "decision_use": "筛选具备准入和实际订单的应用场景",
+          "source_ids": [
+            "woodmac-acp-q4-20261215",
+            "eia-storage-20260807",
+            "woodmac-aidc-20261216"
+          ]
         }
       ],
       "management_question": "针对AIDC，电网增量成本与财务担保由谁承担？储能可实际避免哪些费用、提供哪些服务，是否与备用责任冲突？另对小型表后聚合，谁掌握计量、调度和合规结算能力？",
       "source_ids": [
         "us-baaja-signed-20261203",
         "us-baaja-enrolled-20261203",
-        "us-baaja-senate-20261203"
+        "us-baaja-senate-20261203",
+        "woodmac-acp-q4-20261215",
+        "eia-storage-20260807",
+        "woodmac-aidc-20261216"
       ],
       "claimconfidence": {
         "facts": "高：白宫签署通知与GovInfo enrolled原文及参院公告；核对选定条款而非整部法律意见。",
@@ -3937,14 +4043,17 @@
       "decision_checkpoints": [
         {
           "signal": "AIDC能源系统投资机会的实际经济性",
-          "current_reading": "成法明确零售增量成本责任和财务保障；尚未取得适用项目费率与现金流证据。制度可研究性增强，商业收益判断不升级。",
+          "current_reading": "成法明确零售增量成本责任和财务保障；尚未取得适用项目费率与现金流证据。制度可研究性增强，商业收益判断不升级。 Q3安装与预测增加需求背景；尚无实际费率、现金流或CATL订单证据，不升级经济性判断。",
           "upgrade_when": "实际费率、接电合同和项目对照证明合规储能或其他能源方案降低总供电成本或提高可融资性。",
           "downgrade_when": "实际电价、担保、利用率、可靠性或建设条件使方案净经济性下降。",
           "decision_use": "筛选供电和储能合作路径，比较总成本。",
           "source_ids": [
             "us-baaja-signed-20261203",
             "us-baaja-enrolled-20261203",
-            "us-baaja-senate-20261203"
+            "us-baaja-senate-20261203",
+            "woodmac-acp-q4-20261215",
+            "eia-storage-20260807",
+            "woodmac-aidc-20261216"
           ]
         },
         {
@@ -5423,8 +5532,8 @@
       "id": "indonesia-nickel-quota-process-allocation",
       "title": "印尼镍要按矿区和工艺判断：矿端利润上移，HPAL与高冰镍的供给弹性已经不同",
       "thesis": "研判：矿石配额决定能采多少，矿种和基础设施决定能送到哪条工艺，转换利润与合格交付决定能形成多少电池镍。Merdeka的最新经营拆分显示，上游矿利润改善可以与高冰镍转换承压同时发生；总矿量或镍铁产量不能直接代表电池级镍盐供应。",
-      "why_now": "Vale最新Q3财报显示分矿区配额约束及已提交修订；Merdeka11月2日活动报告与11月23日财务展示进一步拆出RKEF/高冰镍与HPAL实绩：ESG已有MHP实产，SLNC的首次进矿仍需与稳定产出分开。这比全国名义总量或新建产能总额更接近项目可交付性。 12月9日东哈马黑拉HPAL奠基是建设里程碑，不是矿种配额或实产变化。",
-      "as_of": "2026-12-11",
+      "why_now": "Vale最新Q3财报显示分矿区配额约束及已提交修订；Merdeka11月2日活动报告与11月23日财务展示进一步拆出RKEF/高冰镍与HPAL实绩：ESG已有MHP实产，SLNC的首次进矿仍需与稳定产出分开。这比全国名义总量或新建产能总额更接近项目可交付性。 12月9日东哈马黑拉HPAL奠基是建设里程碑，不是矿种配额或实产变化。 本轮核对两期HMA原文：镍下降1.81%，钴上涨28.60%；不据此更新许可或实产判断。",
+      "as_of": "2026-12-21",
       "categories": [
         "资源与矿权",
         "供需平衡",
@@ -5455,7 +5564,8 @@
       ],
       "related_event_ids": [
         "merdeka-hpal-9m-update-20261123",
-        "catib-halmahera-hpal-groundbreaking-20261209"
+        "catib-halmahera-hpal-groundbreaking-20261209",
+        "esdm-hma-ni-co-dec2-20261214"
       ],
       "facts": [
         {
@@ -5501,6 +5611,13 @@
           "text": "东哈马黑拉HPAL设施12月9日奠基；ESDM披露投资25亿美元，未披露实际中间品产出、矿区许可量或合格出货。",
           "source_ids": [
             "esdm-catib-hpal-20261209"
+          ]
+        },
+        {
+          "text": "第459号决定11月30日签定、12月1日适用；第481号12月14日签定、15日适用。镍HMA从15711降至15427 USD/dmt，钴从33420升至42976.67。前一平均窗口11月5—25日，后一11月19日—12月9日。HMA是HPM计算基础，非实际成交。两份官方索引PDF正文可读，原页图像未取得，发布日期未明。",
+          "source_ids": [
+            "esdm-hma-459-20261130",
+            "esdm-hma-481-20261214"
           ]
         }
       ],
@@ -5557,6 +5674,22 @@
           "source_ids": [
             "esdm-catib-hpal-20261209"
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "event": "第459号HMA决定签定，12月1日适用",
+          "stage": "监管决定",
+          "source_ids": [
+            "esdm-hma-459-20261130"
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "event": "第481号HMA决定签定，12月15日适用",
+          "stage": "监管决定",
+          "source_ids": [
+            "esdm-hma-481-20261214"
+          ]
         }
       ],
       "material_exposure": [
@@ -5583,6 +5716,15 @@
           "boundary": "配套建成或首次进料都不是最终材料交付，不能据其直接计算CATL可采购吨数。",
           "source_ids": [
             "resource-mbma-q3-20261102"
+          ]
+        },
+        {
+          "material": "镍钴HMA与矿石、MHP",
+          "mechanism": "金属基准经HPM计算与适用合同传导至矿端和转换收益。",
+          "boundary": "USD/dmt金属基准不是湿吨矿石、MHP实物吨或电池级硫酸盐价格；LFP正极不直接消耗镍钴。",
+          "source_ids": [
+            "esdm-hma-459-20261130",
+            "esdm-hma-481-20261214"
           ]
         }
       ],
@@ -5628,6 +5770,15 @@
           "source_ids": [
             "catl-idn-project",
             "resource-mbma-q3-20261102"
+          ]
+        },
+        {
+          "step": "计价基准分化",
+          "text": "HMA经HPM计算及适用商业计价影响矿端和冶炼转换经济性，含钴MHP与高冰镍路线利益可能不同；取决于实际品位、酸耗、系数及合同。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "esdm-hma-459-20261130",
+            "esdm-hma-481-20261214"
           ]
         }
       ],
@@ -5691,6 +5842,17 @@
           "source_ids": [
             "esdm-catib-hpal-20261209"
           ]
+        },
+        {
+          "indicator": "分期镍钴HMA与实际分矿种HPM",
+          "interpretation": "区分监管基准与实际来料成本；价格分化不证明供给收缩。",
+          "observation_source": "ESDM正式决定、企业公开经营披露；实际合同需授权",
+          "frequency": "建议半月度；经营披露按事件",
+          "decision_use": "更新矿端及转换成本敏感性",
+          "source_ids": [
+            "esdm-hma-459-20261130",
+            "esdm-hma-481-20261214"
+          ]
         }
       ],
       "decision_checkpoints": [
@@ -5707,12 +5869,14 @@
         },
         {
           "signal": "转换利润压缩导致供给收缩的风险",
-          "current_reading": "Merdeka Q3 NPI现金利润为842美元/含镍吨，高冰镍为负1,048美元/含镍吨，同时矿端利润上升；公司并未因此披露停产。",
+          "current_reading": "Merdeka Q3 NPI现金利润为842美元/含镍吨，高冰镍为负1,048美元/含镍吨，同时矿端利润上升；公司并未因此披露停产。 本轮HMA镍钴分化只补充计价背景；未取得新转换利润或减产证据，维持风险判断。",
           "upgrade_when": "后续正式披露转换利润持续承压并导致减产、停线、项目延期或交付调整。",
           "downgrade_when": "同口径披露显示转换经济性改善，且连续产出与交付确认供给能够维持。",
           "decision_use": "比较工艺路线和采购期限，区分利润压力与实际供给损失。",
           "source_ids": [
-            "resource-mbma-q3-20261102"
+            "resource-mbma-q3-20261102",
+            "esdm-hma-459-20261130",
+            "esdm-hma-481-20261214"
           ]
         },
         {
@@ -5734,7 +5898,9 @@
         "resource-mbma-q3-20261102",
         "resource-mbma-9m-20261123",
         "catl-idn-project",
-        "esdm-catib-hpal-20261209"
+        "esdm-catib-hpal-20261209",
+        "esdm-hma-459-20261130",
+        "esdm-hma-481-20261214"
       ],
       "claimconfidence": {
         "facts": "高：政府和企业原始披露；Vale最新Q3附注和Merdeka关键页均下载并实际查看图像。财报中的批准与申请状态，不自动延伸为11月25日仍完全相同。",
