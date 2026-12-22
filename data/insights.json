@@ -1,15 +1,15 @@
 {
   "meta": {
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "title": "CATL产业链决策洞察",
     "scope": "公开产业投资视角；把事实、工程阶段和经营研判分别标识",
     "method": "企业/政府原文与独立研究交叉检查；时间轴保留发生日、披露日、未来目标的区别；不编造内部采购、船货或投资敞口",
     "insight_count": 32,
-    "source_count": 180,
-    "review_notes": "本轮回溯12月9日贲安数据中心钠电投运公告及10月23日菏泽背景，补录12月18日Cochilco周报区域库存及现货溢价。两项既有深度分析更新；没有确认严格24小时内可入结论的新增原始披露。刚果放射性调查为官方通讯社引述，未取得会议纪要原件，不入结论；钴、镍、海外负极商业判断不升级。无新同口径价格。",
-    "generated_at": "2026-12-21T08:20:08+08:00",
-    "editorial_note": "更新印尼镍钴计价与美国AIDC市场；其他有效结论保留。",
-    "decision_checkpoint_count": 70
+    "source_count": 184,
+    "review_notes": "补录LGES波兰储能产线转换披露，更新欧洲本地化及铜箔研究；新增3个12月21日LME现金观察。LGES发布时间略早于严格24小时窗口；金川及任丘价格候选未达到原件门槛。",
+    "generated_at": "2026-12-22T08:10:18+08:00",
+    "editorial_note": "更新既有欧洲与铜箔两卡，保留其他有效结论及来源。",
+    "decision_checkpoint_count": 71
   },
   "sources": [
     {
@@ -1784,6 +1784,46 @@
       "type": "研究机构分析",
       "verified_at": "2026-12-21",
       "note": "同一联合研究的分析，不计独立预测。"
+    },
+    {
+      "id": "lges-wroclaw-media-day-20261221",
+      "title": "LGES Wroclaw：2026媒体开放日及储能产线",
+      "publisher": "LG Energy Solution",
+      "published_at": "2026-12-21",
+      "url": "https://news.lgensol.com/company-news/supplementary-stories/5776/",
+      "type": "企业原始公告",
+      "note": "活动日11月26日；文章日期12月21日；feed发布时间2026-12-20T22:00:00Z，非本轮严格24小时新披露。",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": "lges-pge-zarnowiec-20250325",
+      "title": "LGES与PGE波兰981MWh储能供应协议",
+      "publisher": "LG Energy Solution",
+      "published_at": "2025-03-25",
+      "url": "https://news.lgensol.com/company-news/press-releases/3748/",
+      "type": "企业原始公告",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": "pge-q1-2026-zarnowiec",
+      "title": "PGE 2026年一季度经营报告，第42页",
+      "publisher": "PGE",
+      "published_at": null,
+      "report_period_end": "2026-03-31",
+      "url": "https://www.gkpge.pl/content/download/c4df76c414c93d0275f1305fa4466ab4/file/2_pge_gk_q1_2026_sprawozdanie_zarzadu_z_dzialalnosci_gk_pge.pdf?contentId=254663&inLanguage=pol-PL&version=2#page=42",
+      "type": "客户原始经营报告",
+      "note": "第42页PDF图像核对：施工和首批储能单元交付正在进行，计划2027年上半年完成；报告含4月事项，不能推定所有进度截至3月31日已发生。",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": "cochilco-daily-20261221",
+      "title": "Cochilco La Rueda 21-12-2026",
+      "publisher": "Cochilco",
+      "published_at": "2026-12-21",
+      "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17225/rueda-21-12-2026.pdf",
+      "type": "官方行情原件",
+      "note": "正文及原页图像核对；LSEG金属指标，智利央行锂指标。",
+      "verified_at": "2026-12-22"
     }
   ],
   "insights": [
@@ -2343,9 +2383,17 @@
     {
       "id": "eu-iaa-cell-origin-investment-gates",
       "title": "欧洲电池本地化：制造地与股权国别分离，IAA拟将准入延伸至正极与BMS",
-      "thesis": "12月14日研究表明欧洲BEV样本已广泛采用当地生产的亚洲企业电芯；欧委会IAA草案的产品原产地与新增外资审查是两套不同的机制。若提案按现有框架落地，合格本地电芯、正极与BMS能力的市场价值可能提升，但尚未形成正式准入规则。",
-      "why_now": "独立feed记录12月14日17:00北京时间研究发布，属本轮24小时候选。对照3月4日提案正文及附件与当前议会程序，区分研究发布、历史政策和未来适用。",
+      "thesis": "12月14日研究表明欧洲BEV样本已广泛采用当地生产的亚洲企业电芯；欧委会IAA草案的产品原产地与新增外资审查是两套不同的机制。若提案按现有框架落地，合格本地电芯、正极与BMS能力的市场价值可能提升，但尚未形成正式准入规则。 LGES波兰既有EV产线转换及PGE项目的客户披露表明，当地储能竞争已包含电芯到系统的制造能力；不等于该厂全部组件符合未来IAA原产地要求。",
+      "why_now": "12月21日LGES新披露波兰厂11月26日开放日；独立feed时间为12月21日06:00北京时间，略早于本轮24小时窗口。以2025年PGE合同及2026年一季度报告交叉补证当地制造与工程交付，IAA法律判断不变。",
       "timeline": [
+        {
+          "date": "2025-03-25",
+          "event": "LGES披露波兰Żarnowiec 981MWh储能协议，计划2026—2027供货",
+          "stage": "历史合同披露",
+          "source_ids": [
+            "lges-pge-zarnowiec-20250325"
+          ]
+        },
         {
           "date": "2026-03-04",
           "event": "欧委会公布COM(2026)100及附件",
@@ -2363,11 +2411,27 @@
           ]
         },
         {
+          "date": "2026-11-26",
+          "event": "波兰厂开放日展示电芯、模组与DC LINK生产",
+          "stage": "企业展示，12月21日披露",
+          "source_ids": [
+            "lges-wroclaw-media-day-20261221"
+          ]
+        },
+        {
           "date": "2026-12-14",
           "event": "Fraunhofer ISI发布2025年BEV电芯来源研究",
           "stage": "研究披露，非新法规",
           "source_ids": [
             "fraunhofer-eu-cell-origin-20261214"
+          ]
+        },
+        {
+          "date": "2029",
+          "event": "LGES计划在波兰生产46系列圆柱电芯",
+          "stage": "未来计划",
+          "source_ids": [
+            "lges-wroclaw-media-day-20261221"
           ]
         }
       ],
@@ -2395,6 +2459,19 @@
           "source_ids": [
             "eu-iaa-com2026-100",
             "eu-iaa-oeil-2026-0068"
+          ]
+        },
+        {
+          "text": "LGES 12月21日称，自2025年起将部分原EV产线转为ESS生产，11月26日展示电芯、模组及JF2S DC LINK制造；未公布转换后合格GWh、产线良率及实际成本。",
+          "source_ids": [
+            "lges-wroclaw-media-day-20261221"
+          ]
+        },
+        {
+          "text": "LGES 2025年3月25日披露Żarnowiec约981MWh LFP系统协议及2026—2027供货计划。客户PGE 2026年一季度经营报告第42页披露施工和首批储能单元交付正在进行，并列2027年上半年完工目标；不代表全容量已交付或商运。",
+          "source_ids": [
+            "lges-pge-zarnowiec-20250325",
+            "pge-q1-2026-zarnowiec"
           ]
         }
       ],
@@ -2432,6 +2509,16 @@
           "source_ids": [
             "eu-iaa-com2026-100"
           ]
+        },
+        {
+          "step": "竞对产线转换",
+          "text": "利用既有厂房和人员可能缩短储能产能建设周期，但改造成本、良率及利用率决定经济性；PGE项目提供客户侧施工和交付进展佐证。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "lges-wroclaw-media-day-20261221",
+            "lges-pge-zarnowiec-20250325",
+            "pge-q1-2026-zarnowiec"
+          ]
         }
       ],
       "catl_relevance": [
@@ -2446,6 +2533,10 @@
         {
           "dimension": "资本",
           "point": "在最终规则清晰前分别研究既有制造资产、扩建与合资的资本效率和治理责任。"
+        },
+        {
+          "dimension": "竞争/制造",
+          "point": "将欧洲本地合格电芯和DC/AC集成、当地工程交付及售后服务分别评价；对比新建与既有产线改造的增量资本效率。"
         }
       ],
       "counterpoint": "研究按车辆数非GWh，不代表CATL份额、实际采购或欧洲全市场；工厂匹配具有不确定性。IAA为提案，具体原产地认定、伙伴国等效、适用范围与时间可能变化，不能套用假定关税或所有权限制。",
@@ -2471,13 +2562,28 @@
             "fraunhofer-eu-cell-origin-20261214",
             "eu-iaa-com2026-100"
           ]
+        },
+        {
+          "indicator": "波兰ESS产线转换后的实际合格产量、项目交付与验收",
+          "interpretation": "区分制造展示、首批交付、全量验收及商运；46系列计划另计。",
+          "observation_source": "LGES经营披露、PGE项目及定期报告",
+          "frequency": "建议季度及项目里程碑",
+          "decision_use": "比较本地制造和系统交付的竞争价值与资本效率。",
+          "source_ids": [
+            "lges-wroclaw-media-day-20261221",
+            "lges-pge-zarnowiec-20250325",
+            "pge-q1-2026-zarnowiec"
+          ]
         }
       ],
       "management_question": "对于动力和储能分别，现有本地电芯、正极及BMS能力能覆盖哪些政策支持场景？新增资本应解决哪一项可验证的准入或合格供应瓶颈？",
       "source_ids": [
         "fraunhofer-eu-cell-origin-20261214",
         "eu-iaa-com2026-100",
-        "eu-iaa-oeil-2026-0068"
+        "eu-iaa-oeil-2026-0068",
+        "lges-wroclaw-media-day-20261221",
+        "lges-pge-zarnowiec-20250325",
+        "pge-q1-2026-zarnowiec"
       ],
       "claimconfidence": {
         "facts": "研究原文索引正文可读；欧委会原文与议会程序交叉核实。研究工厂来源估算，提案尚未通过。",
@@ -2508,12 +2614,19 @@
         "ev_pack",
         "ess_dc",
         "ess_ac",
-        "ev_users"
+        "ev_users",
+        "cell_assembly",
+        "natural_anode",
+        "synthetic_anode",
+        "li_carbonate",
+        "fe_phosphate",
+        "collectors"
       ],
       "related_event_ids": [
-        "eu-fraunhofer-cell-origin-20261214"
+        "eu-fraunhofer-cell-origin-20261214",
+        "lges-wroclaw-media-day-20261221"
       ],
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-22",
       "material_exposure": [
         {
           "material": "LFP/LMFP与三元正极活性材料",
@@ -2531,6 +2644,16 @@
           "source_ids": [
             "eu-iaa-com2026-100",
             "eu-iaa-oeil-2026-0068"
+          ]
+        },
+        {
+          "material": "LFP电芯、石墨负极及集流体",
+          "mechanism": "若本地LFP储能电芯持续合格交付，可能带动锂盐、磷酸铁、石墨及铜铝箔的区域加工或进口需求。",
+          "boundary": "项目明确LFP不代表波兰厂所有电芯为LFP；46系列是形态，不是确定的化学配方；无材料实际供应商与吨数。",
+          "source_ids": [
+            "lges-wroclaw-media-day-20261221",
+            "lges-pge-zarnowiec-20250325",
+            "pge-q1-2026-zarnowiec"
           ]
         }
       ],
@@ -2556,6 +2679,18 @@
           "source_ids": [
             "eu-iaa-com2026-100",
             "eu-iaa-oeil-2026-0068"
+          ]
+        },
+        {
+          "signal": "欧洲竞对既有产线转换形成有效储能供给的能力",
+          "current_reading": "LGES披露自2025年转换部分EV产线并展示系统制造；PGE历史报告支持施工与首批交付正在进行，未证实全部合同交付或转换后良率。",
+          "upgrade_when": "持续披露同口径合格产量、客户验收和重复交付，且利用率及经营结果支持改造经济性。",
+          "downgrade_when": "转产延迟、合格率或利用率不足、客户项目推迟或合同取消削弱有效供给。",
+          "decision_use": "分别比较当地改造、新建和系统服务投资的有效供给及成本。",
+          "source_ids": [
+            "lges-wroclaw-media-day-20261221",
+            "lges-pge-zarnowiec-20250325",
+            "pge-q1-2026-zarnowiec"
           ]
         }
       ]
@@ -7651,8 +7786,8 @@
       "id": "copper-price-foil-conversion-working-capital",
       "title": "铜价回落与区域现货紧张并存：铜箔基价、地区升水和加工费分开判断",
       "thesis": "12月18日LME铜11866、铝2925、镍14805美元/吨，较17日分别−0.22%、+1.83%、−0.80%；LME铜开盘库存345150吨，增加4200吨（1.23%）。单日波动不证明实际材料降本。 12月18日周报新增地区库存和即期交付升水证据：三交易所库存合计周降0.26%，伦敦增而上海降，洋山17日即期溢价420美元/吨。不能用LME下跌替代中国可交付成本。",
-      "why_now": "12月18日Cochilco周报原始PDF及两页图像复核；同日行情原件也经索引重新读取，不重复计价。周报补充区域库存与现货升水，属于近期补证。",
-      "as_of": "2026-12-20",
+      "why_now": "12月21日Cochilco日度PDF及原页图像核对：铜回升0.80%，开盘库存增1.27%；铝下降、镍回升，锂报价观察日仍为15日。保留18日周报区域现货与加工费边界。",
+      "as_of": "2026-12-22",
       "categories": [
         "原材料",
         "供需平衡"
@@ -7837,6 +7972,12 @@
           "source_ids": [
             "cochilco-weekly-20261218",
             "cochilco-daily-20261218"
+          ]
+        },
+        {
+          "text": "12月21日LME现金铜11961、铝2895、镍14900美元/吨，较18日分别+0.80%、-1.03%、+0.64%；LME铜开盘库存349525吨，增4375吨。",
+          "source_ids": [
+            "cochilco-daily-20261221"
           ]
         }
       ],
@@ -8023,6 +8164,14 @@
             "cochilco-weekly-20261218",
             "cochilco-daily-20261218"
           ]
+        },
+        {
+          "date": "2026-12-21",
+          "event": "Cochilco发布三种金属现金参考价及铜开盘库存",
+          "stage": "价格实际观察",
+          "source_ids": [
+            "cochilco-daily-20261221"
+          ]
         }
       ],
       "material_exposure": [
@@ -8203,7 +8352,8 @@
         "cochilco-daily-20261216",
         "cochilco-daily-20261217",
         "cochilco-daily-20261218",
-        "cochilco-weekly-20261218"
+        "cochilco-weekly-20261218",
+        "cochilco-daily-20261221"
       ],
       "claimconfidence": {
         "facts": "高：政府公开价格汇编与上市公司原始年报；价格保留真实观察日",
@@ -8212,7 +8362,7 @@
       "decision_checkpoints": [
         {
           "signal": "金属降价传到合格铜箔采购成本",
-          "current_reading": "12月18日铜较17日回落0.22%，LME铜开盘库存增加1.23%；不升级持续降本判断。 18日周报显示区域库存分化及17日洋山即期溢价，维持判断，尚无适用合同降本证据。",
+          "current_reading": "12月21日铜较18日回升0.80%，开盘库存增1.27%；18日周报区域库存分化与17日洋山溢价仍是不同观察。无适用采购合同证据，不增强持续降本判断。",
           "upgrade_when": "金属基价持续下降，且实际适用品种的加工费与合同定价窗口支持降价传导。",
           "downgrade_when": "加工费、产品结构、定价时差或认证要求抵消金属降价时，削弱直接降本判断。",
           "decision_use": "分别观察金属基价、加工价值与采购时间窗口；采购端结论还需内部合同。",
@@ -8235,7 +8385,8 @@
             "cochilco-daily-20261216",
             "cochilco-daily-20261217",
             "cochilco-daily-20261218",
-            "cochilco-weekly-20261218"
+            "cochilco-weekly-20261218",
+            "cochilco-daily-20261221"
           ]
         },
         {
