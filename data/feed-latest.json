@@ -1,15 +1,15 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-22T04:10:51Z",
-    "as_of": "2026-12-22",
+    "generated_at": "2026-12-23T03:38:41Z",
+    "as_of": "2026-12-23",
     "mode": "tiered-public-source-leads",
     "collection_status": "partial",
     "note": "标题来自原始披露、专业研究、媒体或社区RSS及固定新闻列表，逐条保留来源层级；关键词分类不构成事实核验。未提供发布日期的条目保留空值，首次发现时间不是事件发生时间。社区与媒体线索须回原始资料核验后才进入主面板结论。",
     "source_count": 45,
     "successful_sources": 38,
-    "item_count": 768,
-    "newly_discovered_count": 18,
+    "item_count": 773,
+    "newly_discovered_count": 30,
     "discovery_count_label": "本次首次发现（含新源历史建库，非今日发生事件）",
     "baseline_source_count": 0,
     "initial_baseline": false,
@@ -17,6 +17,422 @@
     "schedule": "每日北京时间约07:40；GitHub调度可能延迟。"
   },
   "items": [
+    {
+      "title": "Improbable energy patents: Wave dampeners that make wind blow harder, and EV batteries that talk to the house",
+      "url": "https://reneweconomy.com.au/improbable-energy-patents-wave-dampeners-that-make-wind-blow-harder-and-ev-batteries-that-talk-to-the-house/",
+      "published_at": "2026-12-23T03:28:10Z",
+      "source_updated_at": null,
+      "id": "dc8c84eb3d39f124246d01e8",
+      "source_id": "specialist-reneweconomy",
+      "source_name": "RenewEconomy",
+      "source_url": "https://reneweconomy.com.au/feed/",
+      "publisher_id": "reneweconomy",
+      "publisher_type": "专业媒体",
+      "source_tier": "media",
+      "evidence_level": "专业媒体线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "矿山零碳",
+        "能源与供需",
+        "技术与竞对"
+      ],
+      "collection_method": "rss",
+      "status": "待核验"
+    },
+    {
+      "title": "Massive $2 billion wind and battery project secures state and federal approvals in less than 9 months",
+      "url": "https://reneweconomy.com.au/massive-2-billion-wind-and-battery-project-secures-state-and-federal-approvals-in-less-than-4-months/",
+      "published_at": "2026-12-22T23:59:46Z",
+      "source_updated_at": null,
+      "id": "b0c0b8a5bc9fdcb17afef3ea",
+      "source_id": "specialist-reneweconomy",
+      "source_name": "RenewEconomy",
+      "source_url": "https://reneweconomy.com.au/feed/",
+      "publisher_id": "reneweconomy",
+      "publisher_type": "专业媒体",
+      "source_tier": "media",
+      "evidence_level": "专业媒体线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "矿山零碳",
+        "技术与竞对"
+      ],
+      "collection_method": "rss",
+      "status": "待核验"
+    },
+    {
+      "title": "Chalmers researchers develop three-minute capacity test for used battery cells",
+      "url": "https://chargedevs.com/newswire/chalmers-researchers-develop-three-minute-capacity-test-for-used-battery-cells/",
+      "published_at": "2026-12-22T17:15:30Z",
+      "source_updated_at": null,
+      "id": "77ed5098392e9a60a236793a",
+      "source_id": "specialist-charged",
+      "source_name": "Charged EVs",
+      "source_url": "https://chargedevs.com/feed/",
+      "publisher_id": "charged",
+      "publisher_type": "专业媒体",
+      "source_tier": "media",
+      "evidence_level": "专业媒体线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "技术突破",
+        "技术与竞对"
+      ],
+      "collection_method": "rss",
+      "status": "待核验"
+    },
+    {
+      "title": "SPC Energy to produce sodium-ion cells at Porsche’s Cellforce battery plant in Germany",
+      "url": "https://chargedevs.com/newswire/spc-energy-to-produce-sodium-ion-cells-at-porsches-cellforce-battery-plant-in-germany/",
+      "published_at": "2026-12-22T17:13:18Z",
+      "source_updated_at": null,
+      "id": "925ed736cab43bc50372ef34",
+      "source_id": "specialist-charged",
+      "source_name": "Charged EVs",
+      "source_url": "https://chargedevs.com/feed/",
+      "publisher_id": "charged",
+      "publisher_type": "专业媒体",
+      "source_tier": "media",
+      "evidence_level": "专业媒体线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "技术突破",
+        "能源与供需",
+        "技术与竞对"
+      ],
+      "collection_method": "rss",
+      "status": "待核验"
+    },
+    {
+      "title": "NeoVolta to supply SK On with 9 GWh of battery packs for energy storage projects",
+      "url": "https://chargedevs.com/newswire/neovolta-to-supply-sk-on-with-9-gwh-of-battery-packs-for-energy-storage-projects/",
+      "published_at": "2026-12-22T17:02:12Z",
+      "source_updated_at": null,
+      "id": "e81f73d88850a881e4cfe65e",
+      "source_id": "specialist-charged",
+      "source_name": "Charged EVs",
+      "source_url": "https://chargedevs.com/feed/",
+      "publisher_id": "charged",
+      "publisher_type": "专业媒体",
+      "source_tier": "media",
+      "evidence_level": "专业媒体线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "技术突破",
+        "能源与供需",
+        "技术与竞对"
+      ],
+      "collection_method": "rss",
+      "status": "待核验"
+    },
+    {
+      "title": "Global database tracks nearly 5,000 battery storage projects",
+      "url": "https://www.pv-magazine.com/2026/12/22/global-database-tracks-nearly-5000-battery-storage-projects/",
+      "published_at": "2026-12-22T15:30:00Z",
+      "source_updated_at": null,
+      "id": "72afd44338e34ee22309de14",
+      "source_id": "specialist-pv-magazine",
+      "source_name": "pv magazine / ESS News",
+      "source_url": "https://www.pv-magazine.com/feed/",
+      "publisher_id": "pv-magazine",
+      "publisher_type": "专业媒体",
+      "source_tier": "media",
+      "evidence_level": "专业媒体线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "供需平衡",
+        "能源与供需",
+        "技术与竞对"
+      ],
+      "collection_method": "rss",
+      "status": "待核验"
+    },
+    {
+      "title": "Global BESS deployments: down 5% in November, but up 41% year-to-date",
+      "url": "https://www.energy-storage.news/global-bess-deployments-down-5-in-november-but-up-41-year-to-date/",
+      "published_at": "2026-12-22T15:05:21Z",
+      "source_updated_at": null,
+      "id": "157ccc76106ec188d81411a9",
+      "source_id": "specialist-informa",
+      "source_name": "Informa / Energy-Storage.news · Battery Technology",
+      "source_url": "https://www.energy-storage.news/feed/",
+      "publisher_id": "informa",
+      "publisher_type": "专业媒体",
+      "source_tier": "media",
+      "evidence_level": "专业媒体线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "竞争与合作"
+      ],
+      "collection_method": "rss",
+      "status": "待核验"
+    },
+    {
+      "title": "A new day for the energy transition",
+      "url": "https://www.energy-storage.news/a-new-day-for-the-energy-transition/",
+      "published_at": "2026-12-22T14:53:49Z",
+      "source_updated_at": null,
+      "id": "8f90b85c1ae26a86f0fb27d7",
+      "source_id": "specialist-informa",
+      "source_name": "Informa / Energy-Storage.news · Battery Technology",
+      "source_url": "https://www.energy-storage.news/feed/",
+      "publisher_id": "informa",
+      "publisher_type": "专业媒体",
+      "source_tier": "media",
+      "evidence_level": "专业媒体线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "竞争与合作",
+        "能源与供需"
+      ],
+      "collection_method": "rss",
+      "status": "待核验"
+    },
+    {
+      "title": "Texas regulator clears cost recovery for six Xcel BESS project PPAs across three states",
+      "url": "https://www.energy-storage.news/texas-regulator-clears-cost-recovery-for-six-xcel-bess-project-ppas-across-three-states/",
+      "published_at": "2026-12-22T14:07:16Z",
+      "source_updated_at": null,
+      "id": "5708fc8c4b04671b07e4a077",
+      "source_id": "specialist-informa",
+      "source_name": "Informa / Energy-Storage.news · Battery Technology",
+      "source_url": "https://www.energy-storage.news/feed/",
+      "publisher_id": "informa",
+      "publisher_type": "专业媒体",
+      "source_tier": "media",
+      "evidence_level": "专业媒体线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "竞争与合作"
+      ],
+      "collection_method": "rss",
+      "status": "待核验"
+    },
+    {
+      "title": "Scottish government approves solar co-location in Fife, three standalone BESS",
+      "url": "https://www.pv-magazine.com/2026/12/22/scottish-government-approves-solar-co-location-in-fife-three-standalone-bess/",
+      "published_at": "2026-12-22T13:09:49Z",
+      "source_updated_at": null,
+      "id": "adee989ebc69a071d4001dc2",
+      "source_id": "specialist-pv-magazine",
+      "source_name": "pv magazine / ESS News",
+      "source_url": "https://www.pv-magazine.com/feed/",
+      "publisher_id": "pv-magazine",
+      "publisher_type": "专业媒体",
+      "source_tier": "media",
+      "evidence_level": "专业媒体线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "供需平衡"
+      ],
+      "collection_method": "rss",
+      "status": "待核验"
+    },
+    {
+      "title": "Who pays to protect a battery project’s revenue start date?",
+      "url": "https://www.pv-magazine.com/2026/12/22/who-pays-to-protect-a-battery-projects-revenue-start-date/",
+      "published_at": "2026-12-22T12:16:00Z",
+      "source_updated_at": null,
+      "id": "ee6ec6766931c6ec89a9f65a",
+      "source_id": "specialist-pv-magazine",
+      "source_name": "pv magazine / ESS News",
+      "source_url": "https://www.pv-magazine.com/feed/",
+      "publisher_id": "pv-magazine",
+      "publisher_type": "专业媒体",
+      "source_tier": "media",
+      "evidence_level": "专业媒体线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "供需平衡",
+        "技术与竞对"
+      ],
+      "collection_method": "rss",
+      "status": "待核验"
+    },
+    {
+      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+      "published_at": "2026-12-22T12:00:00Z",
+      "source_updated_at": null,
+      "id": "faf236ef1307f39fb2b1fbbe",
+      "source_id": "un-news",
+      "source_name": "联合国新闻 UN News",
+      "source_url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "publisher_id": "united-nations",
+      "publisher_type": "公共机构",
+      "source_tier": "primary",
+      "evidence_level": "原始披露线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "地缘与航运",
+        "地缘与贸易"
+      ],
+      "collection_method": "rss",
+      "status": "待核验"
+    },
+    {
+      "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169054",
+      "published_at": "2026-12-22T12:00:00Z",
+      "source_updated_at": null,
+      "id": "e096fc0acb310a4dd390b2ff",
+      "source_id": "un-news",
+      "source_name": "联合国新闻 UN News",
+      "source_url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "publisher_id": "united-nations",
+      "publisher_type": "公共机构",
+      "source_tier": "primary",
+      "evidence_level": "原始披露线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "地缘与航运",
+        "地缘与贸易"
+      ],
+      "collection_method": "rss",
+      "status": "待核验"
+    },
+    {
+      "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
+      "published_at": "2026-12-22T12:00:00Z",
+      "source_updated_at": null,
+      "id": "5ac4cc25fd3dfcc2fbeb56f5",
+      "source_id": "un-news",
+      "source_name": "联合国新闻 UN News",
+      "source_url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "publisher_id": "united-nations",
+      "publisher_type": "公共机构",
+      "source_tier": "primary",
+      "evidence_level": "原始披露线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "地缘与航运",
+        "地缘与贸易"
+      ],
+      "collection_method": "rss",
+      "status": "待核验"
+    },
+    {
+      "title": "Energy-Storage.news most-read news stories of 2026",
+      "url": "https://www.energy-storage.news/energy-storage-news-most-read-news-stories-of-2026/",
+      "published_at": "2026-12-22T11:57:28Z",
+      "source_updated_at": null,
+      "id": "3cb9e9260c43d6c1787e6243",
+      "source_id": "specialist-informa",
+      "source_name": "Informa / Energy-Storage.news · Battery Technology",
+      "source_url": "https://www.energy-storage.news/feed/",
+      "publisher_id": "informa",
+      "publisher_type": "专业媒体",
+      "source_tier": "media",
+      "evidence_level": "专业媒体线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "竞争与合作",
+        "能源与供需"
+      ],
+      "collection_method": "rss",
+      "status": "待核验"
+    },
+    {
+      "title": "BESS is ‘a success story being failed by GB market design’",
+      "url": "https://www.energy-storage.news/bess-is-a-success-story-being-failed-by-gb-market-design/",
+      "published_at": "2026-12-22T10:48:45Z",
+      "source_updated_at": null,
+      "id": "0e05a2da657533f6e8b078d2",
+      "source_id": "specialist-informa",
+      "source_name": "Informa / Energy-Storage.news · Battery Technology",
+      "source_url": "https://www.energy-storage.news/feed/",
+      "publisher_id": "informa",
+      "publisher_type": "专业媒体",
+      "source_tier": "media",
+      "evidence_level": "专业媒体线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "竞争与合作"
+      ],
+      "collection_method": "rss",
+      "status": "待核验"
+    },
+    {
+      "title": "Solar panel recycling efforts to be rebooted in pilot plan after missteps in first attempt",
+      "url": "https://reneweconomy.com.au/solar-panel-recycling-efforts-to-be-rebooted-in-pilot-plan-after-missteps-in-first-attempt/",
+      "published_at": "2026-12-22T04:27:31Z",
+      "source_updated_at": null,
+      "id": "55767811254b4592bd6f3ef9",
+      "source_id": "specialist-reneweconomy",
+      "source_name": "RenewEconomy",
+      "source_url": "https://reneweconomy.com.au/feed/",
+      "publisher_id": "reneweconomy",
+      "publisher_type": "专业媒体",
+      "source_tier": "media",
+      "evidence_level": "专业媒体线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "矿山零碳"
+      ],
+      "collection_method": "rss",
+      "status": "待核验"
+    },
+    {
+      "title": "CATL sues Pentagon over ‘Chinese military company’ designation",
+      "url": "https://www.energy-storage.news/catl-sues-pentagon-over-chinese-military-company-designation/",
+      "published_at": "2026-12-22T04:23:18Z",
+      "source_updated_at": null,
+      "id": "c8c396a192d2403be2b4f308",
+      "source_id": "specialist-informa",
+      "source_name": "Informa / Energy-Storage.news · Battery Technology",
+      "source_url": "https://www.energy-storage.news/feed/",
+      "publisher_id": "informa",
+      "publisher_type": "专业媒体",
+      "source_tier": "media",
+      "evidence_level": "专业媒体线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "竞争与合作"
+      ],
+      "collection_method": "rss",
+      "status": "待核验"
+    },
+    {
+      "title": "Huge CIS-backed solar and battery hybrid gains grid approval, rallies troops for planning stoush",
+      "url": "https://reneweconomy.com.au/huge-cis-backed-solar-and-battery-hybrid-gains-grid-approval-rallies-troops-for-planning-stoush/",
+      "published_at": "2026-12-22T04:21:00Z",
+      "source_updated_at": null,
+      "id": "9563fd4198de9eaf154272bc",
+      "source_id": "specialist-reneweconomy",
+      "source_name": "RenewEconomy",
+      "source_url": "https://reneweconomy.com.au/feed/",
+      "publisher_id": "reneweconomy",
+      "publisher_type": "专业媒体",
+      "source_tier": "media",
+      "evidence_level": "专业媒体线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "矿山零碳",
+        "技术与竞对"
+      ],
+      "collection_method": "rss",
+      "status": "待核验"
+    },
     {
       "title": "An odd thought regarding grid tie vs battery based inverter efficiency.",
       "url": "https://diysolarforum.com/threads/an-odd-thought-regarding-grid-tie-vs-battery-based-inverter-efficiency.133966/",
@@ -211,6 +627,28 @@
       "status": "待核验"
     },
     {
+      "title": "Energy Department to Use Defense Production Act Funding to Expand Capacity at Seven Refineries Across Five States",
+      "url": "https://www.energy.gov/articles/energy-department-use-defense-production-act-funding-expand-capacity-seven-refineries",
+      "published_at": "2026-12-21T22:15:13Z",
+      "source_updated_at": null,
+      "id": "f7e34ffb834d1072ee69c3a2",
+      "source_id": "us-doe",
+      "source_name": "美国能源部 DOE",
+      "source_url": "https://www.energy.gov/rss/energygov/2193718",
+      "publisher_id": "us-doe",
+      "publisher_type": "公共机构",
+      "source_tier": "primary",
+      "evidence_level": "原始披露线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "矿山零碳",
+        "能源与供需"
+      ],
+      "collection_method": "rss",
+      "status": "待核验"
+    },
+    {
       "title": "TRUMPF and tesa develop laser processes to bond and debond battery insulation tapes",
       "url": "https://chargedevs.com/newswire/trumpf-and-tesa-develop-laser-processes-to-bond-and-debond-battery-insulation-tapes/",
       "published_at": "2026-12-21T17:29:48Z",
@@ -224,7 +662,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-22T04:10:51Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "技术与竞对"
@@ -246,7 +684,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-22T04:10:51Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "合作与投资"
@@ -268,7 +706,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-22T04:10:51Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "能源与供需",
@@ -291,7 +729,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-22T04:10:51Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "能源与供需"
@@ -313,7 +751,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-22T04:10:51Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "供需平衡",
         "能源与供需"
@@ -380,11 +818,55 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-22T04:10:51Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "能源与供需",
         "技术与竞对"
+      ],
+      "collection_method": "rss",
+      "status": "待核验"
+    },
+    {
+      "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
+      "published_at": "2026-12-21T12:00:00Z",
+      "source_updated_at": null,
+      "id": "73906b938b0db2ef386aebdc",
+      "source_id": "un-news",
+      "source_name": "联合国新闻 UN News",
+      "source_url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "publisher_id": "united-nations",
+      "publisher_type": "公共机构",
+      "source_tier": "primary",
+      "evidence_level": "原始披露线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "地缘与航运",
+        "地缘与贸易"
+      ],
+      "collection_method": "rss",
+      "status": "待核验"
+    },
+    {
+      "title": "Famine projected in three areas of South Sudan by March",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169040",
+      "published_at": "2026-12-21T12:00:00Z",
+      "source_updated_at": null,
+      "id": "1bcbfb9876590979947e44c9",
+      "source_id": "un-news",
+      "source_name": "联合国新闻 UN News",
+      "source_url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "publisher_id": "united-nations",
+      "publisher_type": "公共机构",
+      "source_tier": "primary",
+      "evidence_level": "原始披露线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "地缘与航运",
+        "地缘与贸易"
       ],
       "collection_method": "rss",
       "status": "待核验"
@@ -403,7 +885,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-22T04:10:51Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "能源与供需"
@@ -425,7 +907,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-22T04:10:51Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策"
       ],
@@ -451,6 +933,27 @@
         "竞争与合作",
         "能源与供需",
         "技术与竞对"
+      ],
+      "collection_method": "rss",
+      "status": "待核验"
+    },
+    {
+      "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+      "published_at": "2026-12-20T12:00:00Z",
+      "source_updated_at": null,
+      "id": "9199ce4f1228fdf544011b65",
+      "source_id": "un-news",
+      "source_name": "联合国新闻 UN News",
+      "source_url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "publisher_id": "united-nations",
+      "publisher_type": "公共机构",
+      "source_tier": "primary",
+      "evidence_level": "原始披露线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "地缘与航运"
       ],
       "collection_method": "rss",
       "status": "待核验"
@@ -492,7 +995,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-20T02:20:36Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳",
         "能源与供需"
@@ -514,7 +1017,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-20T02:20:36Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳"
       ],
@@ -535,7 +1038,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-20T02:20:36Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳"
       ],
@@ -645,7 +1148,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-19T02:38:40Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -666,7 +1169,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-19T02:38:40Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "供需平衡"
       ],
@@ -710,9 +1213,31 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-19T02:38:40Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作"
+      ],
+      "collection_method": "rss",
+      "status": "待核验"
+    },
+    {
+      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+      "published_at": "2026-12-18T12:00:00Z",
+      "source_updated_at": null,
+      "id": "5a0c8db2918e0297636dbe25",
+      "source_id": "un-news",
+      "source_name": "联合国新闻 UN News",
+      "source_url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "publisher_id": "united-nations",
+      "publisher_type": "公共机构",
+      "source_tier": "primary",
+      "evidence_level": "原始披露线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "地缘与航运",
+        "地缘与贸易"
       ],
       "collection_method": "rss",
       "status": "待核验"
@@ -731,7 +1256,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-19T02:38:40Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "能源与供需",
@@ -776,7 +1301,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-19T02:38:40Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作"
       ],
@@ -797,7 +1322,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-19T02:38:40Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "能源与供需"
@@ -819,7 +1344,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-19T02:38:40Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "能源与供需"
@@ -863,7 +1388,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-22T04:10:51Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策"
       ],
@@ -884,7 +1409,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-19T02:38:40Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策"
       ],
@@ -905,7 +1430,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-19T02:38:40Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策",
         "地缘与贸易"
@@ -1015,7 +1540,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-19T02:38:40Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳",
         "能源与供需"
@@ -1037,7 +1562,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-18T02:42:17Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳",
         "能源与供需"
@@ -1059,7 +1584,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-18T02:42:17Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "能源与供需"
@@ -1081,7 +1606,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-19T02:38:40Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需"
@@ -1103,7 +1628,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-18T02:42:17Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "供需平衡"
       ],
@@ -1124,7 +1649,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-18T02:42:17Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "能源与供需"
@@ -1146,7 +1671,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-18T02:42:17Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "能源与供需"
@@ -1168,7 +1693,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-18T02:42:17Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作"
       ],
@@ -1189,7 +1714,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-18T02:42:17Z",
-      "last_seen_at": "2026-12-19T02:38:40Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "地缘与航运",
         "地缘与贸易"
@@ -1211,7 +1736,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-18T02:42:17Z",
-      "last_seen_at": "2026-12-19T02:38:40Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "地缘与航运",
         "地缘与贸易"
@@ -1233,7 +1758,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-18T02:42:17Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "技术与竞对"
@@ -1255,7 +1780,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-18T02:42:17Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "能源与供需"
@@ -1277,7 +1802,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-18T02:42:17Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "技术与竞对"
@@ -1344,7 +1869,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-12-17T03:30:36Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "技术与竞对"
@@ -1366,7 +1891,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-18T02:42:17Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策"
       ],
@@ -1387,7 +1912,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-18T02:42:17Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策",
         "合作与投资",
@@ -1521,7 +2046,7 @@
       "source_tier": "community",
       "evidence_level": "社区讨论线索",
       "first_seen_at": "2026-12-17T03:30:36Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "技术与竞对"
@@ -1543,7 +2068,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-17T03:30:36Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳",
         "能源与供需"
@@ -1565,7 +2090,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-17T03:30:36Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "技术与竞对"
@@ -1587,7 +2112,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-17T03:30:36Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "技术与竞对"
@@ -1609,7 +2134,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-17T03:30:36Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "能源与供需"
@@ -1631,7 +2156,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-17T03:30:36Z",
-      "last_seen_at": "2026-12-19T02:38:40Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "地缘与航运",
         "地缘与贸易"
@@ -1653,7 +2178,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-16T10:17:04Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作"
       ],
@@ -1674,7 +2199,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-16T10:17:04Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "能源与供需"
@@ -1718,7 +2243,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-16T10:17:04Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作"
       ],
@@ -1806,7 +2331,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-17T03:30:36Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策",
         "合作与投资",
@@ -1852,7 +2377,7 @@
       "source_tier": "community",
       "evidence_level": "社区讨论线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破"
       ],
@@ -1918,7 +2443,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-12-15T17:02:11Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "技术与竞对"
@@ -1940,7 +2465,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-16T10:17:04Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳",
         "能源与供需"
@@ -2028,7 +2553,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-15T17:02:11Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "能源与供需"
@@ -2050,7 +2575,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-15T17:02:11Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作"
       ],
@@ -2093,7 +2618,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-15T17:02:11Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "合作与投资"
@@ -2115,7 +2640,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-15T17:02:11Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "能源与供需"
@@ -2137,32 +2662,9 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-15T17:02:11Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作"
-      ],
-      "collection_method": "rss",
-      "status": "待核验"
-    },
-    {
-      "title": "Australia trims Cheaper Home Batteries Program subsidies for residential energy storage by AU$3.2 billion",
-      "url": "https://www.energy-storage.news/australia-trims-cheaper-home-batteries-program-by-au3-2-billion-in-myefo/",
-      "published_at": "2026-12-15T04:23:58Z",
-      "source_updated_at": null,
-      "id": "352db5f4b32cdab52d2916fc",
-      "source_id": "specialist-informa",
-      "source_name": "Informa / Energy-Storage.news · Battery Technology",
-      "source_url": "https://www.energy-storage.news/feed/",
-      "publisher_id": "informa",
-      "publisher_type": "专业媒体",
-      "source_tier": "media",
-      "evidence_level": "专业媒体线索",
-      "first_seen_at": "2026-12-15T17:02:11Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
-      "categories": [
-        "竞争与合作",
-        "能源与供需",
-        "技术与竞对"
       ],
       "collection_method": "rss",
       "status": "待核验"
@@ -2249,7 +2751,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-15T17:02:11Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "技术与竞对"
@@ -2271,7 +2773,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-12-15T17:02:11Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "技术与竞对"
@@ -2346,28 +2848,6 @@
       "status": "待核验"
     },
     {
-      "title": "US Department of Commerce seeks comments in Section 232 National Security Investigation on battery imports",
-      "url": "https://www.energy-storage.news/us-department-of-commerce-seeks-comments-in-section-232-national-security-investigation-on-battery-imports/",
-      "published_at": "2026-12-14T12:00:12Z",
-      "source_updated_at": null,
-      "id": "0db65305c6199dcb8257227e",
-      "source_id": "specialist-informa",
-      "source_name": "Informa / Energy-Storage.news · Battery Technology",
-      "source_url": "https://www.energy-storage.news/feed/",
-      "publisher_id": "informa",
-      "publisher_type": "专业媒体",
-      "source_tier": "media",
-      "evidence_level": "专业媒体线索",
-      "first_seen_at": "2026-12-15T17:02:11Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
-      "categories": [
-        "竞争与合作",
-        "技术与竞对"
-      ],
-      "collection_method": "rss",
-      "status": "待核验"
-    },
-    {
       "title": "Security Council LIVE: Ukraine under fire",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168998",
       "published_at": "2026-12-14T12:00:00Z",
@@ -2434,29 +2914,6 @@
       "status": "待核验"
     },
     {
-      "title": "India’s Pai Kane Energy positions semi-solid LFP cells as safer solution for battery storage applications",
-      "url": "https://www.energy-storage.news/indias-pai-kane-energy-positions-semi-solid-lfp-cells-as-safer-solution-for-battery-storage-applications/",
-      "published_at": "2026-12-14T11:51:06Z",
-      "source_updated_at": null,
-      "id": "0291a323d6e232b89670b0e9",
-      "source_id": "specialist-informa",
-      "source_name": "Informa / Energy-Storage.news · Battery Technology",
-      "source_url": "https://www.energy-storage.news/feed/",
-      "publisher_id": "informa",
-      "publisher_type": "专业媒体",
-      "source_tier": "media",
-      "evidence_level": "专业媒体线索",
-      "first_seen_at": "2026-12-15T17:02:11Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
-      "categories": [
-        "竞争与合作",
-        "能源与供需",
-        "技术与竞对"
-      ],
-      "collection_method": "rss",
-      "status": "待核验"
-    },
-    {
       "title": "Voltage Energy showcases new microgrid system at RE+ 26",
       "url": "https://www.pv-magazine.com/2026/12/14/voltage-energy-showcases-new-microgrid-system-at-re-26/",
       "published_at": "2026-12-14T10:00:00Z",
@@ -2479,28 +2936,6 @@
       "status": "待核验"
     },
     {
-      "title": "VIDEO: The next generation of BESS, from integrated storage solutions to grid-forming capabilities",
-      "url": "https://www.energy-storage.news/video-the-next-generation-of-bess-from-integrated-storage-solutions-to-grid-forming-capabilities/",
-      "published_at": "2026-12-14T09:01:31Z",
-      "source_updated_at": null,
-      "id": "9b1a1e09edd20fea7c29805f",
-      "source_id": "specialist-informa",
-      "source_name": "Informa / Energy-Storage.news · Battery Technology",
-      "source_url": "https://www.energy-storage.news/feed/",
-      "publisher_id": "informa",
-      "publisher_type": "专业媒体",
-      "source_tier": "media",
-      "evidence_level": "专业媒体线索",
-      "first_seen_at": "2026-12-14T10:58:46Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
-      "categories": [
-        "竞争与合作",
-        "能源与供需"
-      ],
-      "collection_method": "rss",
-      "status": "待核验"
-    },
-    {
       "title": "Planned EU Industrial Accelerator Act: Who will supply the cells for Europe's electric cars in future?",
       "url": "https://www.isi.fraunhofer.de/en/blog/themen/batterie-update/batterie-zellen-herkunft-industrial-accelerator-act-eu.html",
       "published_at": "2026-12-14T09:00:00Z",
@@ -2514,7 +2949,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-12-14T10:58:46Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需"
@@ -2670,7 +3105,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-13T10:16:20Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳",
         "能源与供需"
@@ -2736,7 +3171,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-12T12:28:23Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -2801,7 +3236,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-12T12:28:23Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -2855,27 +3290,6 @@
       "status": "待核验"
     },
     {
-      "title": "From MACSE to merchant?: How Italian BESS industry has matured through the ‘cold shower’ of state-backed auctions",
-      "url": "https://www.energy-storage.news/from-macse-to-merchant-how-italian-bess-industry-has-matured-through-the-cold-shower-of-state-backed-auctions/",
-      "published_at": "2026-12-11T12:08:52Z",
-      "source_updated_at": null,
-      "id": "a2ac8f43c3ffe81d0b7a8d3c",
-      "source_id": "specialist-informa",
-      "source_name": "Informa / Energy-Storage.news · Battery Technology",
-      "source_url": "https://www.energy-storage.news/feed/",
-      "publisher_id": "informa",
-      "publisher_type": "专业媒体",
-      "source_tier": "media",
-      "evidence_level": "专业媒体线索",
-      "first_seen_at": "2026-12-11T12:18:52Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
-      "categories": [
-        "竞争与合作"
-      ],
-      "collection_method": "rss",
-      "status": "待核验"
-    },
-    {
       "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168991",
       "published_at": "2026-12-11T12:00:00Z",
@@ -2914,29 +3328,6 @@
       "categories": [
         "地缘与航运",
         "地缘与贸易"
-      ],
-      "collection_method": "rss",
-      "status": "待核验"
-    },
-    {
-      "title": "New York Power Authority targets 2.8GW of new battery storage in draft strategic plan",
-      "url": "https://www.energy-storage.news/new-york-power-authority-targets-2-8gw-of-new-battery-storage-in-draft-strategic-plan/",
-      "published_at": "2026-12-11T10:46:18Z",
-      "source_updated_at": null,
-      "id": "7773821d54a8c5fb7b5372b0",
-      "source_id": "specialist-informa",
-      "source_name": "Informa / Energy-Storage.news · Battery Technology",
-      "source_url": "https://www.energy-storage.news/feed/",
-      "publisher_id": "informa",
-      "publisher_type": "专业媒体",
-      "source_tier": "media",
-      "evidence_level": "专业媒体线索",
-      "first_seen_at": "2026-12-11T12:18:52Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
-      "categories": [
-        "竞争与合作",
-        "能源与供需",
-        "技术与竞对"
       ],
       "collection_method": "rss",
       "status": "待核验"
@@ -3066,7 +3457,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-12-15T17:02:11Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "技术与竞对"
@@ -3199,7 +3590,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-10T11:33:31Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "能源与供需"
@@ -3333,7 +3724,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-10T11:33:31Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "供需平衡",
         "能源与供需"
@@ -3355,7 +3746,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-10T11:33:31Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -3441,7 +3832,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-12-10T11:33:31Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "能源与供需",
@@ -3508,7 +3899,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-10T11:33:31Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策",
         "能源与供需",
@@ -3575,7 +3966,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-10T11:33:31Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "供需平衡"
       ],
@@ -3684,7 +4075,7 @@
       "source_tier": "community",
       "evidence_level": "社区讨论线索",
       "first_seen_at": "2026-12-08T08:34:12Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破"
       ],
@@ -3796,7 +4187,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-09T07:55:18Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策",
         "地缘与贸易"
@@ -3952,7 +4343,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-08T08:34:12Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "供需平衡",
         "能源与供需"
@@ -4303,7 +4694,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-05T04:43:00Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -4378,95 +4769,6 @@
       "status": "待核验"
     },
     {
-      "title": "“We’re not entertaining the climate wars:” The state replacing coal with wind, solar and batteries",
-      "url": "https://reneweconomy.com.au/were-not-entertaining-the-climate-wars-the-state-replacing-coal-with-wind-solar-and-batteries/",
-      "published_at": "2026-12-04T03:26:28Z",
-      "source_updated_at": null,
-      "id": "f09f1816f65cc1b24cd24c1a",
-      "source_id": "specialist-reneweconomy",
-      "source_name": "RenewEconomy",
-      "source_url": "https://reneweconomy.com.au/feed/",
-      "publisher_id": "reneweconomy",
-      "publisher_type": "专业媒体",
-      "source_tier": "media",
-      "evidence_level": "专业媒体线索",
-      "first_seen_at": "2026-12-04T11:40:17Z",
-      "last_seen_at": "2026-12-06T04:16:57Z",
-      "categories": [
-        "矿山零碳",
-        "技术与竞对"
-      ],
-      "collection_method": "rss",
-      "status": "待核验"
-    },
-    {
-      "title": "Battery price crunch claims new casualties, as another two companies go into liquidation",
-      "url": "https://reneweconomy.com.au/battery-price-crunch-claims-new-casualties-as-another-two-companies-go-into-liquidation/",
-      "published_at": "2026-12-04T02:30:00Z",
-      "source_updated_at": null,
-      "id": "b20026d7107960d4804641dd",
-      "source_id": "specialist-reneweconomy",
-      "source_name": "RenewEconomy",
-      "source_url": "https://reneweconomy.com.au/feed/",
-      "publisher_id": "reneweconomy",
-      "publisher_type": "专业媒体",
-      "source_tier": "media",
-      "evidence_level": "专业媒体线索",
-      "first_seen_at": "2026-12-04T11:40:17Z",
-      "last_seen_at": "2026-12-06T04:16:57Z",
-      "categories": [
-        "矿山零碳",
-        "技术与竞对"
-      ],
-      "collection_method": "rss",
-      "status": "待核验"
-    },
-    {
-      "title": "Record renewables output and batteries protect grid as heatwave sparks highest ever demand levels",
-      "url": "https://reneweconomy.com.au/record-renewables-output-and-batteries-protect-grid-as-heatwave-sparks-highest-ever-demand-levels/",
-      "published_at": "2026-12-04T02:10:00Z",
-      "source_updated_at": null,
-      "id": "d5d752076a3c1ef5927d7f33",
-      "source_id": "specialist-reneweconomy",
-      "source_name": "RenewEconomy",
-      "source_url": "https://reneweconomy.com.au/feed/",
-      "publisher_id": "reneweconomy",
-      "publisher_type": "专业媒体",
-      "source_tier": "media",
-      "evidence_level": "专业媒体线索",
-      "first_seen_at": "2026-12-04T11:40:17Z",
-      "last_seen_at": "2026-12-06T04:16:57Z",
-      "categories": [
-        "矿山零碳",
-        "能源与供需",
-        "技术与竞对"
-      ],
-      "collection_method": "rss",
-      "status": "待核验"
-    },
-    {
-      "title": "Big battery at Australia’s biggest solar project finished ahead of schedule, as more batteries join the grid",
-      "url": "https://reneweconomy.com.au/big-battery-at-australias-biggest-solar-project-finished-ahead-of-schedule-as-more-batteries-join-the-grid/",
-      "published_at": "2026-12-04T00:41:21Z",
-      "source_updated_at": null,
-      "id": "4a011135e8aca081d05c52ce",
-      "source_id": "specialist-reneweconomy",
-      "source_name": "RenewEconomy",
-      "source_url": "https://reneweconomy.com.au/feed/",
-      "publisher_id": "reneweconomy",
-      "publisher_type": "专业媒体",
-      "source_tier": "media",
-      "evidence_level": "专业媒体线索",
-      "first_seen_at": "2026-12-04T11:40:17Z",
-      "last_seen_at": "2026-12-04T11:40:17Z",
-      "categories": [
-        "矿山零碳",
-        "技术与竞对"
-      ],
-      "collection_method": "rss",
-      "status": "待核验"
-    },
-    {
       "title": "EU and Mercosur hold meetings to boost sustainability and trade cooperation",
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2687",
       "published_at": "2026-12-03T23:00:00Z",
@@ -4480,7 +4782,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-08T08:34:12Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策",
         "地缘与贸易"
@@ -4502,7 +4804,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-04T11:40:17Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策"
       ],
@@ -4553,72 +4855,6 @@
       "status": "待核验"
     },
     {
-      "title": "Factorial signs development deal with unnamed automaker for Solstice solid-state cells",
-      "url": "https://chargedevs.com/newswire/factorial-signs-development-deal-with-unnamed-automaker-for-solstice-solid-state-cells/",
-      "published_at": "2026-12-03T16:45:00Z",
-      "source_updated_at": null,
-      "id": "fbe2eecee5e8b7c25df55a52",
-      "source_id": "specialist-charged",
-      "source_name": "Charged EVs",
-      "source_url": "https://chargedevs.com/feed/",
-      "publisher_id": "charged",
-      "publisher_type": "专业媒体",
-      "source_tier": "media",
-      "evidence_level": "专业媒体线索",
-      "first_seen_at": "2026-12-03T22:18:22Z",
-      "last_seen_at": "2026-12-07T04:35:23Z",
-      "categories": [
-        "技术突破",
-        "技术与竞对"
-      ],
-      "collection_method": "rss",
-      "status": "待核验"
-    },
-    {
-      "title": "Battery Thermal Management by Design: How Advanced Materials Are Enabling the Next Generation of EV Batteries",
-      "url": "https://chargedevs.com/whitepapers/battery-thermal-management-by-design-why-advanced-materials-are-shaping-the-next-generation-of-ev-batteries/",
-      "published_at": "2026-12-03T16:35:00Z",
-      "source_updated_at": null,
-      "id": "0e21a3aa2050369bdbb5b20e",
-      "source_id": "specialist-charged",
-      "source_name": "Charged EVs",
-      "source_url": "https://chargedevs.com/feed/",
-      "publisher_id": "charged",
-      "publisher_type": "专业媒体",
-      "source_tier": "media",
-      "evidence_level": "专业媒体线索",
-      "first_seen_at": "2026-12-03T22:18:22Z",
-      "last_seen_at": "2026-12-07T04:35:23Z",
-      "categories": [
-        "技术突破",
-        "技术与竞对"
-      ],
-      "collection_method": "rss",
-      "status": "待核验"
-    },
-    {
-      "title": "Sunwoda launches Battery Passport 2.0 ahead of EU Batteries Regulation deadline",
-      "url": "https://chargedevs.com/newswire/sunwoda-launches-battery-passport-2-0-ahead-of-eu-batteries-regulation-deadline/",
-      "published_at": "2026-12-03T16:14:00Z",
-      "source_updated_at": null,
-      "id": "1f452e411ed63250ff449046",
-      "source_id": "specialist-charged",
-      "source_name": "Charged EVs",
-      "source_url": "https://chargedevs.com/feed/",
-      "publisher_id": "charged",
-      "publisher_type": "专业媒体",
-      "source_tier": "media",
-      "evidence_level": "专业媒体线索",
-      "first_seen_at": "2026-12-03T22:18:22Z",
-      "last_seen_at": "2026-12-04T11:40:17Z",
-      "categories": [
-        "技术突破",
-        "技术与竞对"
-      ],
-      "collection_method": "rss",
-      "status": "待核验"
-    },
-    {
       "title": "Brazil solar market to contract 30% as battery storage grows 70%",
       "url": "https://www.pv-magazine.com/2026/12/03/brazil-solar-market-to-contract-30-as-battery-storage-grows-70/",
       "published_at": "2026-12-03T15:45:00Z",
@@ -4655,7 +4891,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-03T22:18:22Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -4676,7 +4912,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-03T22:18:22Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "供需平衡",
         "能源与供需"
@@ -4702,50 +4938,6 @@
       "categories": [
         "供需平衡",
         "技术与竞对"
-      ],
-      "collection_method": "rss",
-      "status": "待核验"
-    },
-    {
-      "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168928",
-      "published_at": "2026-12-03T12:00:00Z",
-      "source_updated_at": null,
-      "id": "da009c8d7696511a423652ea",
-      "source_id": "un-news",
-      "source_name": "联合国新闻 UN News",
-      "source_url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
-      "publisher_id": "united-nations",
-      "publisher_type": "公共机构",
-      "source_tier": "primary",
-      "evidence_level": "原始披露线索",
-      "first_seen_at": "2026-12-05T04:43:00Z",
-      "last_seen_at": "2026-12-09T07:55:18Z",
-      "categories": [
-        "地缘与航运",
-        "地缘与贸易"
-      ],
-      "collection_method": "rss",
-      "status": "待核验"
-    },
-    {
-      "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168923",
-      "published_at": "2026-12-03T12:00:00Z",
-      "source_updated_at": null,
-      "id": "2f6539e997ca758d9a0a5f87",
-      "source_id": "un-news",
-      "source_name": "联合国新闻 UN News",
-      "source_url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
-      "publisher_id": "united-nations",
-      "publisher_type": "公共机构",
-      "source_tier": "primary",
-      "evidence_level": "原始披露线索",
-      "first_seen_at": "2026-12-03T22:18:22Z",
-      "last_seen_at": "2026-12-08T08:34:12Z",
-      "categories": [
-        "地缘与航运",
-        "地缘与贸易"
       ],
       "collection_method": "rss",
       "status": "待核验"
@@ -4853,7 +5045,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-02T18:29:07Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "供需平衡"
       ],
@@ -4878,71 +5070,6 @@
       "categories": [
         "供需平衡",
         "技术与竞对"
-      ],
-      "collection_method": "rss",
-      "status": "待核验"
-    },
-    {
-      "title": "Communities in Mexico tackle climate change ‘for our children and grandchildren’",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168912",
-      "published_at": "2026-12-02T12:00:00Z",
-      "source_updated_at": null,
-      "id": "9e3dd3a9a487a57b436e85fb",
-      "source_id": "un-news",
-      "source_name": "联合国新闻 UN News",
-      "source_url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
-      "publisher_id": "united-nations",
-      "publisher_type": "公共机构",
-      "source_tier": "primary",
-      "evidence_level": "原始披露线索",
-      "first_seen_at": "2026-12-03T22:18:22Z",
-      "last_seen_at": "2026-12-08T08:34:12Z",
-      "categories": [
-        "地缘与航运"
-      ],
-      "collection_method": "rss",
-      "status": "待核验"
-    },
-    {
-      "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168917",
-      "published_at": "2026-12-02T12:00:00Z",
-      "source_updated_at": null,
-      "id": "7713871f94b3d17d19bda2b7",
-      "source_id": "un-news",
-      "source_name": "联合国新闻 UN News",
-      "source_url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
-      "publisher_id": "united-nations",
-      "publisher_type": "公共机构",
-      "source_tier": "primary",
-      "evidence_level": "原始披露线索",
-      "first_seen_at": "2026-12-03T22:18:22Z",
-      "last_seen_at": "2026-12-08T08:34:12Z",
-      "categories": [
-        "地缘与航运",
-        "地缘与贸易"
-      ],
-      "collection_method": "rss",
-      "status": "待核验"
-    },
-    {
-      "title": "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168920",
-      "published_at": "2026-12-02T12:00:00Z",
-      "source_updated_at": null,
-      "id": "357d50f73c26350b1e63ee49",
-      "source_id": "un-news",
-      "source_name": "联合国新闻 UN News",
-      "source_url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
-      "publisher_id": "united-nations",
-      "publisher_type": "公共机构",
-      "source_tier": "primary",
-      "evidence_level": "原始披露线索",
-      "first_seen_at": "2026-12-03T22:18:22Z",
-      "last_seen_at": "2026-12-08T08:34:12Z",
-      "categories": [
-        "地缘与航运",
-        "地缘与贸易"
       ],
       "collection_method": "rss",
       "status": "待核验"
@@ -4983,7 +5110,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-02T18:29:07Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "供需平衡",
         "能源与供需"
@@ -5005,118 +5132,9 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-02T18:29:07Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破"
-      ],
-      "collection_method": "rss",
-      "status": "待核验"
-    },
-    {
-      "title": "World’s deepest lake sends telltale climate signals as UN Water Conference nears",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168913",
-      "published_at": "2026-12-01T12:00:00Z",
-      "source_updated_at": null,
-      "id": "c56673efae605319ddfa5c3a",
-      "source_id": "un-news",
-      "source_name": "联合国新闻 UN News",
-      "source_url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
-      "publisher_id": "united-nations",
-      "publisher_type": "公共机构",
-      "source_tier": "primary",
-      "evidence_level": "原始披露线索",
-      "first_seen_at": "2026-12-03T22:18:22Z",
-      "last_seen_at": "2026-12-07T04:35:23Z",
-      "categories": [
-        "地缘与航运"
-      ],
-      "collection_method": "rss",
-      "status": "待核验"
-    },
-    {
-      "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168906",
-      "published_at": "2026-12-01T12:00:00Z",
-      "source_updated_at": null,
-      "id": "9121d4275cecf6c538a76605",
-      "source_id": "un-news",
-      "source_name": "联合国新闻 UN News",
-      "source_url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
-      "publisher_id": "united-nations",
-      "publisher_type": "公共机构",
-      "source_tier": "primary",
-      "evidence_level": "原始披露线索",
-      "first_seen_at": "2026-12-03T22:18:22Z",
-      "last_seen_at": "2026-12-07T04:35:23Z",
-      "categories": [
-        "地缘与航运"
-      ],
-      "collection_method": "rss",
-      "status": "待核验"
-    },
-    {
-      "title": "Researchers propose module-integrated batteries to curb grid expansion",
-      "url": "https://www.pv-magazine.com/2026/12/01/researchers-propose-module-integrated-batteries-to-curb-grid-expansion/",
-      "published_at": "2026-12-01T08:45:00Z",
-      "source_updated_at": null,
-      "id": "631c056551e46460308123d9",
-      "source_id": "specialist-pv-magazine",
-      "source_name": "pv magazine / ESS News",
-      "source_url": "https://www.pv-magazine.com/feed/",
-      "publisher_id": "pv-magazine",
-      "publisher_type": "专业媒体",
-      "source_tier": "media",
-      "evidence_level": "专业媒体线索",
-      "first_seen_at": "2026-12-01T12:11:08Z",
-      "last_seen_at": "2026-12-01T12:11:08Z",
-      "categories": [
-        "供需平衡",
-        "技术与竞对"
-      ],
-      "collection_method": "rss",
-      "status": "待核验"
-    },
-    {
-      "title": "ZOE Energy Storage unveils battery-integrated EV charger for grid-constrained locations",
-      "url": "https://www.pv-magazine.com/2026/12/01/zoe-energy-storage-unveils-battery-integrated-ev-charger-for-grid-constrained-locations/",
-      "published_at": "2026-12-01T07:34:20Z",
-      "source_updated_at": null,
-      "id": "a14bdd127bfef80b4a8a517f",
-      "source_id": "specialist-pv-magazine",
-      "source_name": "pv magazine / ESS News",
-      "source_url": "https://www.pv-magazine.com/feed/",
-      "publisher_id": "pv-magazine",
-      "publisher_type": "专业媒体",
-      "source_tier": "media",
-      "evidence_level": "专业媒体线索",
-      "first_seen_at": "2026-12-01T12:11:08Z",
-      "last_seen_at": "2026-12-01T12:11:08Z",
-      "categories": [
-        "供需平衡",
-        "能源与供需",
-        "技术与竞对"
-      ],
-      "collection_method": "rss",
-      "status": "待核验"
-    },
-    {
-      "title": "Samsung SDI announces breakthrough in extending sodium-ion battery lifespan",
-      "url": "https://www.pv-magazine.com/2026/12/01/samsung-sdi-announces-breakthrough-in-extending-sodium-ion-battery-lifespan/",
-      "published_at": "2026-12-01T07:18:01Z",
-      "source_updated_at": null,
-      "id": "57512a2596ca043b5e95ba9d",
-      "source_id": "specialist-pv-magazine",
-      "source_name": "pv magazine / ESS News",
-      "source_url": "https://www.pv-magazine.com/feed/",
-      "publisher_id": "pv-magazine",
-      "publisher_type": "专业媒体",
-      "source_tier": "media",
-      "evidence_level": "专业媒体线索",
-      "first_seen_at": "2026-12-01T12:11:08Z",
-      "last_seen_at": "2026-12-01T12:11:08Z",
-      "categories": [
-        "供需平衡",
-        "技术与竞对"
       ],
       "collection_method": "rss",
       "status": "待核验"
@@ -5157,7 +5175,7 @@
       "source_tier": "community",
       "evidence_level": "社区讨论线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破"
       ],
@@ -5178,7 +5196,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-01T12:11:08Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需"
@@ -5200,7 +5218,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-01T12:11:08Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "供需平衡"
       ],
@@ -5221,7 +5239,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-22T04:10:51Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策",
         "地缘与贸易"
@@ -5243,7 +5261,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-28T04:56:40Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -5264,7 +5282,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-28T04:56:40Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "供需平衡",
         "能源与供需"
@@ -5286,7 +5304,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-27T05:20:14Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -5307,7 +5325,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-27T05:20:14Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策",
         "能源与供需"
@@ -5329,7 +5347,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -5350,7 +5368,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "技术与竞对"
@@ -5393,7 +5411,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需"
@@ -5415,7 +5433,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:25:12Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "供需平衡",
         "能源与供需"
@@ -5437,7 +5455,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策"
       ],
@@ -5458,7 +5476,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "能源与供需",
@@ -5503,7 +5521,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策"
       ],
@@ -5524,7 +5542,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策",
         "合作与投资",
@@ -5611,7 +5629,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "技术与竞对"
@@ -5746,7 +5764,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:25:12Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "供需平衡",
         "能源与供需"
@@ -5789,7 +5807,7 @@
       "source_tier": "media",
       "evidence_level": "专业媒体线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "技术与竞对"
@@ -5811,7 +5829,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策",
         "合作与投资"
@@ -5877,7 +5895,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:25:12Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "供需平衡",
         "能源与供需"
@@ -5965,7 +5983,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:25:12Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "供需平衡",
         "能源与供需"
@@ -5987,7 +6005,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-12-15T17:02:11Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "技术与竞对"
@@ -6031,7 +6049,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-12-15T17:02:11Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "技术与竞对"
@@ -6098,7 +6116,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策"
       ],
@@ -6184,7 +6202,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:25:12Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "供需平衡"
       ],
@@ -6314,7 +6332,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:25:12Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "供需平衡",
         "能源与供需"
@@ -6336,7 +6354,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:25:12Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "技术与竞对"
@@ -6358,7 +6376,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破"
       ],
@@ -6401,7 +6419,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-12-15T17:02:11Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "技术与竞对"
@@ -6510,7 +6528,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:25:12Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "供需平衡",
         "能源与供需"
@@ -6532,7 +6550,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策"
       ],
@@ -6553,7 +6571,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:25:12Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "供需平衡"
       ],
@@ -6574,7 +6592,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策"
       ],
@@ -6595,7 +6613,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:25:12Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "供需平衡"
       ],
@@ -6639,7 +6657,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-12-15T17:02:11Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "技术与竞对"
@@ -6683,7 +6701,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-12-15T17:02:11Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "技术与竞对"
@@ -6727,7 +6745,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-12-15T17:02:11Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破"
       ],
@@ -6814,7 +6832,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策"
       ],
@@ -6835,7 +6853,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策",
         "合作与投资",
@@ -7077,7 +7095,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破"
       ],
@@ -7098,7 +7116,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:25:12Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "技术与竞对"
@@ -7120,7 +7138,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:25:12Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破"
       ],
@@ -7141,7 +7159,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破"
       ],
@@ -7335,7 +7353,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策",
         "合作与投资"
@@ -7357,7 +7375,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策",
         "合作与投资",
@@ -7380,7 +7398,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:25:12Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破"
       ],
@@ -7401,7 +7419,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:25:12Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需"
@@ -7577,7 +7595,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需"
@@ -7599,7 +7617,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需",
@@ -7622,7 +7640,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策",
         "地缘与贸易"
@@ -7666,7 +7684,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策"
       ],
@@ -7687,7 +7705,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策",
         "合作与投资"
@@ -7709,7 +7727,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策",
         "合作与投资",
@@ -7732,7 +7750,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策"
       ],
@@ -7753,7 +7771,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策",
         "能源与供需",
@@ -7797,7 +7815,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需",
@@ -7884,7 +7902,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需"
@@ -7906,7 +7924,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需"
@@ -7928,7 +7946,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "技术与竞对"
@@ -7950,7 +7968,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破"
       ],
@@ -7971,7 +7989,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需",
@@ -7994,7 +8012,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需"
@@ -8016,7 +8034,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需"
@@ -8038,7 +8056,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破"
       ],
@@ -8059,7 +8077,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需"
@@ -8081,7 +8099,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需"
@@ -8103,7 +8121,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "技术与竞对"
@@ -8125,7 +8143,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "技术与竞对"
@@ -8147,7 +8165,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破"
       ],
@@ -8168,7 +8186,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破"
       ],
@@ -8189,7 +8207,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:25:12Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破"
       ],
@@ -8276,7 +8294,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破"
       ],
@@ -8297,7 +8315,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:25:12Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破"
       ],
@@ -8318,7 +8336,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "矿产与原材料",
@@ -8341,7 +8359,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:25:12Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "技术与竞对",
@@ -8364,7 +8382,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "矿产与原材料",
@@ -8387,7 +8405,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:25:12Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破"
       ],
@@ -8451,7 +8469,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需"
@@ -8540,7 +8558,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:25:12Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破"
       ],
@@ -8561,7 +8579,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "技术与竞对"
@@ -8583,7 +8601,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需"
@@ -8605,7 +8623,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破"
       ],
@@ -8626,7 +8644,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "矿产与原材料",
@@ -8649,7 +8667,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "矿产与原材料",
@@ -8673,7 +8691,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "矿产与原材料",
@@ -8698,7 +8716,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破"
       ],
@@ -8719,7 +8737,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需"
@@ -8741,7 +8759,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需"
@@ -8763,7 +8781,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "矿产与原材料",
@@ -8787,7 +8805,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "矿产与原材料",
@@ -8811,7 +8829,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "技术与竞对"
@@ -8833,7 +8851,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "技术与竞对"
@@ -8855,7 +8873,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需",
@@ -8878,7 +8896,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需"
@@ -8900,7 +8918,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破"
       ],
@@ -8921,7 +8939,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需",
@@ -8944,7 +8962,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "矿产与原材料",
@@ -8968,7 +8986,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "技术与竞对"
@@ -8990,7 +9008,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需"
@@ -9012,7 +9030,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破"
       ],
@@ -9033,7 +9051,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需",
@@ -9056,7 +9074,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破"
       ],
@@ -9077,7 +9095,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需"
@@ -9099,7 +9117,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "矿产与原材料",
@@ -9123,7 +9141,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "矿产与原材料",
@@ -9147,7 +9165,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "矿产与原材料",
@@ -9172,7 +9190,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "矿产与原材料",
@@ -9195,7 +9213,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "矿产与原材料",
@@ -9219,7 +9237,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需"
@@ -9241,7 +9259,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需",
@@ -9264,7 +9282,7 @@
       "source_tier": "research",
       "evidence_level": "专业研究线索",
       "first_seen_at": "2026-11-25T14:57:50Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "技术与竞对"
@@ -9286,7 +9304,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需",
@@ -9309,7 +9327,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需"
@@ -9331,7 +9349,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需",
@@ -9354,7 +9372,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需"
@@ -9376,7 +9394,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "能源与供需",
@@ -9399,7 +9417,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "矿产与原材料",
@@ -9424,7 +9442,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "技术突破",
         "矿产与原材料",
@@ -9433,6 +9451,147 @@
         "合作与投资"
       ],
       "collection_method": "rss",
+      "status": "待核验"
+    },
+    {
+      "title": "Kekayaan Alam untuk Rakyat, Bahlil Perkuat Komitmen Antikorupsi di Sektor Energi dan Hilirisasi",
+      "url": "https://www.esdm.go.id/en/media-center/news-archives/kekayaan-alam-untuk-rakyat-bahlil-perkuat-komitmen-antikorupsi-di-sektor-energi-dan-hilirisasi-",
+      "published_at": null,
+      "parser_version": 2,
+      "source_updated_at": null,
+      "date_note": "列表未提供可核验发布日期；不以发现时间代替",
+      "id": "effab835c8171b965b70aa29",
+      "source_id": "id-esdm",
+      "source_name": "印度尼西亚能源与矿产资源部 ESDM",
+      "source_url": "https://www.esdm.go.id/en/media-center/news-archives",
+      "publisher_id": "id-esdm",
+      "publisher_type": "公共机构",
+      "source_tier": "primary",
+      "evidence_level": "原始披露线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "资源与矿权"
+      ],
+      "collection_method": "html",
+      "status": "待核验"
+    },
+    {
+      "title": "How Lithium Ions Travel in a Solid Electrolyte",
+      "url": "https://news.samsungsdi.com/global/click?seq=497",
+      "published_at": null,
+      "parser_version": 2,
+      "source_updated_at": null,
+      "date_note": "列表未提供可核验发布日期；不以发现时间代替",
+      "id": "e1b4787229a05eebbc279717",
+      "source_id": "samsung-sdi",
+      "source_name": "Samsung SDI",
+      "source_url": "https://news.samsungsdi.com/global/",
+      "publisher_id": "samsung-sdi",
+      "publisher_type": "企业原始披露",
+      "source_tier": "primary",
+      "evidence_level": "原始披露线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "竞争与合作",
+        "矿产与原材料"
+      ],
+      "collection_method": "html",
+      "status": "待核验"
+    },
+    {
+      "title": "[뉴스]에코프로에이치엔, 차세대 허니컴 촉매 첫 출하",
+      "url": "https://ecopro.co.kr/sub0401/view/id/2247",
+      "published_at": null,
+      "parser_version": 2,
+      "source_updated_at": null,
+      "date_note": "列表未提供可核验发布日期；不以发现时间代替",
+      "id": "5f93e67b9b53fa6cf873feb8",
+      "source_id": "ecopro",
+      "source_name": "EcoPro集团",
+      "source_url": "https://ecopro.co.kr/sub0401",
+      "publisher_id": "ecopro",
+      "publisher_type": "企业原始披露",
+      "source_tier": "primary",
+      "evidence_level": "原始披露线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "原材料"
+      ],
+      "collection_method": "html",
+      "status": "待核验"
+    },
+    {
+      "title": "Pacu Eksplorasi dan Infrastruktur Gas, Pemerintah Garap 69 Cekungan Migas yang Belum Terjamah",
+      "url": "https://www.esdm.go.id/en/media-center/news-archives/pacu-eksplorasi-dan-infrastruktur-gas-pemerintah-garap-69-cekungan-migas-yang-belum-terjamah",
+      "published_at": null,
+      "parser_version": 2,
+      "source_updated_at": null,
+      "date_note": "列表未提供可核验发布日期；不以发现时间代替",
+      "id": "3a684e6c699a46a7fe5de54d",
+      "source_id": "id-esdm",
+      "source_name": "印度尼西亚能源与矿产资源部 ESDM",
+      "source_url": "https://www.esdm.go.id/en/media-center/news-archives",
+      "publisher_id": "id-esdm",
+      "publisher_type": "公共机构",
+      "source_tier": "primary",
+      "evidence_level": "原始披露线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "资源与矿权",
+        "能源与供需"
+      ],
+      "collection_method": "html",
+      "status": "待核验"
+    },
+    {
+      "title": "商务部新闻发言人就美国会审议通过《2026年出口管制现代化法案》答记者问",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_a9a02d7d0315477ea8d2fe44b020cdc5.html",
+      "published_at": null,
+      "parser_version": 2,
+      "source_updated_at": null,
+      "date_note": "列表未提供可核验发布日期；不以发现时间代替",
+      "id": "38fb968927fdb7479abf19b5",
+      "source_id": "cn-mofcom",
+      "source_name": "中国商务部",
+      "source_url": "https://www.mofcom.gov.cn/xwfb/",
+      "publisher_id": "cn-mofcom",
+      "publisher_type": "公共机构",
+      "source_tier": "primary",
+      "evidence_level": "原始披露线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "贸易与政策"
+      ],
+      "collection_method": "html",
+      "status": "待核验"
+    },
+    {
+      "title": "Vale and Caterpillar Trial Dynamic Energy Transfer to Help Boost Productivity, Reduce Diesel Use",
+      "url": "https://www.cat.com/en_US/news/machine-press-releases/vale-and-caterpillar-advance-mine-electrification-with-dynamic-energy-transfer-trial.html",
+      "published_at": null,
+      "parser_version": 2,
+      "source_updated_at": null,
+      "date_note": "列表未提供可核验发布日期；不以发现时间代替",
+      "id": "0be9077b4d6a4c5a61a686d6",
+      "source_id": "caterpillar",
+      "source_name": "Caterpillar 卡特彼勒",
+      "source_url": "https://www.cat.com/en_US/news/press-releases.html",
+      "publisher_id": "caterpillar",
+      "publisher_type": "企业原始披露",
+      "source_tier": "primary",
+      "evidence_level": "原始披露线索",
+      "first_seen_at": "2026-12-23T03:38:41Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
+      "categories": [
+        "矿山零碳",
+        "能源与供需"
+      ],
+      "collection_method": "html",
       "status": "待核验"
     },
     {
@@ -9451,7 +9610,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-22T04:10:51Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳"
       ],
@@ -9474,7 +9633,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-21T02:38:34Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "技术与竞对"
@@ -9498,7 +9657,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-20T02:20:36Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权"
       ],
@@ -9521,7 +9680,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-19T02:38:40Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权"
       ],
@@ -9544,7 +9703,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-19T02:38:40Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权"
       ],
@@ -9567,7 +9726,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-18T02:42:17Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权"
       ],
@@ -9590,7 +9749,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-18T02:42:17Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "地缘与航运",
         "航道与物流"
@@ -9614,7 +9773,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-18T02:42:17Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳"
       ],
@@ -9660,7 +9819,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-18T02:42:17Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策"
       ],
@@ -9683,7 +9842,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-18T02:42:17Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "地缘与航运"
       ],
@@ -9706,7 +9865,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-17T03:30:36Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "技术与竞对"
@@ -9730,7 +9889,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-17T03:30:36Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -9753,7 +9912,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-17T03:30:36Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳",
         "矿产与原材料"
@@ -9777,7 +9936,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-17T03:30:36Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权"
       ],
@@ -9823,7 +9982,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-16T10:17:04Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料",
         "矿产与原材料"
@@ -9847,7 +10006,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-16T10:17:04Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳",
         "航道与物流"
@@ -9871,7 +10030,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-15T17:02:11Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策"
       ],
@@ -9918,7 +10077,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-15T17:02:11Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策"
       ],
@@ -9941,7 +10100,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-15T17:02:11Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -9964,7 +10123,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-15T17:02:11Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权"
       ],
@@ -9987,7 +10146,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-15T17:02:11Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权"
       ],
@@ -10010,7 +10169,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-15T17:02:11Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策"
       ],
@@ -10033,7 +10192,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-15T17:02:11Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权"
       ],
@@ -10103,7 +10262,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-14T10:58:46Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策"
       ],
@@ -10126,7 +10285,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-14T10:58:46Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作"
       ],
@@ -10149,7 +10308,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-14T10:58:46Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -10195,7 +10354,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-14T10:58:46Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "技术与竞对"
@@ -10219,7 +10378,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-11T12:18:52Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -10265,7 +10424,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-11T12:18:52Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权"
       ],
@@ -10288,7 +10447,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-11T12:18:52Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳"
       ],
@@ -10311,7 +10470,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-11T12:18:52Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料",
         "矿产与原材料"
@@ -10335,7 +10494,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-11T12:18:52Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -10358,7 +10517,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-10T11:33:31Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权"
       ],
@@ -10381,7 +10540,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-10T11:33:31Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权"
       ],
@@ -10404,7 +10563,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-10T11:33:31Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权"
       ],
@@ -10450,7 +10609,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-10T11:33:31Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作"
       ],
@@ -10496,7 +10655,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-09T07:55:18Z",
-      "last_seen_at": "2026-12-20T02:20:36Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "技术与竞对"
@@ -10520,7 +10679,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-09T07:55:18Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "地缘与航运"
       ],
@@ -10543,7 +10702,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-09T07:55:18Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -10613,7 +10772,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-08T08:34:12Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -10636,7 +10795,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-08T08:34:12Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料",
         "能源与供需",
@@ -10661,7 +10820,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-08T08:34:12Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权"
       ],
@@ -10777,7 +10936,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-04T11:40:17Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳",
         "矿产与原材料",
@@ -10802,7 +10961,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-03T22:18:22Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "技术与竞对"
@@ -10826,7 +10985,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-03T22:18:22Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作"
       ],
@@ -10849,7 +11008,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-03T22:18:22Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作"
       ],
@@ -10895,7 +11054,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-03T22:18:22Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作"
       ],
@@ -10918,7 +11077,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-03T22:18:22Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "技术与竞对"
@@ -10965,7 +11124,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-03T22:18:22Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "航道与物流"
@@ -11012,7 +11171,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-03T22:18:22Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权"
       ],
@@ -11035,7 +11194,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-03T22:18:22Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策"
       ],
@@ -11058,7 +11217,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-03T22:18:22Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -11081,7 +11240,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-02T18:29:07Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -11151,7 +11310,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-02T18:29:07Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -11197,7 +11356,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-02T18:29:07Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -11220,7 +11379,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-02T18:29:07Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -11243,7 +11402,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-02T18:29:07Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -11290,7 +11449,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-02T18:29:07Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作"
       ],
@@ -11337,7 +11496,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-01T12:11:08Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作"
       ],
@@ -11383,7 +11542,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-01T12:11:08Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "技术与竞对"
@@ -11407,7 +11566,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-01T12:11:08Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳"
       ],
@@ -11453,7 +11612,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-12-01T12:11:08Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "技术与竞对"
@@ -11548,7 +11707,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-30T04:30:07Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -11665,7 +11824,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-27T05:20:14Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策"
       ],
@@ -11734,7 +11893,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-27T05:20:14Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -11780,7 +11939,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-27T05:20:14Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "能源与供需"
@@ -11850,7 +12009,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳",
         "能源与供需"
@@ -11874,7 +12033,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳"
       ],
@@ -11897,7 +12056,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -12036,7 +12195,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权"
       ],
@@ -12107,7 +12266,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料",
         "技术与竞对"
@@ -12131,7 +12290,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳"
       ],
@@ -12177,7 +12336,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "技术与竞对",
@@ -12296,7 +12455,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "能源与供需"
@@ -12389,7 +12548,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -12412,7 +12571,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权",
         "矿产与原材料",
@@ -12437,7 +12596,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳"
       ],
@@ -12484,7 +12643,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作"
       ],
@@ -12531,7 +12690,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权"
       ],
@@ -12578,7 +12737,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -12601,7 +12760,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳"
       ],
@@ -12624,7 +12783,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳",
         "能源与供需"
@@ -12672,7 +12831,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权",
         "矿产与原材料",
@@ -12697,7 +12856,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳",
         "矿产与原材料",
@@ -12885,7 +13044,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "贸易与政策"
       ],
@@ -12931,7 +13090,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作"
       ],
@@ -12977,7 +13136,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳"
       ],
@@ -13000,7 +13159,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -13069,7 +13228,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳"
       ],
@@ -13116,7 +13275,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权"
       ],
@@ -13163,7 +13322,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳"
       ],
@@ -13186,7 +13345,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "能源与供需",
@@ -13235,7 +13394,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳",
         "技术与竞对"
@@ -13259,7 +13418,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳",
         "能源与供需"
@@ -13306,7 +13465,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "技术与竞对"
@@ -13330,7 +13489,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料",
         "矿产与原材料",
@@ -13356,7 +13515,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -13379,7 +13538,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -13402,7 +13561,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "能源与供需",
@@ -13427,7 +13586,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权"
       ],
@@ -13473,7 +13632,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权"
       ],
@@ -13542,7 +13701,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -13565,7 +13724,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -13659,7 +13818,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳"
       ],
@@ -13682,7 +13841,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳",
         "能源与供需"
@@ -13776,7 +13935,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -13823,7 +13982,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -13846,7 +14005,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作"
       ],
@@ -13869,7 +14028,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -13892,7 +14051,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳"
       ],
@@ -13938,7 +14097,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权"
       ],
@@ -14151,7 +14310,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权"
       ],
@@ -14198,7 +14357,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作"
       ],
@@ -14267,7 +14426,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -14313,7 +14472,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -14336,7 +14495,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳"
       ],
@@ -14359,7 +14518,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "能源与供需",
@@ -14407,7 +14566,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳",
         "能源与供需",
@@ -14457,7 +14616,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作"
       ],
@@ -14550,7 +14709,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料",
         "能源与供需"
@@ -14691,7 +14850,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "能源与供需"
@@ -14787,7 +14946,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "能源与供需"
@@ -14834,7 +14993,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作"
       ],
@@ -14880,7 +15039,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳"
       ],
@@ -14927,7 +15086,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权"
       ],
@@ -14998,7 +15157,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料",
         "矿产与原材料"
@@ -15092,7 +15251,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳"
       ],
@@ -15115,7 +15274,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权"
       ],
@@ -15138,7 +15297,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -15161,7 +15320,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "技术与竞对"
@@ -15232,7 +15391,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳"
       ],
@@ -15255,7 +15414,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作"
       ],
@@ -15278,7 +15437,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料",
         "合作与投资"
@@ -15302,7 +15461,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳",
         "矿产与原材料"
@@ -15326,7 +15485,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权"
       ],
@@ -15349,7 +15508,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权"
       ],
@@ -15490,7 +15649,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳"
       ],
@@ -15537,7 +15696,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料",
         "矿产与原材料"
@@ -15608,7 +15767,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料",
         "矿产与原材料"
@@ -15632,7 +15791,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳",
         "能源与供需"
@@ -15679,7 +15838,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料",
         "矿产与原材料",
@@ -15751,7 +15910,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳",
         "能源与供需"
@@ -15821,7 +15980,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳"
       ],
@@ -15890,7 +16049,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权"
       ],
@@ -15913,7 +16072,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -15960,7 +16119,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳"
       ],
@@ -15983,7 +16142,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -16052,7 +16211,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳",
         "矿产与原材料",
@@ -16147,7 +16306,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作"
       ],
@@ -16170,7 +16329,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -16193,7 +16352,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳",
         "能源与供需"
@@ -16217,7 +16376,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料",
         "能源与供需",
@@ -16266,7 +16425,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作",
         "能源与供需"
@@ -16504,7 +16663,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权",
         "矿产与原材料"
@@ -16528,7 +16687,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "资源与矿权"
       ],
@@ -16551,7 +16710,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料",
         "合作与投资"
@@ -16598,7 +16757,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳",
         "能源与供需"
@@ -16692,7 +16851,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳",
         "能源与供需"
@@ -16926,7 +17085,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作"
       ],
@@ -16973,7 +17132,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料",
         "矿产与原材料"
@@ -16997,7 +17156,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -17020,7 +17179,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -17067,7 +17226,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳",
         "航道与物流"
@@ -17091,7 +17250,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -17117,53 +17276,6 @@
       "last_seen_at": "2026-12-01T12:11:08Z",
       "categories": [
         "原材料"
-      ],
-      "collection_method": "html",
-      "status": "待核验"
-    },
-    {
-      "title": "Dari Tambang ke Chip, Indonesia Tawarkan Hilirisasi Mineral Kritis untuk Industri Semikonduktor Korea",
-      "url": "https://www.esdm.go.id/en/media-center/news-archives/dari-tambang-ke-chip-indonesia-tawarkan-hilirisasi-mineral-kritis-untuk-industri-semikonduktor-korea",
-      "published_at": null,
-      "parser_version": 2,
-      "source_updated_at": null,
-      "date_note": "列表未提供可核验发布日期；不以发现时间代替",
-      "id": "0ef347eeb22a551a62bc0e64",
-      "source_id": "id-esdm",
-      "source_name": "印度尼西亚能源与矿产资源部 ESDM",
-      "source_url": "https://www.esdm.go.id/en/media-center/news-archives",
-      "publisher_id": "id-esdm",
-      "publisher_type": "公共机构",
-      "source_tier": "primary",
-      "evidence_level": "原始披露线索",
-      "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-11-27T05:20:14Z",
-      "categories": [
-        "资源与矿权",
-        "矿产与原材料"
-      ],
-      "collection_method": "html",
-      "status": "待核验"
-    },
-    {
-      "title": "Susuri Ujung Kulon dengan Kapal dan Drone, Kementerian ESDM Pastikan Tak Ada Tambang di Taman Nasional",
-      "url": "https://www.esdm.go.id/en/media-center/news-archives/susuri-ujung-kulon-dengan-kapal-dan-drone-kementerian-esdm-pastikan-tak-ada-tambang-di-taman-nasional",
-      "published_at": null,
-      "parser_version": 2,
-      "source_updated_at": null,
-      "date_note": "列表未提供可核验发布日期；不以发现时间代替",
-      "id": "0e75de7165bd39d2f1450b03",
-      "source_id": "id-esdm",
-      "source_name": "印度尼西亚能源与矿产资源部 ESDM",
-      "source_url": "https://www.esdm.go.id/en/media-center/news-archives",
-      "publisher_id": "id-esdm",
-      "publisher_type": "公共机构",
-      "source_tier": "primary",
-      "evidence_level": "原始披露线索",
-      "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-14T10:58:46Z",
-      "categories": [
-        "资源与矿权"
       ],
       "collection_method": "html",
       "status": "待核验"
@@ -17207,7 +17319,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -17215,7 +17327,7 @@
       "status": "待核验"
     },
     {
-      "title": "New Cat ® 302.4 Compact Radius and 302.6 Mini Excavators Offer Enhanced Performance",
+      "title": "2026-10-07 New Cat ® 302.4 Compact Radius and 302.6 Mini Excavators Offer Enhanced Performance",
       "url": "https://www.cat.com/en_US/news/machine-press-releases/new-cat-302-4-compact-radius-and-302-6-mini-excavators-offer.html",
       "published_at": null,
       "parser_version": 2,
@@ -17230,7 +17342,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳"
       ],
@@ -17278,7 +17390,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -17301,7 +17413,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "竞争与合作"
       ],
@@ -17324,7 +17436,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料"
       ],
@@ -17347,7 +17459,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "原材料",
         "合作与投资"
@@ -17371,7 +17483,7 @@
       "source_tier": "primary",
       "evidence_level": "原始披露线索",
       "first_seen_at": "2026-11-25T13:48:32Z",
-      "last_seen_at": "2026-12-22T04:10:51Z",
+      "last_seen_at": "2026-12-23T03:38:41Z",
       "categories": [
         "矿山零碳",
         "合作与投资"
@@ -17418,8 +17530,8 @@
       "initial_baseline": false,
       "coverage_note": "电池技术、储能、国际工厂、合作和服务；免费公开新闻与公告标题、链接及披露事实。",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 9,
       "relevant_count": 9,
       "latest_publication_at": null,
@@ -17441,8 +17553,8 @@
       "initial_baseline": false,
       "coverage_note": "储能与动力电池、工厂产线、订单与技术发布；免费公开新闻与公告标题、链接及披露事实。",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 1,
       "relevant_count": 1,
       "latest_publication_at": null,
@@ -17464,8 +17576,8 @@
       "initial_baseline": false,
       "coverage_note": "动力储能电池、客户合作、技术与电池护照；免费公开新闻与公告标题、链接及披露事实。",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 10,
       "relevant_count": 10,
       "latest_publication_at": null,
@@ -17487,8 +17599,8 @@
       "initial_baseline": false,
       "coverage_note": "储能系统、动力电池、海外客户与工厂合作；免费公开新闻与公告标题、链接及披露事实。",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 10,
       "relevant_count": 10,
       "latest_publication_at": null,
@@ -17510,7 +17622,7 @@
       "initial_baseline": false,
       "coverage_note": "电池财报、储能布局、材料供应链与产能计划；免费公开新闻与公告标题、链接及披露事实。",
       "status": "failed",
-      "checked_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
       "last_success_at": "2026-12-21T02:38:34Z",
       "item_count": 0,
       "relevant_count": 0,
@@ -17531,14 +17643,14 @@
       "initial_baseline": false,
       "coverage_note": "动力储能电池、固态样品、订单与产能；免费公开新闻与公告标题、链接及披露事实。",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 8,
       "relevant_count": 8,
       "latest_publication_at": null,
       "error": null,
       "http_status": 200,
-      "bytes": 22706
+      "bytes": 22713
     },
     {
       "id": "panasonic",
@@ -17554,8 +17666,8 @@
       "initial_baseline": false,
       "coverage_note": "电池研发、量产、数据中心电源及海外工厂；免费公开新闻与公告标题、链接及披露事实。",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 62,
       "relevant_count": 62,
       "latest_publication_at": "2026-12-17T15:00:00Z",
@@ -17577,8 +17689,8 @@
       "initial_baseline": false,
       "coverage_note": "固态电池研发、客户验证和产线进展；免费公开新闻与公告标题、链接及披露事实。",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 10,
       "relevant_count": 10,
       "latest_publication_at": "2026-11-11T14:00:33Z",
@@ -17600,8 +17712,8 @@
       "initial_baseline": false,
       "coverage_note": "硅负极高能量密度电芯、产能与客户验证；免费公开新闻与公告标题、链接及披露事实。",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 10,
       "relevant_count": 10,
       "latest_publication_at": "2026-12-16T13:30:00Z",
@@ -17623,8 +17735,8 @@
       "initial_baseline": false,
       "coverage_note": "盐湖锂资源、产销、合资与新建项目；免费公开新闻与公告标题、链接及披露事实。",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 5,
       "relevant_count": 5,
       "latest_publication_at": null,
@@ -17646,7 +17758,7 @@
       "initial_baseline": false,
       "coverage_note": "锂辉石产销、季度报告、融资和矿山电力合同；免费公开新闻与公告标题、链接及披露事实。",
       "status": "failed",
-      "checked_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
       "last_success_at": "2026-11-25T13:53:53Z",
       "item_count": 0,
       "relevant_count": 0,
@@ -17667,7 +17779,7 @@
       "initial_baseline": false,
       "coverage_note": "Finniss锂矿复产、出货、季度经营及董事公告；免费公开新闻与公告标题、链接及披露事实。",
       "status": "failed",
-      "checked_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
       "last_success_at": "2026-11-25T13:53:53Z",
       "item_count": 0,
       "relevant_count": 0,
@@ -17688,8 +17800,8 @@
       "initial_baseline": false,
       "coverage_note": "天然石墨矿山、负极材料、客户认证与供应；免费公开新闻与公告标题、链接及披露事实。",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 9,
       "relevant_count": 9,
       "latest_publication_at": null,
@@ -17711,8 +17823,8 @@
       "initial_baseline": false,
       "coverage_note": "铜钴矿山、海外资源项目与产销披露；免费公开新闻与公告标题、链接及披露事实。",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 12,
       "relevant_count": 12,
       "latest_publication_at": null,
@@ -17734,8 +17846,8 @@
       "initial_baseline": false,
       "coverage_note": "镍钴冶炼、前驱体正极、印尼项目及合作；免费公开新闻与公告标题、链接及披露事实。",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 7,
       "relevant_count": 7,
       "latest_publication_at": null,
@@ -17757,14 +17869,14 @@
       "initial_baseline": false,
       "coverage_note": "正极材料、镍资源与电池材料客户；原文韩语；免费公开新闻与公告标题、链接及披露事实。",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 10,
       "relevant_count": 10,
       "latest_publication_at": null,
       "error": null,
       "http_status": 200,
-      "bytes": 37989
+      "bytes": 38069
     },
     {
       "id": "umicore",
@@ -17780,8 +17892,8 @@
       "initial_baseline": false,
       "coverage_note": "正极材料、回收、金属加工和工厂策略；免费公开新闻与公告标题、链接及披露事实。",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 20,
       "relevant_count": 20,
       "latest_publication_at": null,
@@ -17803,8 +17915,8 @@
       "initial_baseline": false,
       "coverage_note": "人造石墨负极、量产资格、客户合同与北美融资；免费公开新闻与公告标题、链接及披露事实。",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 8,
       "relevant_count": 8,
       "latest_publication_at": null,
@@ -17826,8 +17938,8 @@
       "initial_baseline": false,
       "coverage_note": "矿山绿电、电动矿卡、电池系统和能源合作；免费公开新闻与公告标题、链接及披露事实。",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 8,
       "relevant_count": 8,
       "latest_publication_at": null,
@@ -17849,14 +17961,14 @@
       "initial_baseline": false,
       "coverage_note": "矿山电动装备、离网供电、发电机及客户试验；免费公开新闻与公告标题、链接及披露事实。",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 30,
       "relevant_count": 30,
       "latest_publication_at": null,
       "error": null,
       "http_status": 200,
-      "bytes": 643677
+      "bytes": 643713
     },
     {
       "id": "eia-today-in-energy",
@@ -17872,8 +17984,8 @@
       "initial_baseline": false,
       "coverage_note": "能源供需、发电、电池储能、电力与油气航运的公开数据和分析",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 21,
       "relevant_count": 21,
       "latest_publication_at": "2026-12-21T14:00:00Z",
@@ -17895,7 +18007,7 @@
       "initial_baseline": false,
       "coverage_note": "公开能源、电动车、电池、关键矿产及能源安全新闻与报告",
       "status": "failed",
-      "checked_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
       "last_success_at": "2026-11-25T13:53:53Z",
       "item_count": 0,
       "relevant_count": 0,
@@ -17916,8 +18028,8 @@
       "initial_baseline": false,
       "coverage_note": "海上安全、通航风险和航运规则的官方公开通报",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 3,
       "relevant_count": 3,
       "latest_publication_at": null,
@@ -17938,13 +18050,15 @@
       "max_items": 40,
       "initial_baseline": false,
       "coverage_note": "冲突、能源、贸易及人道事件官方报道",
-      "status": "failed",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-19T02:38:40Z",
-      "item_count": 0,
-      "relevant_count": 0,
-      "latest_publication_at": null,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+      "status": "success",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
+      "item_count": 30,
+      "relevant_count": 10,
+      "latest_publication_at": "2026-12-22T12:00:00Z",
+      "error": null,
+      "http_status": 200,
+      "bytes": 34756
     },
     {
       "id": "us-ofac",
@@ -17960,7 +18074,7 @@
       "initial_baseline": false,
       "coverage_note": "制裁名单变动、一般许可、豁免与执法公告",
       "status": "failed",
-      "checked_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
       "last_success_at": "2026-12-18T02:42:17Z",
       "item_count": 0,
       "relevant_count": 0,
@@ -17981,14 +18095,14 @@
       "initial_baseline": false,
       "coverage_note": "贸易协定、保障措施、反倾销和市场准入公开新闻",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 30,
       "relevant_count": 30,
       "latest_publication_at": "2026-12-20T23:00:00Z",
       "error": null,
       "http_status": 200,
-      "bytes": 46002
+      "bytes": 46001
     },
     {
       "id": "cn-mofcom",
@@ -18004,14 +18118,14 @@
       "initial_baseline": false,
       "coverage_note": "出口管制、贸易救济、协定、对外投资和经贸谈判信息",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 24,
-      "relevant_count": 8,
+      "relevant_count": 9,
       "latest_publication_at": null,
       "error": null,
       "http_status": 200,
-      "bytes": 22291
+      "bytes": 22416
     },
     {
       "id": "cn-ndrc",
@@ -18027,14 +18141,14 @@
       "initial_baseline": false,
       "coverage_note": "能源价格、储能、产业投资和项目政策公开信息",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 19,
-      "relevant_count": 4,
+      "relevant_count": 3,
       "latest_publication_at": null,
       "error": null,
       "http_status": 200,
-      "bytes": 16429
+      "bytes": 16545
     },
     {
       "id": "us-doe",
@@ -18050,14 +18164,14 @@
       "initial_baseline": false,
       "coverage_note": "能源政策、项目资助、储能及关键材料计划公开发布",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 10,
       "relevant_count": 9,
-      "latest_publication_at": "2026-12-19T15:08:34Z",
+      "latest_publication_at": "2026-12-21T22:15:13Z",
       "error": null,
       "http_status": 200,
-      "bytes": 7606
+      "bytes": 7502
     },
     {
       "id": "csiro",
@@ -18073,7 +18187,7 @@
       "initial_baseline": false,
       "coverage_note": "电池、关键矿产、制造工艺、矿山能源与商业化研究",
       "status": "failed",
-      "checked_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
       "last_success_at": "2026-12-08T08:34:12Z",
       "item_count": 0,
       "relevant_count": 0,
@@ -18094,14 +18208,14 @@
       "initial_baseline": false,
       "coverage_note": "电池材料、制造、回收、先进计算与能源科研原始披露",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 12,
       "relevant_count": 0,
-      "latest_publication_at": "2026-12-21T21:21:00Z",
+      "latest_publication_at": "2026-12-22T20:09:03Z",
       "error": null,
       "http_status": 200,
-      "bytes": 189827
+      "bytes": 193081
     },
     {
       "id": "pnnl",
@@ -18117,14 +18231,14 @@
       "initial_baseline": false,
       "coverage_note": "储能电池、材料、电网可靠性和技术示范研究",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 8,
       "relevant_count": 0,
       "latest_publication_at": null,
       "error": null,
       "http_status": 200,
-      "bytes": 212102
+      "bytes": 212024
     },
     {
       "id": "id-esdm",
@@ -18140,14 +18254,14 @@
       "initial_baseline": false,
       "coverage_note": "矿产下游化、镍煤能源政策和矿业项目官方消息",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 15,
       "relevant_count": 15,
       "latest_publication_at": null,
       "error": null,
       "http_status": 200,
-      "bytes": 50781
+      "bytes": 50740
     },
     {
       "id": "cochilco",
@@ -18163,14 +18277,14 @@
       "initial_baseline": false,
       "coverage_note": "铜与锂市场、矿业投资组合、用能/用水公开报告及统计",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 9,
       "relevant_count": 9,
       "latest_publication_at": "2026-12-18T15:20:12Z",
       "error": null,
       "http_status": 200,
-      "bytes": 13898
+      "bytes": 14000
     },
     {
       "id": "specialist-informa",
@@ -18186,14 +18300,14 @@
       "initial_baseline": false,
       "coverage_note": "BESS订单、系统集成商、产线、材料和电芯制造；合并Energy-Storage.news、PV Tech与Battery Technology入口。",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 300,
       "relevant_count": 300,
-      "latest_publication_at": "2026-12-21T14:44:28Z",
+      "latest_publication_at": "2026-12-22T15:05:21Z",
       "error": null,
       "http_status": 200,
-      "bytes": 387229
+      "bytes": 386204
     },
     {
       "id": "specialist-pv-magazine",
@@ -18209,14 +18323,14 @@
       "initial_baseline": false,
       "coverage_note": "储能招标、并网、电站收益、技术与回收；优先ESS News与储能栏目，排除泛光伏组件营销。",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 10,
-      "relevant_count": 2,
-      "latest_publication_at": "2026-12-21T16:45:00Z",
+      "relevant_count": 3,
+      "latest_publication_at": "2026-12-22T16:15:00Z",
       "error": null,
       "http_status": 200,
-      "bytes": 54731
+      "bytes": 54041
     },
     {
       "id": "specialist-charged",
@@ -18232,14 +18346,14 @@
       "initial_baseline": false,
       "coverage_note": "电池工程、正负极与电解液、生产设备、热管理、充电与整车供应链。",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 10,
       "relevant_count": 4,
-      "latest_publication_at": "2026-12-21T17:29:48Z",
+      "latest_publication_at": "2026-12-22T17:15:30Z",
       "error": null,
       "http_status": 200,
-      "bytes": 51095
+      "bytes": 49724
     },
     {
       "id": "specialist-volta",
@@ -18255,8 +18369,8 @@
       "initial_baseline": false,
       "coverage_note": "年度Battery Report与专业作者博客：材料认证、LFP迭代、制造、隔膜及产业链生态。",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 10,
       "relevant_count": 10,
       "latest_publication_at": "2026-12-17T00:42:24Z",
@@ -18278,8 +18392,8 @@
       "initial_baseline": false,
       "coverage_note": "电池产业链路线图、欧洲生产与回收能力、材料供需和技术商业化的研究者博客。",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 17,
       "relevant_count": 17,
       "latest_publication_at": "2026-12-14T09:00:00Z",
@@ -18301,8 +18415,8 @@
       "initial_baseline": false,
       "coverage_note": "储能安全、热失控测试、系统可靠性、长时储能与公开工程工具。",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 10,
       "relevant_count": 10,
       "latest_publication_at": "2026-09-03T22:22:33Z",
@@ -18324,14 +18438,14 @@
       "initial_baseline": false,
       "coverage_note": "澳洲大型电池、矿山供电、离网系统、并网和电力市场新闻。",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 10,
-      "relevant_count": 1,
-      "latest_publication_at": "2026-12-22T03:04:26Z",
+      "relevant_count": 4,
+      "latest_publication_at": "2026-12-23T03:28:10Z",
       "error": null,
       "http_status": 200,
-      "bytes": 17768
+      "bytes": 17841
     },
     {
       "id": "specialist-canary",
@@ -18347,14 +18461,14 @@
       "initial_baseline": false,
       "coverage_note": "美国储能、电池制造、供应链和商业模式的深度报道。",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 100,
       "relevant_count": 6,
-      "latest_publication_at": "2026-12-21T23:00:00Z",
+      "latest_publication_at": "2026-12-22T08:30:00Z",
       "error": null,
       "http_status": 200,
-      "bytes": 94375
+      "bytes": 94423
     },
     {
       "id": "specialist-esig",
@@ -18370,8 +18484,8 @@
       "initial_baseline": false,
       "coverage_note": "构网型变流器、储能并网、运行、可靠性与系统规划的工程研究。",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 10,
       "relevant_count": 0,
       "latest_publication_at": "2026-12-09T15:30:28Z",
@@ -18392,15 +18506,13 @@
       "max_items": 8,
       "initial_baseline": false,
       "coverage_note": "终端用户的LFP一致性、BMS兼容、待机损耗、实际运行和故障反馈。",
-      "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
+      "status": "failed",
+      "checked_at": "2026-12-23T03:38:41Z",
       "last_success_at": "2026-12-22T04:10:51Z",
-      "item_count": 100,
-      "relevant_count": 13,
-      "latest_publication_at": "2026-12-22T04:10:37Z",
-      "error": null,
-      "http_status": 200,
-      "bytes": 142726
+      "item_count": 0,
+      "relevant_count": 0,
+      "latest_publication_at": null,
+      "error": "URLError: <urlopen error timed out>"
     },
     {
       "id": "specialist-secondlife",
@@ -18416,11 +18528,11 @@
       "initial_baseline": false,
       "coverage_note": "退役电池分选、梯次利用、BMS、储能运行与实测讨论。",
       "status": "success",
-      "checked_at": "2026-12-22T04:10:51Z",
-      "last_success_at": "2026-12-22T04:10:51Z",
+      "checked_at": "2026-12-23T03:38:41Z",
+      "last_success_at": "2026-12-23T03:38:41Z",
       "item_count": 16,
       "relevant_count": 4,
-      "latest_publication_at": "2026-12-20T07:28:26Z",
+      "latest_publication_at": "2026-12-22T07:23:31Z",
       "error": null,
       "http_status": 200,
       "bytes": 25484
