@@ -1,106 +1,188 @@
 {
   "meta": {
-    "as_of": "2026-12-22",
-    "generated_at": "2026-12-22T08:10:18+08:00",
+    "as_of": "2026-12-23",
+    "generated_at": "2026-12-23T08:45:23+08:00",
     "scope": "面向宁德时代产业投资视角的公开产业观察样本；不代表宁德时代内部口径、实际投资清单或已知业务敞口。",
     "mode": "原始证据核验与产业链因果研究",
-    "update_note": "补录LGES波兰储能产线转换披露，更新欧洲本地化及铜箔研究；新增3个12月21日LME现金观察。LGES发布时间略早于严格24小时窗口；金川及任丘价格候选未达到原件门槛。",
+    "update_note": "12月22日THPAL拟收购及12月21日CBNC停产计划历史补证；12月20日铁海联运首发历史补录；12月22日新增4个实际行情观察。未取得蔚来新合作原件，不入结论。",
     "research_audit": {
-      "window": "2026-12-21 08:10至2026-12-22 08:10北京时间",
-      "focus": "欧洲本地ESS竞争及金属行情，重点资源与负极复核",
+      "window": "2026-12-22 08:45至2026-12-23 08:45北京时间（公告无具体时刻不保证严格窗口）",
+      "focus": "菲律宾镍钴资产生命周期、铁海联运、材料报价与重点议题",
       "checked_sources": [
         {
-          "name": "LGES波兰",
-          "url": "https://news.lgensol.com/company-news/supplementary-stories/5776/",
+          "name": "Sumitomo Metal Mining",
+          "url": "https://www.smm.co.jp/en/news/release/2026/12/002241.html",
           "status": "成功",
-          "note": "12月21日企业正文，活动11月26日"
+          "note": "收购决定，预计2027年1月底交割；未披露对价或新增产量。"
         },
         {
-          "name": "LGES合同",
-          "url": "https://news.lgensol.com/company-news/press-releases/3748/",
+          "name": "Nickel Asia / PSE EDGE",
+          "url": "https://edge.pse.com.ph/downloadHtml.do?file_id=1991477",
           "status": "成功",
-          "note": "2025年3月25日LFP合同"
+          "note": "董事会报告日期11月12日；独立实际披露时刻未确认；售股需最终协议与交割条件。"
         },
         {
-          "name": "PGE季度报告",
-          "url": "https://www.gkpge.pl/content/download/c4df76c414c93d0275f1305fa4466ab4/file/2_pge_gk_q1_2026_sprawozdanie_zarzadu_z_dzialalnosci_gk_pge.pdf?contentId=254663&inLanguage=pol-PL&version=2#page=42",
+          "name": "Sumitomo Metal Mining",
+          "url": "https://www.smm.co.jp/en/news/release/uploaded_files/20261221_PressRelease1_EN.pdf",
           "status": "成功",
-          "note": "第42页PDF图像核验；报告期非发布日期"
+          "note": "两页原件图像核验；未来停产和替代炉计划，非已经实现。"
         },
         {
-          "name": "PGE合同",
-          "url": "https://www.gkpge.pl/en/for-investors/current-reports/signing-of-the-agreement-for-construction-of-an-energy-storage-facility-in-zarnowiec",
-          "status": "部分可读",
-          "note": "官方搜索索引有正文，直连失败"
+          "name": "CATL",
+          "url": "https://www.catl.com/news/10473.html",
+          "status": "成功",
+          "note": "20个通用箱首发，拟由厦门海运德国；未确认到港。"
+        },
+        {
+          "name": "国家铁路局等四单位",
+          "url": "https://source.nra.gov.cn/xxgk/gkml/ztjg/gfzd/gfxw/zuti/jgzf/202611/t20261130_352431.shtml",
+          "status": "成功",
+          "note": "第5条动力型电池分类试运，第8—10条储能运输和设备适配；不能外推为全面放开。"
         },
         {
           "name": "Cochilco",
-          "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17225/rueda-21-12-2026.pdf",
+          "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17236/rueda-22-12-2026.pdf",
           "status": "成功",
-          "note": "21日日度PDF正文及图像"
+          "note": "正文和原页图像核对；LSEG金属指标、智利央行锂指标。"
+        },
+        {
+          "name": "CATL新闻目录",
+          "url": "https://www.catl.com/news/",
+          "status": "成功",
+          "note": "最新12月20日；12月22日蔚来合作仅获媒体线索，未取得原始公告"
         },
         {
           "name": "Syrah",
           "url": "https://www.syrahresources.com.au/news",
           "status": "成功",
-          "note": "最新新闻13日；未查完交易所公告"
+          "note": "最新新闻12月13日；非全部交易所披露"
         },
         {
-          "name": "NOVONIX",
-          "url": "https://ir.novonixgroup.com/news-events/news-releases",
-          "status": "失败",
-          "note": "直连失败"
+          "name": "NOVONIX IR",
+          "url": "https://ir.novonixgroup.com/",
+          "status": "成功",
+          "note": "IR页面可读；公司新闻列表动态部分未完整加载，未取得新认证原件"
         },
         {
           "name": "Merdeka",
           "url": "https://merdekabattery.com/en/investor/announcements/information-disclosure",
           "status": "成功",
-          "note": "最新17日回购期结束"
-        },
-        {
-          "name": "刚果总理府",
-          "url": "https://www.primature.gouv.cd/compte-rendu-conseils-des-ministres/",
-          "status": "成功",
-          "note": "可见纪要最新11月20日"
+          "note": "最新12月17日回购期结束；未确认新增实产"
         },
         {
           "name": "ACP刚果",
           "url": "https://acp.cd/economie/la-rdc-suspend-la-commercialisation-du-cobalt-des-le-30-novembre-2026/",
           "status": "成功",
-          "note": "既有11月24日报道，未取得恢复决定"
+          "note": "11月24日既有通知报道，定向搜索未发现正式恢复决定"
         },
         {
-          "name": "金川招标公开转载",
-          "url": "https://620302.bidcenter.com.cn/bidinfo-1-a0f73512c37219a98c77b9adec2f47c053a1a387653f9655.html",
-          "status": "部分可读",
-          "note": "遮蔽字段，未取得官方原件；不入结论"
-        },
-        {
-          "name": "任丘设备采购",
-          "url": "https://ggzyfw.beijing.gov.cn/xtgghbzbgg/20260807/5659673.html",
+          "name": "LEAG/HyperStrong",
+          "url": "https://www.leag.de/de/news/details/spatenstich-fuer-gigabattery-boxberg-400-leag-clean-power-startet-grossbatterieprojekt-in-sachsen/",
           "status": "成功",
-          "note": "原始招标；中标原件未取得，不采纳媒体价格"
-        },
-        {
-          "name": "Samsung SDI",
-          "url": "https://news.samsungsdi.com/global/click?seq=496",
-          "status": "失败",
-          "note": "直连失败"
+          "note": "找到8月31日既有Boxberg项目原文，未取得12月第二项目新原件，不入结论"
         },
         {
           "name": "Pages",
           "url": "https://shawnzuw.github.io/Global-Strategic-Intelligence/",
           "status": "失败",
-          "note": "网页及两个JSON预检失败"
+          "note": "主页与两个JSON预检不可访问"
         }
       ],
-      "social": "公开搜索CATL目录X账号，未获得可读原帖；其他未检查",
-      "coverage": "独立feed 2026-12-21T02:38:34Z，37/45成功、767线索、9首次发现；未全扫136家",
-      "prices": "新增3点，锂仍12月15日；HMA不变",
-      "limitations": "Git本地DNS失败；采用JS主要断言，未运行原Python；Pages预检失败。PGE报告日期未确认，单列报告期。"
+      "social": "定向公开搜索@catl_official未取得可读相关原帖；其他账号未检查",
+      "coverage": "独立feed 2026-12-22T04:10:51Z，38/45成功、768线索、18首次发现；阅读近期候选但未全扫目录",
+      "prices": "新增4点；HMA不变；锂与12月15日比较",
+      "limitations": "本地Git DNS失败；原Python校验未执行，采用JS断言；Pages预检失败；卖方报告日非已核实实际发布日。"
     }
   },
   "events": [
+    {
+      "id": "smm-thpal-control-20261222",
+      "category": "竞争与合作",
+      "title": "住友金属矿山决定收购Taganito HPAL剩余25%权益",
+      "summary": "拟收购三井物产子公司15%和Nickel Asia 10%，预计2027年1月底交割，交割后持股100%；产品为镍钴混合硫化物。Nickel Asia 11月12日董事会报告已披露拟出售10%并确认净影响19.9亿菲律宾比索减值。",
+      "impact": "控制权集中或改变供应配置和资本责任，不增加已知产量；镍钴硫化物不是MHP或电池级盐。",
+      "action": "复核交割、矿源合同、实际含镍钴产出及精炼衔接。",
+      "entity": "Sumitomo Metal Mining / THPAL",
+      "country": "菲律宾",
+      "published_at": "2026-12-22",
+      "event_date": "2026-12-22",
+      "priority": "P1",
+      "evidence_level": "企业披露",
+      "source_name": "Sumitomo Metal Mining",
+      "source_url": "https://www.smm.co.jp/en/news/release/2026/12/002241.html",
+      "source_ids": [
+        "smm-thpal-20261222",
+        "nickel-asia-thpal-20261112"
+      ],
+      "verified_at": "2026-12-23T08:45:23+08:00",
+      "metrics": [
+        {
+          "label": "拟收购权益",
+          "value": "25（拟议）",
+          "unit": "%"
+        },
+        {
+          "label": "交割后持股",
+          "value": "100（预计）",
+          "unit": "%"
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "id": "smm-coralbay-closure-20261221",
+      "category": "供需平衡",
+      "title": "Coral Bay拟于2028年4月底停产，日本日向拟以新镍锍炉补充镍原料",
+      "summary": "12月21日董事会决定2028年4月底停产，原因为后期矿石质量下降、生产成本上升及长期低价；日向镍锍炉计划2028年3月完工。CBNC保留法人并计划拆除和修复，约2042年完成修复。",
+      "impact": "成熟HPAL项目仍有矿石质量与全生命周期成本风险；镍替代来源不能视为钴副产完全替代。",
+      "action": "区分停产计划与实产，观察替代炉验收、产品规格、修复负债和供应缺口。",
+      "entity": "Sumitomo Metal Mining / CBNC",
+      "country": "菲律宾、日本",
+      "published_at": "2026-12-21",
+      "event_date": "2026-12-21",
+      "priority": "P1",
+      "evidence_level": "企业披露",
+      "source_name": "Sumitomo Metal Mining",
+      "source_url": "https://www.smm.co.jp/en/news/release/uploaded_files/20261221_PressRelease1_EN.pdf",
+      "source_ids": [
+        "smm-coralbay-20261221"
+      ],
+      "verified_at": "2026-12-23T08:45:23+08:00",
+      "metrics": [],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "id": "catl-rail-sea-first-20261220",
+      "category": "地缘与航运",
+      "title": "CATL披露20个普通集装箱锂电池铁海联运首发",
+      "summary": "12月20日宁德陆港首发20个普通集装箱，铁路至厦门后计划海运德国；依据四单位意见和铁路行业标准。未确认德国到港、产品化学体系或实际物流成本。",
+      "impact": "合格动力型电池可在试运条件下增加普通箱选择；储能整柜适运仍取决于重量尺寸与装备。",
+      "action": "观察重复发运、实际转运时间、适用货类和到港验收；不推定实际运价或船货清单。",
+      "entity": "CATL",
+      "country": "中国、德国",
+      "published_at": "2026-12-20",
+      "event_date": "2026-12-20",
+      "priority": "P1",
+      "evidence_level": "企业披露",
+      "source_name": "CATL",
+      "source_url": "https://www.catl.com/news/10473.html",
+      "source_ids": [
+        "catl-rail-sea-20261220",
+        "nra-rail-battery-20261130"
+      ],
+      "verified_at": "2026-12-23T08:45:23+08:00",
+      "metrics": [
+        {
+          "label": "首发集装箱",
+          "value": "20（首发）",
+          "unit": "个"
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
     {
       "id": "lges-wroclaw-media-day-20261221",
       "category": "竞争与合作",
@@ -3559,18 +3641,18 @@
   "prices": [
     {
       "material": "铜 · LME现货",
-      "value": 11961,
+      "value": 11858,
       "unit": "美元/吨",
-      "date": "2026-12-21",
-      "change_pct": 0.8,
-      "comparison_basis": "2026-12-21与2026-12-18同口径实际观察值重算；LME现金参考价",
-      "source_name": "Cochilco La Rueda 2026-12-21",
-      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17225/rueda-21-12-2026.pdf",
-      "source_id": "cochilco-daily-20261221",
-      "source_doc_date": "2026-12-21",
-      "comparison_date": "2026-12-18",
+      "date": "2026-12-22",
+      "change_pct": -0.86,
+      "comparison_basis": "2026-12-22与2026-12-21同口径实际观察值重算；LME现金参考价",
+      "source_name": "Cochilco La Rueda 2026-12-22",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17236/rueda-22-12-2026.pdf",
+      "source_id": "cochilco-daily-20261222",
+      "source_doc_date": "2026-12-22",
+      "comparison_date": "2026-12-21",
       "series_id": "copper-lme-cash",
-      "verified_at": "2026-12-22T08:10:18+08:00",
+      "verified_at": "2026-12-23T08:45:23+08:00",
       "market_basis": "LME现货金属铜；Cochilco公开汇编，非盘中行情。",
       "cost_transmission": "铜金属基价 → 铜箔基价；实际采购还叠加加工费、规格及定价窗口。材料厂营运资金和库存敞口可能与金属价格同向变化。",
       "related_insight_id": "copper-price-foil-conversion-working-capital",
@@ -3582,18 +3664,18 @@
     },
     {
       "material": "铝 · LME现货",
-      "value": 2895,
+      "value": 2780,
       "unit": "美元/吨",
-      "date": "2026-12-21",
-      "change_pct": -1.03,
-      "comparison_basis": "2026-12-21与2026-12-18同口径实际观察值重算；LME现金参考价",
-      "source_name": "Cochilco La Rueda 2026-12-21",
-      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17225/rueda-21-12-2026.pdf",
-      "source_id": "cochilco-daily-20261221",
-      "source_doc_date": "2026-12-21",
-      "comparison_date": "2026-12-18",
+      "date": "2026-12-22",
+      "change_pct": -3.97,
+      "comparison_basis": "2026-12-22与2026-12-21同口径实际观察值重算；LME现金参考价",
+      "source_name": "Cochilco La Rueda 2026-12-22",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17236/rueda-22-12-2026.pdf",
+      "source_id": "cochilco-daily-20261222",
+      "source_doc_date": "2026-12-22",
+      "comparison_date": "2026-12-21",
       "series_id": "aluminium-lme-cash",
-      "verified_at": "2026-12-22T08:10:18+08:00",
+      "verified_at": "2026-12-23T08:45:23+08:00",
       "market_basis": "LME现货金属铝；不能直接当作电池铝箔或结构件报价。",
       "cost_transmission": "铝金属基价 → 适用集流体、壳体与结构件成本；电池级质量、表面处理、加工费与采购周期决定实际传导。",
       "chain_route": "lfp",
@@ -3606,18 +3688,18 @@
     },
     {
       "material": "镍 · LME现货",
-      "value": 14900,
+      "value": 14775,
       "unit": "美元/吨",
-      "date": "2026-12-21",
-      "change_pct": 0.64,
-      "comparison_basis": "2026-12-21与2026-12-18同口径实际观察值重算；LME现金参考价",
-      "source_name": "Cochilco La Rueda 2026-12-21",
-      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17225/rueda-21-12-2026.pdf",
-      "source_id": "cochilco-daily-20261221",
-      "source_doc_date": "2026-12-21",
-      "comparison_date": "2026-12-18",
+      "date": "2026-12-22",
+      "change_pct": -0.84,
+      "comparison_basis": "2026-12-22与2026-12-21同口径实际观察值重算；LME现金参考价",
+      "source_name": "Cochilco La Rueda 2026-12-22",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17236/rueda-22-12-2026.pdf",
+      "source_id": "cochilco-daily-20261222",
+      "source_doc_date": "2026-12-22",
+      "comparison_date": "2026-12-21",
       "series_id": "nickel-lme-cash",
-      "verified_at": "2026-12-22T08:10:18+08:00",
+      "verified_at": "2026-12-23T08:45:23+08:00",
       "market_basis": "LME现货金属镍；与MHP、镍铁或电池级硫酸镍规格不同。",
       "cost_transmission": "镍市场变化需经中间品计价、杂质控制和硫酸盐转化传到三元前驱体；不能把金属镍报价直接作为NMC原料采购价。",
       "related_insight_id": "eu-indonesia-three-chains",
@@ -3630,18 +3712,18 @@
     },
     {
       "material": "碳酸锂 ≥99.5% · FOB南美",
-      "value": 15.25,
+      "value": 15.65,
       "unit": "美元/公斤",
-      "date": "2026-12-15",
-      "change_pct": 0,
-      "comparison_basis": "2026-12-15与2026-12-09同口径实际观察值重算；南美FOB最低99.5%碳酸锂，非日涨跌",
-      "source_name": "Cochilco La Rueda 2026-12-15",
-      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17201/rueda-15-12-2026.pdf",
-      "source_id": "cochilco-daily-20261215",
-      "source_doc_date": "2026-12-15",
-      "comparison_date": "2026-12-09",
+      "date": "2026-12-22",
+      "change_pct": 2.62,
+      "comparison_basis": "2026-12-22与2026-12-15同口径实际观察值重算；南美FOB碳酸锂最低99.5%",
+      "source_name": "Cochilco La Rueda 2026-12-22",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17236/rueda-22-12-2026.pdf",
+      "source_id": "cochilco-daily-20261222",
+      "source_doc_date": "2026-12-22",
+      "comparison_date": "2026-12-15",
       "series_id": "lithium-carbonate-fob-south-america",
-      "verified_at": "2026-12-16T08:51:24+08:00",
+      "verified_at": "2026-12-23T08:45:23+08:00",
       "market_basis": "碳酸锂最低纯度99.5%，南美FOB；与中国现货、到厂价格及氢氧化锂分别观察。",
       "cost_transmission": "锂盐价格影响正极锂源成本，但合格品产出、包销权、运费、品质和库存周期共同决定可采购成本；不同地区价格不直接拼接。",
       "related_insight_id": "lithium-effective-supply-and-offtake",
@@ -6584,6 +6666,116 @@
       "note": "网页及两个JSON预检失败",
       "category": "研究访问审计",
       "last_checked": "2026-12-22T08:10:18+08:00"
+    },
+    {
+      "id": "smm-thpal-20261222",
+      "name": "Sumitomo Metal Mining Sumitomo Metal Mining to Acquire Additional Interests in Taganito HPAL Nickel Corporation",
+      "url": "https://www.smm.co.jp/en/news/release/2026/12/002241.html",
+      "category": "研究证据",
+      "status": "成功",
+      "last_checked": "2026-12-23T08:45:23+08:00",
+      "note": "收购决定，预计2027年1月底交割；未披露对价或新增产量。"
+    },
+    {
+      "id": "nickel-asia-thpal-20261112",
+      "name": "Nickel Asia / PSE EDGE Nickel Asia SEC Form 17-C C08168-2026",
+      "url": "https://edge.pse.com.ph/downloadHtml.do?file_id=1991477",
+      "category": "研究证据",
+      "status": "成功",
+      "last_checked": "2026-12-23T08:45:23+08:00",
+      "note": "董事会报告日期11月12日；独立实际披露时刻未确认；售股需最终协议与交割条件。"
+    },
+    {
+      "id": "smm-coralbay-20261221",
+      "name": "Sumitomo Metal Mining Notice regarding the Cessation of Production at Coral Bay Nickel Corporation",
+      "url": "https://www.smm.co.jp/en/news/release/uploaded_files/20261221_PressRelease1_EN.pdf",
+      "category": "研究证据",
+      "status": "成功",
+      "last_checked": "2026-12-23T08:45:23+08:00",
+      "note": "两页原件图像核验；未来停产和替代炉计划，非已经实现。"
+    },
+    {
+      "id": "catl-rail-sea-20261220",
+      "name": "CATL 全国首次！普通集装箱整列运输锂电池",
+      "url": "https://www.catl.com/news/10473.html",
+      "category": "研究证据",
+      "status": "成功",
+      "last_checked": "2026-12-23T08:45:23+08:00",
+      "note": "20个通用箱首发，拟由厦门海运德国；未确认到港。"
+    },
+    {
+      "id": "nra-rail-battery-20261130",
+      "name": "国家铁路局等四单位 关于加快提升锂电池铁路运输服务保障能力的意见",
+      "url": "https://source.nra.gov.cn/xxgk/gkml/ztjg/gfzd/gfxw/zuti/jgzf/202611/t20261130_352431.shtml",
+      "category": "研究证据",
+      "status": "成功",
+      "last_checked": "2026-12-23T08:45:23+08:00",
+      "note": "第5条动力型电池分类试运，第8—10条储能运输和设备适配；不能外推为全面放开。"
+    },
+    {
+      "id": "cochilco-daily-20261222",
+      "name": "Cochilco Cochilco La Rueda 22-12-2026",
+      "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17236/rueda-22-12-2026.pdf",
+      "category": "研究证据",
+      "status": "成功",
+      "last_checked": "2026-12-23T08:45:23+08:00",
+      "note": "正文和原页图像核对；LSEG金属指标、智利央行锂指标。"
+    },
+    {
+      "name": "CATL新闻目录",
+      "url": "https://www.catl.com/news/",
+      "status": "成功",
+      "note": "最新12月20日；12月22日蔚来合作仅获媒体线索，未取得原始公告",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-23T08:45:23+08:00"
+    },
+    {
+      "name": "Syrah",
+      "url": "https://www.syrahresources.com.au/news",
+      "status": "成功",
+      "note": "最新新闻12月13日；非全部交易所披露",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-23T08:45:23+08:00"
+    },
+    {
+      "name": "NOVONIX IR",
+      "url": "https://ir.novonixgroup.com/",
+      "status": "成功",
+      "note": "IR页面可读；公司新闻列表动态部分未完整加载，未取得新认证原件",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-23T08:45:23+08:00"
+    },
+    {
+      "name": "Merdeka",
+      "url": "https://merdekabattery.com/en/investor/announcements/information-disclosure",
+      "status": "成功",
+      "note": "最新12月17日回购期结束；未确认新增实产",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-23T08:45:23+08:00"
+    },
+    {
+      "name": "ACP刚果",
+      "url": "https://acp.cd/economie/la-rdc-suspend-la-commercialisation-du-cobalt-des-le-30-novembre-2026/",
+      "status": "成功",
+      "note": "11月24日既有通知报道，定向搜索未发现正式恢复决定",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-23T08:45:23+08:00"
+    },
+    {
+      "name": "LEAG/HyperStrong",
+      "url": "https://www.leag.de/de/news/details/spatenstich-fuer-gigabattery-boxberg-400-leag-clean-power-startet-grossbatterieprojekt-in-sachsen/",
+      "status": "成功",
+      "note": "找到8月31日既有Boxberg项目原文，未取得12月第二项目新原件，不入结论",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-23T08:45:23+08:00"
+    },
+    {
+      "name": "Pages",
+      "url": "https://shawnzuw.github.io/Global-Strategic-Intelligence/",
+      "status": "失败",
+      "note": "主页与两个JSON预检不可访问",
+      "category": "研究访问审计",
+      "last_checked": "2026-12-23T08:45:23+08:00"
     }
   ],
   "price_history": [
@@ -8158,6 +8350,101 @@
         "ncm_salts",
         "hpal",
         "pcam"
+      ]
+    },
+    {
+      "material": "铜 · LME现货",
+      "value": 11858,
+      "unit": "美元/吨",
+      "date": "2026-12-22",
+      "change_pct": -0.86,
+      "comparison_basis": "2026-12-22与2026-12-21同口径实际观察值重算；LME现金参考价",
+      "source_name": "Cochilco La Rueda 2026-12-22",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17236/rueda-22-12-2026.pdf",
+      "source_id": "cochilco-daily-20261222",
+      "source_doc_date": "2026-12-22",
+      "comparison_date": "2026-12-21",
+      "series_id": "copper-lme-cash",
+      "verified_at": "2026-12-23T08:45:23+08:00",
+      "market_basis": "LME现货金属铜；Cochilco公开汇编，非盘中行情。",
+      "cost_transmission": "铜金属基价 → 铜箔基价；实际采购还叠加加工费、规格及定价窗口。材料厂营运资金和库存敞口可能与金属价格同向变化。",
+      "related_insight_id": "copper-price-foil-conversion-working-capital",
+      "chain_route": "lfp",
+      "chain_node_ids": [
+        "collectors",
+        "cu_al_feed"
+      ]
+    },
+    {
+      "material": "铝 · LME现货",
+      "value": 2780,
+      "unit": "美元/吨",
+      "date": "2026-12-22",
+      "change_pct": -3.97,
+      "comparison_basis": "2026-12-22与2026-12-21同口径实际观察值重算；LME现金参考价",
+      "source_name": "Cochilco La Rueda 2026-12-22",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17236/rueda-22-12-2026.pdf",
+      "source_id": "cochilco-daily-20261222",
+      "source_doc_date": "2026-12-22",
+      "comparison_date": "2026-12-21",
+      "series_id": "aluminium-lme-cash",
+      "verified_at": "2026-12-23T08:45:23+08:00",
+      "market_basis": "LME现货金属铝；不能直接当作电池铝箔或结构件报价。",
+      "cost_transmission": "铝金属基价 → 适用集流体、壳体与结构件成本；电池级质量、表面处理、加工费与采购周期决定实际传导。",
+      "chain_route": "lfp",
+      "chain_node_ids": [
+        "collectors",
+        "cu_al_feed",
+        "ev_pack"
+      ],
+      "related_insight_id": "copper-price-foil-conversion-working-capital"
+    },
+    {
+      "material": "镍 · LME现货",
+      "value": 14775,
+      "unit": "美元/吨",
+      "date": "2026-12-22",
+      "change_pct": -0.84,
+      "comparison_basis": "2026-12-22与2026-12-21同口径实际观察值重算；LME现金参考价",
+      "source_name": "Cochilco La Rueda 2026-12-22",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17236/rueda-22-12-2026.pdf",
+      "source_id": "cochilco-daily-20261222",
+      "source_doc_date": "2026-12-22",
+      "comparison_date": "2026-12-21",
+      "series_id": "nickel-lme-cash",
+      "verified_at": "2026-12-23T08:45:23+08:00",
+      "market_basis": "LME现货金属镍；与MHP、镍铁或电池级硫酸镍规格不同。",
+      "cost_transmission": "镍市场变化需经中间品计价、杂质控制和硫酸盐转化传到三元前驱体；不能把金属镍报价直接作为NMC原料采购价。",
+      "related_insight_id": "eu-indonesia-three-chains",
+      "chain_route": "nmc",
+      "chain_node_ids": [
+        "ncm_salts",
+        "hpal",
+        "pcam"
+      ]
+    },
+    {
+      "material": "碳酸锂 ≥99.5% · FOB南美",
+      "value": 15.65,
+      "unit": "美元/公斤",
+      "date": "2026-12-22",
+      "change_pct": 2.62,
+      "comparison_basis": "2026-12-22与2026-12-15同口径实际观察值重算；南美FOB碳酸锂最低99.5%",
+      "source_name": "Cochilco La Rueda 2026-12-22",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17236/rueda-22-12-2026.pdf",
+      "source_id": "cochilco-daily-20261222",
+      "source_doc_date": "2026-12-22",
+      "comparison_date": "2026-12-15",
+      "series_id": "lithium-carbonate-fob-south-america",
+      "verified_at": "2026-12-23T08:45:23+08:00",
+      "market_basis": "碳酸锂最低纯度99.5%，南美FOB；与中国现货、到厂价格及氢氧化锂分别观察。",
+      "cost_transmission": "锂盐价格影响正极锂源成本，但合格品产出、包销权、运费、品质和库存周期共同决定可采购成本；不同地区价格不直接拼接。",
+      "related_insight_id": "lithium-effective-supply-and-offtake",
+      "chain_route": "lfp",
+      "chain_node_ids": [
+        "li_carbonate",
+        "hard_li_process",
+        "lfp"
       ]
     }
   ]

@@ -1,15 +1,15 @@
 {
   "meta": {
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "title": "CATL产业链决策洞察",
     "scope": "公开产业投资视角；把事实、工程阶段和经营研判分别标识",
     "method": "企业/政府原文与独立研究交叉检查；时间轴保留发生日、披露日、未来目标的区别；不编造内部采购、船货或投资敞口",
-    "insight_count": 32,
-    "source_count": 184,
-    "review_notes": "补录LGES波兰储能产线转换披露，更新欧洲本地化及铜箔研究；新增3个12月21日LME现金观察。LGES发布时间略早于严格24小时窗口；金川及任丘价格候选未达到原件门槛。",
-    "generated_at": "2026-12-22T08:10:18+08:00",
-    "editorial_note": "更新既有欧洲与铜箔两卡，保留其他有效结论及来源。",
-    "decision_checkpoint_count": 71
+    "insight_count": 33,
+    "source_count": 190,
+    "review_notes": "12月22日THPAL拟收购及12月21日CBNC停产计划历史补证；12月20日铁海联运首发历史补录；12月22日新增4个实际行情观察。未取得蔚来新合作原件，不入结论。",
+    "generated_at": "2026-12-23T08:45:23+08:00",
+    "editorial_note": "新增菲律宾资产生命周期研究，更新航运和铜箔研究；保留其余有效结论。",
+    "decision_checkpoint_count": 73
   },
   "sources": [
     {
@@ -1824,9 +1824,330 @@
       "type": "官方行情原件",
       "note": "正文及原页图像核对；LSEG金属指标，智利央行锂指标。",
       "verified_at": "2026-12-22"
+    },
+    {
+      "id": "smm-thpal-20261222",
+      "title": "Sumitomo Metal Mining to Acquire Additional Interests in Taganito HPAL Nickel Corporation",
+      "publisher": "Sumitomo Metal Mining",
+      "published_at": "2026-12-22",
+      "url": "https://www.smm.co.jp/en/news/release/2026/12/002241.html",
+      "type": "企业披露",
+      "note": "收购决定，预计2027年1月底交割；未披露对价或新增产量。",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "id": "nickel-asia-thpal-20261112",
+      "title": "Nickel Asia SEC Form 17-C C08168-2026",
+      "publisher": "Nickel Asia / PSE EDGE",
+      "published_at": null,
+      "url": "https://edge.pse.com.ph/downloadHtml.do?file_id=1991477",
+      "type": "交易所企业披露",
+      "note": "董事会报告日期11月12日；独立实际披露时刻未确认；售股需最终协议与交割条件。",
+      "verified_at": "2026-12-23",
+      "report_date": "2026-11-12"
+    },
+    {
+      "id": "smm-coralbay-20261221",
+      "title": "Notice regarding the Cessation of Production at Coral Bay Nickel Corporation",
+      "publisher": "Sumitomo Metal Mining",
+      "published_at": "2026-12-21",
+      "url": "https://www.smm.co.jp/en/news/release/uploaded_files/20261221_PressRelease1_EN.pdf",
+      "type": "企业披露",
+      "note": "两页原件图像核验；未来停产和替代炉计划，非已经实现。",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "id": "catl-rail-sea-20261220",
+      "title": "全国首次！普通集装箱整列运输锂电池",
+      "publisher": "CATL",
+      "published_at": "2026-12-20",
+      "url": "https://www.catl.com/news/10473.html",
+      "type": "企业披露",
+      "note": "20个通用箱首发，拟由厦门海运德国；未确认到港。",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "id": "nra-rail-battery-20261130",
+      "title": "关于加快提升锂电池铁路运输服务保障能力的意见",
+      "publisher": "国家铁路局等四单位",
+      "published_at": "2026-11-30",
+      "url": "https://source.nra.gov.cn/xxgk/gkml/ztjg/gfzd/gfxw/zuti/jgzf/202611/t20261130_352431.shtml",
+      "type": "官方原文",
+      "note": "第5条动力型电池分类试运，第8—10条储能运输和设备适配；不能外推为全面放开。",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "id": "cochilco-daily-20261222",
+      "title": "Cochilco La Rueda 22-12-2026",
+      "publisher": "Cochilco",
+      "published_at": "2026-12-22",
+      "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17236/rueda-22-12-2026.pdf",
+      "type": "官方行情原件",
+      "note": "正文和原页图像核对；LSEG金属指标、智利央行锂指标。",
+      "verified_at": "2026-12-23"
     }
   ],
   "insights": [
+    {
+      "id": "philippines-hpal-asset-lifecycle-control",
+      "title": "菲律宾HPAL资产分化：Taganito控制权集中与Coral Bay未来退出揭示矿冶生命周期成本",
+      "thesis": "住友12月22日披露拟收购THPAL剩余25%，与12月21日CBNC未来停产决定并读，显示成熟HPAL资产应分别评估控制权、矿石质量、单位合格产出和退出责任；不能据此推断全球镍短缺或CATL敞口。",
+      "why_now": "12月22日收购决定给出预期交割节点；卖方此前交易所报告与前一日停产董事会文件补足商业背景。企业公告未列精确发布时间；21日及11月报告为历史补证。",
+      "as_of": "2026-12-23",
+      "categories": [
+        "资源与矿权",
+        "供需平衡",
+        "竞争与合作"
+      ],
+      "category": "镍钴 / HPAL / 资本",
+      "tags": [
+        "HPAL",
+        "菲律宾",
+        "镍钴混合硫化物",
+        "资产退出"
+      ],
+      "chain_routes": [
+        "nmc"
+      ],
+      "chain_node_ids": [
+        "ni_ore",
+        "co_ore",
+        "hpal",
+        "ncm_salts",
+        "pcam",
+        "nmc",
+        "nca"
+      ],
+      "related_event_ids": [
+        "smm-thpal-control-20261222",
+        "smm-coralbay-closure-20261221"
+      ],
+      "facts": [
+        {
+          "text": "Nickel Asia 11月12日董事会批准拟出售其全部THPAL持股10%（409500000股），需最终协议和交割条件；披露减值净影响19.9亿菲律宾比索，并非成交对价。",
+          "source_ids": [
+            "nickel-asia-thpal-20261112"
+          ]
+        },
+        {
+          "text": "住友12月22日披露拟收购三井物产子公司15%及Nickel Asia 10%，预计2027年1月底完成；届时THPAL为全资子公司。产品为镍钴混合硫化物。",
+          "source_ids": [
+            "smm-thpal-20261222"
+          ]
+        },
+        {
+          "text": "住友12月21日董事会决定CBNC于2028年4月底停产；公司列示矿石质量下降、成本上升与长期低价等原因，预计修复约2042年完成。",
+          "source_ids": [
+            "smm-coralbay-20261221"
+          ]
+        },
+        {
+          "text": "日向新镍锍炉计划2028年3月完工以替代部分镍原料；未披露可一比一替代钴供应的证据。",
+          "source_ids": [
+            "smm-coralbay-20261221"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2005",
+          "event": "CBNC开始商业生产",
+          "stage": "企业历史基线",
+          "source_ids": [
+            "smm-coralbay-20261221"
+          ]
+        },
+        {
+          "date": "2026-11-12",
+          "event": "Nickel Asia董事会批准拟出售10%",
+          "stage": "卖方报告日；附条件",
+          "source_ids": [
+            "nickel-asia-thpal-20261112"
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "event": "住友决定CBNC未来停产",
+          "stage": "董事会决议",
+          "source_ids": [
+            "smm-coralbay-20261221"
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "event": "住友公布THPAL剩余股权收购决定",
+          "stage": "拟收购，未交割",
+          "source_ids": [
+            "smm-thpal-20261222"
+          ]
+        },
+        {
+          "date": "2027-01",
+          "event": "THPAL预计月底交割",
+          "stage": "计划",
+          "source_ids": [
+            "smm-thpal-20261222"
+          ]
+        },
+        {
+          "date": "2028-03",
+          "event": "日向新镍锍炉计划完工",
+          "stage": "计划",
+          "source_ids": [
+            "smm-coralbay-20261221"
+          ]
+        },
+        {
+          "date": "2028-04",
+          "event": "CBNC计划月底停产",
+          "stage": "未来节点",
+          "source_ids": [
+            "smm-coralbay-20261221"
+          ]
+        },
+        {
+          "date": "2042",
+          "event": "CBNC预计完成修复",
+          "stage": "长期计划",
+          "source_ids": [
+            "smm-coralbay-20261221"
+          ]
+        }
+      ],
+      "effect_chain": [
+        {
+          "step": "矿石与工艺",
+          "text": "矿石质量变化和成本增加可降低成熟HPAL资产的剩余经济寿命。",
+          "kind": "企业原因与条件性机制",
+          "source_ids": [
+            "smm-coralbay-20261221"
+          ]
+        },
+        {
+          "step": "资本控制",
+          "text": "剩余股权收购可能提升控制权，同时集中资本和经营责任；不增加名义物理供给。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "smm-thpal-20261222",
+            "nickel-asia-thpal-20261112"
+          ]
+        },
+        {
+          "step": "产品与精炼",
+          "text": "镍钴混合硫化物需要进一步精炼才能成为电池级盐；日本镍锍替代计划不能证明钴含量完全替代。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "smm-thpal-20261222",
+            "smm-coralbay-20261221"
+          ]
+        },
+        {
+          "step": "电池材料",
+          "text": "若实际合格镍钴盐供应发生变化才可能传导至含镍钴三元/NCA，LFP正极不直接需要镍钴。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "smm-thpal-20261222",
+            "smm-coralbay-20261221"
+          ]
+        }
+      ],
+      "catl_relevance": [
+        {
+          "dimension": "供应",
+          "point": "分开研究矿区、产品形态、精炼适配与客户认证；不能从股权变更推断供货。",
+          "source_ids": [
+            "smm-thpal-20261222",
+            "smm-coralbay-20261221"
+          ]
+        },
+        {
+          "dimension": "资本",
+          "point": "海外矿冶项目应比较剩余矿寿、现金成本、维持资本与退出修复责任。",
+          "source_ids": [
+            "smm-coralbay-20261221",
+            "nickel-asia-thpal-20261112"
+          ]
+        },
+        {
+          "dimension": "成本",
+          "point": "低价对买方与资源资产的影响方向可能相反，需按合格金属产出和合同评价。",
+          "source_ids": [
+            "smm-thpal-20261222",
+            "smm-coralbay-20261221"
+          ]
+        }
+      ],
+      "counterpoint": "THPAL交割未完成，CBNC仍是未来停产安排；替代炉是否按期合格供货未证实。交易不构成新增物理产量，减值不是成交价。没有CATL合同、库存或实际投资关系的证据。",
+      "watch_signals": [
+        {
+          "indicator": "THPAL股权交割及实际产量",
+          "interpretation": "控制权变化与物理产出分开",
+          "observation_source": "住友和Nickel Asia正式公告",
+          "frequency": "建议每月及交割节点",
+          "decision_use": "核对资本责任及合格中间品供应",
+          "source_ids": [
+            "smm-thpal-20261222",
+            "nickel-asia-thpal-20261112"
+          ]
+        },
+        {
+          "indicator": "CBNC实际生产、日向替代炉投产和精炼适配",
+          "interpretation": "识别过渡期供应而非以计划推算缺口",
+          "observation_source": "住友项目及定期报告",
+          "frequency": "建议季度及2028年计划节点",
+          "decision_use": "比较可交付镍、钴金属量及产品规格",
+          "source_ids": [
+            "smm-coralbay-20261221"
+          ]
+        },
+        {
+          "indicator": "矿石质量、现金成本和修复责任",
+          "interpretation": "评估资产全寿命经济性",
+          "observation_source": "公司经营报告；真实矿源合同需授权数据",
+          "frequency": "建议季度及重大减值事件",
+          "decision_use": "用于投后资本配置及退出情景",
+          "source_ids": [
+            "smm-coralbay-20261221",
+            "nickel-asia-thpal-20261112"
+          ]
+        }
+      ],
+      "management_question": "海外HPAL项目是否具备足够的剩余合格矿源、转换经济性和退役资金？替代原料可否独立验证镍与钴的供应连续性？",
+      "source_ids": [
+        "smm-thpal-20261222",
+        "nickel-asia-thpal-20261112",
+        "smm-coralbay-20261221"
+      ],
+      "claimconfidence": {
+        "facts": "高：收购方、卖方交易所报告及董事会停产原件；未来节点未兑现",
+        "analysis": "条件性行业推论，不代表CATL实际投资或采购"
+      },
+      "material_exposure": [
+        {
+          "material": "镍钴混合硫化物 → 电池级镍钴盐 → NMC/NCA",
+          "mechanism": "实际含镍钴产量、精炼回收与认证共同影响合格材料可供量。",
+          "boundary": "混合硫化物不是MHP、镍锍或盐实物吨；镍替代不等于钴替代。",
+          "source_ids": [
+            "smm-thpal-20261222",
+            "smm-coralbay-20261221"
+          ]
+        }
+      ],
+      "decision_checkpoints": [
+        {
+          "signal": "菲律宾镍钴中间品供应过渡风险",
+          "current_reading": "THPAL股权拟集中，CBNC决定未来停产，日向炉拟替代部分镍原料；未确认现时供应减少。",
+          "upgrade_when": "CBNC实际减产或替代炉延期、合格产品不足，且影响可交付镍钴量。",
+          "downgrade_when": "替代炉实际按期合格供货、镍钴供应连续性获证，或其他合格来源足以覆盖。",
+          "decision_use": "分别核实镍钴金属量与交付窗口，不从交易推算供给缺口。",
+          "source_ids": [
+            "smm-thpal-20261222",
+            "smm-coralbay-20261221",
+            "nickel-asia-thpal-20261112"
+          ]
+        }
+      ]
+    },
     {
       "id": "dry-electrode-industrial-cell-validation",
       "title": "干法涂布进入成品电芯验证：降能耗机会取决于合格极片与电芯良率",
@@ -7786,8 +8107,8 @@
       "id": "copper-price-foil-conversion-working-capital",
       "title": "铜价回落与区域现货紧张并存：铜箔基价、地区升水和加工费分开判断",
       "thesis": "12月18日LME铜11866、铝2925、镍14805美元/吨，较17日分别−0.22%、+1.83%、−0.80%；LME铜开盘库存345150吨，增加4200吨（1.23%）。单日波动不证明实际材料降本。 12月18日周报新增地区库存和即期交付升水证据：三交易所库存合计周降0.26%，伦敦增而上海降，洋山17日即期溢价420美元/吨。不能用LME下跌替代中国可交付成本。",
-      "why_now": "12月21日Cochilco日度PDF及原页图像核对：铜回升0.80%，开盘库存增1.27%；铝下降、镍回升，锂报价观察日仍为15日。保留18日周报区域现货与加工费边界。",
-      "as_of": "2026-12-22",
+      "why_now": "12月22日原件及图像核对：铜11858、铝2780、镍14775美元/吨，南美FOB最低99.5%碳酸锂15.65美元/公斤；铜开盘库存349825吨。保留18日周报区域升水边界。",
+      "as_of": "2026-12-23",
       "categories": [
         "原材料",
         "供需平衡"
@@ -7978,6 +8299,14 @@
           "text": "12月21日LME现金铜11961、铝2895、镍14900美元/吨，较18日分别+0.80%、-1.03%、+0.64%；LME铜开盘库存349525吨，增4375吨。",
           "source_ids": [
             "cochilco-daily-20261221"
+          ]
+        },
+        {
+          "text": "12月22日LME现金铜11858、铝2780、镍14775美元/吨，较21日分别−0.86%、−3.97%、−0.84%；铜开盘库存349825吨，增300吨；南美FOB最低99.5%碳酸锂15.65美元/公斤，较15日15.25上涨2.62%。",
+          "source_ids": [
+            "cochilco-daily-20261222",
+            "cochilco-daily-20261221",
+            "cochilco-daily-20261215"
           ]
         }
       ],
@@ -8172,6 +8501,14 @@
           "source_ids": [
             "cochilco-daily-20261221"
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "event": "铜铝镍现金参考价下降；锂更新为15.65美元/公斤",
+          "stage": "同口径实际价格观察",
+          "source_ids": [
+            "cochilco-daily-20261222"
+          ]
         }
       ],
       "material_exposure": [
@@ -8293,7 +8630,8 @@
             "cochilco-daily-20261211",
             "cochilco-daily-20261216",
             "cochilco-daily-20261217",
-            "cochilco-daily-20261218"
+            "cochilco-daily-20261218",
+            "cochilco-daily-20261222"
           ]
         },
         {
@@ -8353,7 +8691,8 @@
         "cochilco-daily-20261217",
         "cochilco-daily-20261218",
         "cochilco-weekly-20261218",
-        "cochilco-daily-20261221"
+        "cochilco-daily-20261221",
+        "cochilco-daily-20261222"
       ],
       "claimconfidence": {
         "facts": "高：政府公开价格汇编与上市公司原始年报；价格保留真实观察日",
@@ -8362,7 +8701,7 @@
       "decision_checkpoints": [
         {
           "signal": "金属降价传到合格铜箔采购成本",
-          "current_reading": "12月21日铜较18日回升0.80%，开盘库存增1.27%；18日周报区域库存分化与17日洋山溢价仍是不同观察。无适用采购合同证据，不增强持续降本判断。",
+          "current_reading": "12月22日铜较21日回落0.86%，开盘库存增300吨；18日周报区域现货升水仍为历史观察。无实际合同、加工费证据，不升级持续降本判断。",
           "upgrade_when": "金属基价持续下降，且实际适用品种的加工费与合同定价窗口支持降价传导。",
           "downgrade_when": "加工费、产品结构、定价时差或认证要求抵消金属降价时，削弱直接降本判断。",
           "decision_use": "分别观察金属基价、加工价值与采购时间窗口；采购端结论还需内部合同。",
@@ -8386,7 +8725,8 @@
             "cochilco-daily-20261217",
             "cochilco-daily-20261218",
             "cochilco-weekly-20261218",
-            "cochilco-daily-20261221"
+            "cochilco-daily-20261221",
+            "cochilco-daily-20261222"
           ]
         },
         {
@@ -10458,7 +10798,7 @@
       "id": "shipping-route-specific-risk",
       "title": "苏伊士部分复航与霍尔木兹风险同时存在：供应链预警要落到具体航线",
       "thesis": "研判：同一个“中东风险”标题，对欧洲交付、海湾项目和能源成本的传导路径不同。用区域新闻直接触发全线库存预警，会同时产生误报和漏报。",
-      "why_now": "Maersk在11月宣布ME1恢复苏伊士航线，而联合国随后仍警示霍尔木兹及曼德海峡风险。两组事实可以同时成立。",
+      "why_now": "Maersk在11月宣布ME1恢复苏伊士航线，而联合国随后仍警示霍尔木兹及曼德海峡风险。两组事实可以同时成立。 12月20日CATL首发普通集装箱铁海联运；本轮补证国内铁路分类试运条件，与海运通道风险分别处理。",
       "tags": [
         "航运",
         "欧洲交付",
@@ -10503,6 +10843,22 @@
           "source_ids": [
             "un-maritime-20261113"
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "event": "四单位意见明确动力锂电分类试运和储能产品适运安排",
+          "stage": "官方文件",
+          "source_ids": [
+            "nra-rail-battery-20261130"
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "event": "CATL披露20个普通箱铁海联运首发",
+          "stage": "企业发运披露，非德国到港",
+          "source_ids": [
+            "catl-rail-sea-20261220"
+          ]
         }
       ],
       "facts": [
@@ -10523,6 +10879,18 @@
           "text": "联合国11月13日的统计和风险说明有明确时点，不能当成所有航线当天的订舱或危险品受理指令。",
           "source_ids": [
             "un-maritime-20261113"
+          ]
+        },
+        {
+          "text": "12月20日CATL公告：宁德陆港20个普通箱首发，铁路至厦门后计划海运德国；未确认到港。",
+          "source_ids": [
+            "catl-rail-sea-20261220"
+          ]
+        },
+        {
+          "text": "国家铁路局等四单位11月30日意见：符合行业规范名单企业的动力型LFP及SOC不超过30%的三元电池可按规定使用普通箱试运；储能产品另按适运设备和尺寸重量等条件推进。",
+          "source_ids": [
+            "nra-rail-battery-20261130"
           ]
         }
       ],
@@ -10558,6 +10926,15 @@
           "kind": "经营研判",
           "source_ids": [
             "maersk-imea"
+          ]
+        },
+        {
+          "step": "多式联运",
+          "text": "通用箱的调配与转运便利可能降低交付不确定性，但需符合检测、货类、场站及海运接受条件；不能由首发推算降本。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "catl-rail-sea-20261220",
+            "nra-rail-battery-20261130"
           ]
         }
       ],
@@ -10608,15 +10985,28 @@
           "observation_source": "承运人公开附加费；保险与库存取决于实际合同和内部记录",
           "frequency": "按费率公告及合同复核",
           "decision_use": "用同一路线、货类与交期比较总成本；公开版不据区域新闻估算企业损益。"
+        },
+        {
+          "indicator": "合格货类的重复班次、转运和到港记录",
+          "interpretation": "验证试运是否形成常态化可交付运力",
+          "observation_source": "铁路部门及CATL公告；实际运价和交期需授权运输数据",
+          "frequency": "建议每月及新线路节点",
+          "decision_use": "评价欧洲订单备选物流和在途成本",
+          "source_ids": [
+            "catl-rail-sea-20261220",
+            "nra-rail-battery-20261130"
+          ]
         }
       ],
       "management_question": "这条风险影响哪一种材料、哪一个客户和哪段交付期限？可替代路线是否接受该货类，总成本和交付影响是多少？",
       "source_ids": [
         "un-maritime-20261113",
         "maersk-me1",
-        "maersk-imea"
+        "maersk-imea",
+        "catl-rail-sea-20261220",
+        "nra-rail-battery-20261130"
       ],
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-23",
       "claimconfidence": {
         "facts": "高：承运人实际服务公告与联合国通报",
         "analysis": "路线条件研判；未声称掌握CATL实际船货"
@@ -10627,12 +11017,15 @@
       ],
       "related_event_ids": [
         "un-hormuz-bab-al-mandab-20261113",
-        "maersk-me1-suez-20261102"
+        "maersk-me1-suez-20261102",
+        "catl-rail-sea-first-20261220"
       ],
       "chain_node_ids": [
         "ess_ac",
         "ev_pack",
-        "collectors"
+        "collectors",
+        "ess_dc",
+        "formation"
       ],
       "decision_checkpoints": [
         {
@@ -10654,6 +11047,17 @@
           "source_ids": [
             "maersk-imea",
             "un-maritime-20261113"
+          ]
+        },
+        {
+          "signal": "锂电池铁海联运常态化交付能力",
+          "current_reading": "20个普通箱首发获企业确认；监管规定分类试运，未确认到港与长期运力。",
+          "upgrade_when": "重复实际班次、到港和货类受理证据支持持续交付。",
+          "downgrade_when": "试运中断、场站或承运限制、货类不适配导致可用运力下降。",
+          "decision_use": "比较合格产品真实运输成本、交期和路径备选。",
+          "source_ids": [
+            "catl-rail-sea-20261220",
+            "nra-rail-battery-20261130"
           ]
         }
       ]
