@@ -1,6 +1,11 @@
 {
   "snapshots": [
     {
+      "date": "2026-12-24",
+      "path": "data/history/2026-12-24.json",
+      "label": "2026-12-24"
+    },
+    {
       "date": "2026-12-23",
       "path": "data/history/2026-12-23.json",
       "label": "2026-12-23"

@@ -1,100 +1,194 @@
 {
   "meta": {
-    "as_of": "2026-12-23",
-    "generated_at": "2026-12-23T08:45:23+08:00",
+    "as_of": "2026-12-24",
+    "generated_at": "2026-12-24T08:48:36+08:00",
     "scope": "面向宁德时代产业投资视角的公开产业观察样本；不代表宁德时代内部口径、实际投资清单或已知业务敞口。",
     "mode": "原始证据核验与产业链因果研究",
-    "update_note": "12月22日THPAL拟收购及12月21日CBNC停产计划历史补证；12月20日铁海联运首发历史补录；12月22日新增4个实际行情观察。未取得蔚来新合作原件，不入结论。",
+    "update_note": "12月18日NeoVolta与SK On协议、11月25日SPC/MOLL拟接手Cellforce历史补证2项；12月23日3个金属报价，锂价旧观察保留；严格24小时内未确认新重大原始事项。",
     "research_audit": {
-      "window": "2026-12-22 08:45至2026-12-23 08:45北京时间（公告无具体时刻不保证严格窗口）",
-      "focus": "菲律宾镍钴资产生命周期、铁海联运、材料报价与重点议题",
+      "window": "2026-12-23 08:48至2026-12-24 08:48北京时间",
+      "focus": "北美储能双向供采、欧洲钠电存量资产再用、材料报价与重点议题",
       "checked_sources": [
         {
-          "name": "Sumitomo Metal Mining",
-          "url": "https://www.smm.co.jp/en/news/release/2026/12/002241.html",
+          "name": "NeoVolta",
+          "url": "https://neovolta.com/blog/neovolta-signs-9-gwh-battery-pack-supply-agreement-with-sk-on",
           "status": "成功",
-          "note": "收购决定，预计2027年1月底交割；未披露对价或新增产量。"
+          "note": "公司披露约束性协议及2028—2031计划交付；具体PO可便利终止，最低年度量未公开，不能当收入。"
         },
         {
-          "name": "Nickel Asia / PSE EDGE",
-          "url": "https://edge.pse.com.ph/downloadHtml.do?file_id=1991477",
+          "name": "NeoVolta",
+          "url": "https://neovolta.com/blog/neovolta-announces-strategic-u-s-battery-cell-supply-and-bess-manufacturing-coll",
           "status": "成功",
-          "note": "董事会报告日期11月12日；独立实际披露时刻未确认；售股需最终协议与交割条件。"
+          "note": "已签9GWh电芯供货与另外9GWh电芯/电池包合作框架分别披露，不把同一电芯与包重复计算。"
         },
         {
-          "name": "Sumitomo Metal Mining",
-          "url": "https://www.smm.co.jp/en/news/release/uploaded_files/20261221_PressRelease1_EN.pdf",
+          "name": "NeoVolta / SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1748137/000168316826008619/neovolta_ex9901.htm",
           "status": "成功",
-          "note": "两页原件图像核验；未来停产和替代炉计划，非已经实现。"
+          "note": "同一企业季度公告的SEC附件，独立文件而非独立第三方验证；工厂爬坡与融资背景。"
         },
         {
-          "name": "CATL",
-          "url": "https://www.catl.com/news/10473.html",
+          "name": "Porsche",
+          "url": "https://newsroom.porsche.com/en/2026/company/porsche-sharpens-focus-on-core-business-42440.html",
           "status": "成功",
-          "note": "20个通用箱首发，拟由厦门海运德国；未确认到港。"
+          "note": "保时捷宣布计划停止Cellforce运营，非收购完成证明。"
         },
         {
-          "name": "国家铁路局等四单位",
-          "url": "https://source.nra.gov.cn/xxgk/gkml/ztjg/gfzd/gfxw/zuti/jgzf/202611/t20261130_352431.shtml",
+          "name": "MOLL Batterien / SPC Energy",
+          "url": "https://www.moll-batterien.de/en-gb/news/02-news/spc-energy-takes-over-the-site-in-the-reutlingen-nord-kirchentellinsfurt-industrial-area-moll-batterien-becomes-technology-partner",
           "status": "成功",
-          "note": "第5条动力型电池分类试运，第8—10条储能运输和设备适配；不能外推为全面放开。"
+          "note": "监管批准尚需完成；预计2027年2月交接，2028年一季度末开始爬坡，计划投资1.3亿欧元、1GWh/年；配方和客户未披露。"
+        },
+        {
+          "name": "Cochilco",
+          "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17265/rueda-23-12-2026.pdf",
+          "status": "成功",
+          "note": "核对正文与原页；镍原表日变动-0.20%，按22日14775与23日14740实值重算-0.24%；锂仍为22日观察。"
         },
         {
           "name": "Cochilco",
           "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17236/rueda-22-12-2026.pdf",
           "status": "成功",
-          "note": "正文和原页图像核对；LSEG金属指标、智利央行锂指标。"
+          "note": "22日正文和原页图像复核比较基期。"
         },
         {
           "name": "CATL新闻目录",
           "url": "https://www.catl.com/news/",
           "status": "成功",
-          "note": "最新12月20日；12月22日蔚来合作仅获媒体线索，未取得原始公告"
-        },
-        {
-          "name": "Syrah",
-          "url": "https://www.syrahresources.com.au/news",
-          "status": "成功",
-          "note": "最新新闻12月13日；非全部交易所披露"
-        },
-        {
-          "name": "NOVONIX IR",
-          "url": "https://ir.novonixgroup.com/",
-          "status": "成功",
-          "note": "IR页面可读；公司新闻列表动态部分未完整加载，未取得新认证原件"
-        },
-        {
-          "name": "Merdeka",
-          "url": "https://merdekabattery.com/en/investor/announcements/information-disclosure",
-          "status": "成功",
-          "note": "最新12月17日回购期结束；未确认新增实产"
+          "note": "最新可见12月20日；蔚来新合作仍未获企业原文。"
         },
         {
           "name": "ACP刚果",
           "url": "https://acp.cd/economie/la-rdc-suspend-la-commercialisation-du-cobalt-des-le-30-novembre-2026/",
           "status": "成功",
-          "note": "11月24日既有通知报道，定向搜索未发现正式恢复决定"
+          "note": "定向搜索仅见此前暂停报道，未确认恢复决定。"
         },
         {
-          "name": "LEAG/HyperStrong",
-          "url": "https://www.leag.de/de/news/details/spatenstich-fuer-gigabattery-boxberg-400-leag-clean-power-startet-grossbatterieprojekt-in-sachsen/",
+          "name": "Merdeka",
+          "url": "https://merdekabattery.com/en/investor/announcements/information-disclosure",
           "status": "成功",
-          "note": "找到8月31日既有Boxberg项目原文，未取得12月第二项目新原件，不入结论"
+          "note": "目录可读；定向搜索未核验分矿种许可及实产新证据。"
+        },
+        {
+          "name": "Syrah",
+          "url": "https://www.syrahresources.com.au/news",
+          "status": "成功",
+          "note": "最新可见12月13日，未穷尽交易所披露。"
+        },
+        {
+          "name": "NOVONIX IR",
+          "url": "https://ir.novonixgroup.com/",
+          "status": "成功",
+          "note": "最新可见11月18日；未获新增认证或商业承诺证据。"
+        },
+        {
+          "name": "Chalmers",
+          "url": "https://www.chalmers.se/en/current/news/e2-three-minute-test-reveals-battery-cell-health/",
+          "status": "成功",
+          "note": "12月11日研究新闻；论文摘要可读，未纳入本期结论。"
+        },
+        {
+          "name": "Chalmers research",
+          "url": "https://research.chalmers.se/en/publication/555128",
+          "status": "成功",
+          "note": "研究库标注2027期刊卷期，12月11日新闻另有日期；与新闻同一研究非独立验证。"
+        },
+        {
+          "name": "Joule DOI",
+          "url": "https://doi.org/10.1016/j.joule.2026.102758",
+          "status": "失败",
+          "note": "正文直连失败。"
         },
         {
           "name": "Pages",
           "url": "https://shawnzuw.github.io/Global-Strategic-Intelligence/",
           "status": "失败",
-          "note": "主页与两个JSON预检不可访问"
+          "note": "主页及两个JSON预检不可访问。"
         }
       ],
-      "social": "定向公开搜索@catl_official未取得可读相关原帖；其他账号未检查",
-      "coverage": "独立feed 2026-12-22T04:10:51Z，38/45成功、768线索、18首次发现；阅读近期候选但未全扫目录",
-      "prices": "新增4点；HMA不变；锂与12月15日比较",
-      "limitations": "本地Git DNS失败；原Python校验未执行，采用JS断言；Pages预检失败；卖方报告日非已核实实际发布日。"
+      "social": "公开搜索目录@catl_official未取得相关可读原帖；其他账号未查",
+      "coverage": "独立feed 2026-12-23T03:38:41Z，38/45成功，773线索，30首次发现；读取近期候选，未全扫136机构",
+      "prices": "新增3点；HMA及锂保持真实旧日期；镍日变动以同口径实值重算",
+      "limitations": "本地Git DNS失败，未直接运行Python校验；JS主要断言；Pages三个入口预检失败；未逐一重读所有旧快照。"
     }
   },
   "events": [
+    {
+      "id": "spc-moll-cellforce-site-20261125",
+      "category": "竞争与合作",
+      "title": "SPC拟接手德国Cellforce工厂建设圆柱钠电产线",
+      "summary": "11月25日MOLL/SPC披露拟接手Cellforce场地，MOLL任技术伙伴；计划约1.3亿欧元投入，初始1GWh/年、2280万只电芯；交易仍需监管批准，预计2027年2月交接，2028年一季度末开始爬坡。",
+      "impact": "条件性：复用动力电池资产可降低部分新建基础设施需求，但改造和客户验证仍决定合格钠电供给；不推断具体硬碳或正极配方。",
+      "action": "跟踪监管交割、设备改造、客户验收及合格产出。",
+      "entity": "SPC Energy / MOLL Batterien / Cellforce",
+      "country": "德国",
+      "published_at": "2026-11-25",
+      "event_date": null,
+      "priority": "P1",
+      "evidence_level": "企业披露",
+      "source_name": "MOLL Batterien / SPC Energy",
+      "source_url": "https://www.moll-batterien.de/en-gb/news/02-news/spc-energy-takes-over-the-site-in-the-reutlingen-nord-kirchentellinsfurt-industrial-area-moll-batterien-becomes-technology-partner",
+      "source_ids": [
+        "moll-spc-cellforce-20261125",
+        "porsche-cellforce-20260805"
+      ],
+      "verified_at": "2026-12-24T08:48:36+08:00",
+      "metrics": [
+        {
+          "label": "规划投资",
+          "value": "约130",
+          "unit": "百万欧元"
+        },
+        {
+          "label": "初始规划年产能",
+          "value": "1",
+          "unit": "GWh/年"
+        },
+        {
+          "label": "初始规划电芯数量",
+          "value": "22.8",
+          "unit": "百万只/年"
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "id": "neovolta-sk-pack-supply-20261218",
+      "category": "竞争与合作",
+      "title": "NeoVolta披露与SK Battery America签署9GWh储能电池包供应协议",
+      "summary": "12月18日公告披露由NeoVolta Power使用SK On美国制造的软包电芯组装电池包，供SK On储能项目，计划2028—2031交付。8月框架与本次协议需按同一批合作去重；PO存在便利终止权。",
+      "impact": "条件性：上游既是电芯供应商又是电池包客户，有助于系统制造商获得需求可见性；LFP材料需求取决于合格出货，不能将协议量当终端项目需求。",
+      "action": "核对年度PO、技术认证、最低量补救、产线融资与回款。",
+      "entity": "NeoVolta Power / SK Battery America",
+      "country": "美国",
+      "published_at": "2026-12-18",
+      "event_date": null,
+      "priority": "P1",
+      "evidence_level": "企业披露",
+      "source_name": "NeoVolta",
+      "source_url": "https://neovolta.com/blog/neovolta-signs-9-gwh-battery-pack-supply-agreement-with-sk-on",
+      "source_ids": [
+        "neovolta-sk-packs-20261218",
+        "neovolta-sk-framework-20260831",
+        "neovolta-q3-sec-20261112"
+      ],
+      "verified_at": "2026-12-24T08:48:36+08:00",
+      "metrics": [
+        {
+          "label": "协议电池包计划总量",
+          "value": "9",
+          "unit": "GWh"
+        },
+        {
+          "label": "计划交付期",
+          "value": "2028—2031",
+          "unit": "年"
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
     {
       "id": "smm-thpal-control-20261222",
       "category": "竞争与合作",
@@ -3641,18 +3735,18 @@
   "prices": [
     {
       "material": "铜 · LME现货",
-      "value": 11858,
+      "value": 11843,
       "unit": "美元/吨",
-      "date": "2026-12-22",
-      "change_pct": -0.86,
-      "comparison_basis": "2026-12-22与2026-12-21同口径实际观察值重算；LME现金参考价",
-      "source_name": "Cochilco La Rueda 2026-12-22",
-      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17236/rueda-22-12-2026.pdf",
-      "source_id": "cochilco-daily-20261222",
-      "source_doc_date": "2026-12-22",
-      "comparison_date": "2026-12-21",
+      "date": "2026-12-23",
+      "change_pct": -0.13,
+      "comparison_basis": "2026-12-23与2026-12-22同口径实际观察值重算；LME现金参考价",
+      "source_name": "Cochilco La Rueda 2026-12-23",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17265/rueda-23-12-2026.pdf",
+      "source_id": "cochilco-daily-20261223",
+      "source_doc_date": "2026-12-23",
+      "comparison_date": "2026-12-22",
       "series_id": "copper-lme-cash",
-      "verified_at": "2026-12-23T08:45:23+08:00",
+      "verified_at": "2026-12-24T08:48:36+08:00",
       "market_basis": "LME现货金属铜；Cochilco公开汇编，非盘中行情。",
       "cost_transmission": "铜金属基价 → 铜箔基价；实际采购还叠加加工费、规格及定价窗口。材料厂营运资金和库存敞口可能与金属价格同向变化。",
       "related_insight_id": "copper-price-foil-conversion-working-capital",
@@ -3664,18 +3758,18 @@
     },
     {
       "material": "铝 · LME现货",
-      "value": 2780,
+      "value": 2770,
       "unit": "美元/吨",
-      "date": "2026-12-22",
-      "change_pct": -3.97,
-      "comparison_basis": "2026-12-22与2026-12-21同口径实际观察值重算；LME现金参考价",
-      "source_name": "Cochilco La Rueda 2026-12-22",
-      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17236/rueda-22-12-2026.pdf",
-      "source_id": "cochilco-daily-20261222",
-      "source_doc_date": "2026-12-22",
-      "comparison_date": "2026-12-21",
+      "date": "2026-12-23",
+      "change_pct": -0.36,
+      "comparison_basis": "2026-12-23与2026-12-22同口径实际观察值重算；LME现金参考价",
+      "source_name": "Cochilco La Rueda 2026-12-23",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17265/rueda-23-12-2026.pdf",
+      "source_id": "cochilco-daily-20261223",
+      "source_doc_date": "2026-12-23",
+      "comparison_date": "2026-12-22",
       "series_id": "aluminium-lme-cash",
-      "verified_at": "2026-12-23T08:45:23+08:00",
+      "verified_at": "2026-12-24T08:48:36+08:00",
       "market_basis": "LME现货金属铝；不能直接当作电池铝箔或结构件报价。",
       "cost_transmission": "铝金属基价 → 适用集流体、壳体与结构件成本；电池级质量、表面处理、加工费与采购周期决定实际传导。",
       "chain_route": "lfp",
@@ -3688,18 +3782,18 @@
     },
     {
       "material": "镍 · LME现货",
-      "value": 14775,
+      "value": 14740,
       "unit": "美元/吨",
-      "date": "2026-12-22",
-      "change_pct": -0.84,
-      "comparison_basis": "2026-12-22与2026-12-21同口径实际观察值重算；LME现金参考价",
-      "source_name": "Cochilco La Rueda 2026-12-22",
-      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17236/rueda-22-12-2026.pdf",
-      "source_id": "cochilco-daily-20261222",
-      "source_doc_date": "2026-12-22",
-      "comparison_date": "2026-12-21",
+      "date": "2026-12-23",
+      "change_pct": -0.24,
+      "comparison_basis": "2026-12-23与2026-12-22同口径实际观察值重算；LME现金参考价；原表-0.20%，实值重算-0.24%",
+      "source_name": "Cochilco La Rueda 2026-12-23",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17265/rueda-23-12-2026.pdf",
+      "source_id": "cochilco-daily-20261223",
+      "source_doc_date": "2026-12-23",
+      "comparison_date": "2026-12-22",
       "series_id": "nickel-lme-cash",
-      "verified_at": "2026-12-23T08:45:23+08:00",
+      "verified_at": "2026-12-24T08:48:36+08:00",
       "market_basis": "LME现货金属镍；与MHP、镍铁或电池级硫酸镍规格不同。",
       "cost_transmission": "镍市场变化需经中间品计价、杂质控制和硫酸盐转化传到三元前驱体；不能把金属镍报价直接作为NMC原料采购价。",
       "related_insight_id": "eu-indonesia-three-chains",
@@ -4269,8 +4363,8 @@
       "url": "https://acp.cd/economie/la-rdc-suspend-la-commercialisation-du-cobalt-des-le-30-novembre-2026/",
       "category": "竞争与合作",
       "status": "成功",
-      "last_checked": "2026-12-09T08:55:58+08:00",
-      "note": "旧文11月24日；恢复需后续决定"
+      "last_checked": "2026-12-24T08:48:36+08:00",
+      "note": "定向搜索仅见此前暂停报道，未确认恢复决定。"
     },
     {
       "name": "Terna",
@@ -4317,8 +4411,8 @@
       "url": "https://www.syrahresources.com.au/news",
       "category": "竞争与合作",
       "status": "成功",
-      "last_checked": "2026-12-09T08:55:58+08:00",
-      "note": "可见最新11月29日"
+      "last_checked": "2026-12-24T08:48:36+08:00",
+      "note": "最新可见12月13日，未穷尽交易所披露。"
     },
     {
       "name": "NOVONIX新闻",
@@ -4437,8 +4531,8 @@
       "url": "https://merdekabattery.com/en/investor/announcements/information-disclosure",
       "category": "竞争与合作",
       "status": "成功",
-      "last_checked": "2026-12-09T08:55:58+08:00",
-      "note": "可见最新11月17日"
+      "last_checked": "2026-12-24T08:48:36+08:00",
+      "note": "目录可读；定向搜索未核验分矿种许可及实产新证据。"
     },
     {
       "name": "ESDM",
@@ -4929,9 +5023,9 @@
       "name": "在线Dashboard",
       "url": "https://shawnzuw.github.io/Global-Strategic-Intelligence/",
       "category": "定向研究核验",
-      "status": "访问失败",
-      "last_checked": "2026-12-04T08:21:11+08:00",
-      "note": "发布前直连失败。"
+      "status": "失败",
+      "last_checked": "2026-12-24T08:48:36+08:00",
+      "note": "主页及两个JSON预检不可访问。"
     },
     {
       "id": "brazil-aneel-storage-b-20261204",
@@ -6718,16 +6812,16 @@
       "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17236/rueda-22-12-2026.pdf",
       "category": "研究证据",
       "status": "成功",
-      "last_checked": "2026-12-23T08:45:23+08:00",
-      "note": "正文和原页图像核对；LSEG金属指标、智利央行锂指标。"
+      "last_checked": "2026-12-24T08:48:36+08:00",
+      "note": "22日正文和原页图像复核比较基期。"
     },
     {
       "name": "CATL新闻目录",
       "url": "https://www.catl.com/news/",
       "status": "成功",
-      "note": "最新12月20日；12月22日蔚来合作仅获媒体线索，未取得原始公告",
+      "note": "最新可见12月20日；蔚来新合作仍未获企业原文。",
       "category": "研究访问审计",
-      "last_checked": "2026-12-23T08:45:23+08:00"
+      "last_checked": "2026-12-24T08:48:36+08:00"
     },
     {
       "name": "Syrah",
@@ -6741,9 +6835,9 @@
       "name": "NOVONIX IR",
       "url": "https://ir.novonixgroup.com/",
       "status": "成功",
-      "note": "IR页面可读；公司新闻列表动态部分未完整加载，未取得新认证原件",
+      "note": "最新可见11月18日；未获新增认证或商业承诺证据。",
       "category": "研究访问审计",
-      "last_checked": "2026-12-23T08:45:23+08:00"
+      "last_checked": "2026-12-24T08:48:36+08:00"
     },
     {
       "name": "Merdeka",
@@ -6776,6 +6870,78 @@
       "note": "主页与两个JSON预检不可访问",
       "category": "研究访问审计",
       "last_checked": "2026-12-23T08:45:23+08:00"
+    },
+    {
+      "name": "NeoVolta",
+      "url": "https://neovolta.com/blog/neovolta-signs-9-gwh-battery-pack-supply-agreement-with-sk-on",
+      "status": "成功",
+      "note": "公司披露约束性协议及2028—2031计划交付；具体PO可便利终止，最低年度量未公开，不能当收入。",
+      "category": "本轮定向核验",
+      "last_checked": "2026-12-24T08:48:36+08:00"
+    },
+    {
+      "name": "NeoVolta",
+      "url": "https://neovolta.com/blog/neovolta-announces-strategic-u-s-battery-cell-supply-and-bess-manufacturing-coll",
+      "status": "成功",
+      "note": "已签9GWh电芯供货与另外9GWh电芯/电池包合作框架分别披露，不把同一电芯与包重复计算。",
+      "category": "本轮定向核验",
+      "last_checked": "2026-12-24T08:48:36+08:00"
+    },
+    {
+      "name": "NeoVolta / SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1748137/000168316826008619/neovolta_ex9901.htm",
+      "status": "成功",
+      "note": "同一企业季度公告的SEC附件，独立文件而非独立第三方验证；工厂爬坡与融资背景。",
+      "category": "本轮定向核验",
+      "last_checked": "2026-12-24T08:48:36+08:00"
+    },
+    {
+      "name": "Porsche",
+      "url": "https://newsroom.porsche.com/en/2026/company/porsche-sharpens-focus-on-core-business-42440.html",
+      "status": "成功",
+      "note": "保时捷宣布计划停止Cellforce运营，非收购完成证明。",
+      "category": "本轮定向核验",
+      "last_checked": "2026-12-24T08:48:36+08:00"
+    },
+    {
+      "name": "MOLL Batterien / SPC Energy",
+      "url": "https://www.moll-batterien.de/en-gb/news/02-news/spc-energy-takes-over-the-site-in-the-reutlingen-nord-kirchentellinsfurt-industrial-area-moll-batterien-becomes-technology-partner",
+      "status": "成功",
+      "note": "监管批准尚需完成；预计2027年2月交接，2028年一季度末开始爬坡，计划投资1.3亿欧元、1GWh/年；配方和客户未披露。",
+      "category": "本轮定向核验",
+      "last_checked": "2026-12-24T08:48:36+08:00"
+    },
+    {
+      "name": "Cochilco",
+      "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17265/rueda-23-12-2026.pdf",
+      "status": "成功",
+      "note": "核对正文与原页；镍原表日变动-0.20%，按22日14775与23日14740实值重算-0.24%；锂仍为22日观察。",
+      "category": "本轮定向核验",
+      "last_checked": "2026-12-24T08:48:36+08:00"
+    },
+    {
+      "name": "Chalmers",
+      "url": "https://www.chalmers.se/en/current/news/e2-three-minute-test-reveals-battery-cell-health/",
+      "status": "成功",
+      "note": "12月11日研究新闻；论文摘要可读，未纳入本期结论。",
+      "category": "本轮定向核验",
+      "last_checked": "2026-12-24T08:48:36+08:00"
+    },
+    {
+      "name": "Chalmers research",
+      "url": "https://research.chalmers.se/en/publication/555128",
+      "status": "成功",
+      "note": "研究库标注2027期刊卷期，12月11日新闻另有日期；与新闻同一研究非独立验证。",
+      "category": "本轮定向核验",
+      "last_checked": "2026-12-24T08:48:36+08:00"
+    },
+    {
+      "name": "Joule DOI",
+      "url": "https://doi.org/10.1016/j.joule.2026.102758",
+      "status": "失败",
+      "note": "正文直连失败。",
+      "category": "本轮定向核验",
+      "last_checked": "2026-12-24T08:48:36+08:00"
     }
   ],
   "price_history": [
@@ -8445,6 +8611,77 @@
         "li_carbonate",
         "hard_li_process",
         "lfp"
+      ]
+    },
+    {
+      "material": "铜 · LME现货",
+      "value": 11843,
+      "unit": "美元/吨",
+      "date": "2026-12-23",
+      "change_pct": -0.13,
+      "comparison_basis": "2026-12-23与2026-12-22同口径实际观察值重算；LME现金参考价",
+      "source_name": "Cochilco La Rueda 2026-12-23",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17265/rueda-23-12-2026.pdf",
+      "source_id": "cochilco-daily-20261223",
+      "source_doc_date": "2026-12-23",
+      "comparison_date": "2026-12-22",
+      "series_id": "copper-lme-cash",
+      "verified_at": "2026-12-24T08:48:36+08:00",
+      "market_basis": "LME现货金属铜；Cochilco公开汇编，非盘中行情。",
+      "cost_transmission": "铜金属基价 → 铜箔基价；实际采购还叠加加工费、规格及定价窗口。材料厂营运资金和库存敞口可能与金属价格同向变化。",
+      "related_insight_id": "copper-price-foil-conversion-working-capital",
+      "chain_route": "lfp",
+      "chain_node_ids": [
+        "collectors",
+        "cu_al_feed"
+      ]
+    },
+    {
+      "material": "铝 · LME现货",
+      "value": 2770,
+      "unit": "美元/吨",
+      "date": "2026-12-23",
+      "change_pct": -0.36,
+      "comparison_basis": "2026-12-23与2026-12-22同口径实际观察值重算；LME现金参考价",
+      "source_name": "Cochilco La Rueda 2026-12-23",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17265/rueda-23-12-2026.pdf",
+      "source_id": "cochilco-daily-20261223",
+      "source_doc_date": "2026-12-23",
+      "comparison_date": "2026-12-22",
+      "series_id": "aluminium-lme-cash",
+      "verified_at": "2026-12-24T08:48:36+08:00",
+      "market_basis": "LME现货金属铝；不能直接当作电池铝箔或结构件报价。",
+      "cost_transmission": "铝金属基价 → 适用集流体、壳体与结构件成本；电池级质量、表面处理、加工费与采购周期决定实际传导。",
+      "chain_route": "lfp",
+      "chain_node_ids": [
+        "collectors",
+        "cu_al_feed",
+        "ev_pack"
+      ],
+      "related_insight_id": "copper-price-foil-conversion-working-capital"
+    },
+    {
+      "material": "镍 · LME现货",
+      "value": 14740,
+      "unit": "美元/吨",
+      "date": "2026-12-23",
+      "change_pct": -0.24,
+      "comparison_basis": "2026-12-23与2026-12-22同口径实际观察值重算；LME现金参考价；原表-0.20%，实值重算-0.24%",
+      "source_name": "Cochilco La Rueda 2026-12-23",
+      "source_url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17265/rueda-23-12-2026.pdf",
+      "source_id": "cochilco-daily-20261223",
+      "source_doc_date": "2026-12-23",
+      "comparison_date": "2026-12-22",
+      "series_id": "nickel-lme-cash",
+      "verified_at": "2026-12-24T08:48:36+08:00",
+      "market_basis": "LME现货金属镍；与MHP、镍铁或电池级硫酸镍规格不同。",
+      "cost_transmission": "镍市场变化需经中间品计价、杂质控制和硫酸盐转化传到三元前驱体；不能把金属镍报价直接作为NMC原料采购价。",
+      "related_insight_id": "eu-indonesia-three-chains",
+      "chain_route": "nmc",
+      "chain_node_ids": [
+        "ncm_salts",
+        "hpal",
+        "pcam"
       ]
     }
   ]

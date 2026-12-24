@@ -1,15 +1,15 @@
 {
   "meta": {
-    "as_of": "2026-12-23",
+    "as_of": "2026-12-24",
     "title": "CATL产业链决策洞察",
     "scope": "公开产业投资视角；把事实、工程阶段和经营研判分别标识",
     "method": "企业/政府原文与独立研究交叉检查；时间轴保留发生日、披露日、未来目标的区别；不编造内部采购、船货或投资敞口",
     "insight_count": 33,
-    "source_count": 190,
-    "review_notes": "12月22日THPAL拟收购及12月21日CBNC停产计划历史补证；12月20日铁海联运首发历史补录；12月22日新增4个实际行情观察。未取得蔚来新合作原件，不入结论。",
-    "generated_at": "2026-12-23T08:45:23+08:00",
-    "editorial_note": "新增菲律宾资产生命周期研究，更新航运和铜箔研究；保留其余有效结论。",
-    "decision_checkpoint_count": 73
+    "source_count": 196,
+    "review_notes": "12月18日NeoVolta与SK On协议、11月25日SPC/MOLL拟接手Cellforce历史补证2项；12月23日3个金属报价，锂价旧观察保留；严格24小时内未确认新重大原始事项。",
+    "generated_at": "2026-12-24T08:48:36+08:00",
+    "editorial_note": "更新北美ESS、钠电及铜箔研究；其余有效结论保留。",
+    "decision_checkpoint_count": 75
   },
   "sources": [
     {
@@ -1885,6 +1885,66 @@
       "type": "官方行情原件",
       "note": "正文和原页图像核对；LSEG金属指标、智利央行锂指标。",
       "verified_at": "2026-12-23"
+    },
+    {
+      "id": "neovolta-sk-packs-20261218",
+      "title": "NeoVolta Signs 9 GWh Battery Pack Supply Agreement with SK On",
+      "publisher": "NeoVolta",
+      "published_at": "2026-12-18",
+      "url": "https://neovolta.com/blog/neovolta-signs-9-gwh-battery-pack-supply-agreement-with-sk-on",
+      "type": "企业披露",
+      "note": "公司披露约束性协议及2028—2031计划交付；具体PO可便利终止，最低年度量未公开，不能当收入。",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "id": "neovolta-sk-framework-20260831",
+      "title": "NeoVolta Announces Strategic U.S. Battery Cell Supply and BESS Manufacturing Collaboration with SK On",
+      "publisher": "NeoVolta",
+      "published_at": "2026-08-31",
+      "url": "https://neovolta.com/blog/neovolta-announces-strategic-u-s-battery-cell-supply-and-bess-manufacturing-coll",
+      "type": "企业披露",
+      "note": "已签9GWh电芯供货与另外9GWh电芯/电池包合作框架分别披露，不把同一电芯与包重复计算。",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "id": "neovolta-q3-sec-20261112",
+      "title": "NeoVolta Reports Financial Results for Quarter Ended September 30, 2026",
+      "publisher": "NeoVolta / SEC EDGAR",
+      "published_at": "2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1748137/000168316826008619/neovolta_ex9901.htm",
+      "type": "交易所企业披露",
+      "note": "同一企业季度公告的SEC附件，独立文件而非独立第三方验证；工厂爬坡与融资背景。",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "id": "porsche-cellforce-20260805",
+      "title": "Porsche sharpens focus on core business",
+      "publisher": "Porsche",
+      "published_at": "2026-08-05",
+      "url": "https://newsroom.porsche.com/en/2026/company/porsche-sharpens-focus-on-core-business-42440.html",
+      "type": "企业披露",
+      "note": "保时捷宣布计划停止Cellforce运营，非收购完成证明。",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "id": "moll-spc-cellforce-20261125",
+      "title": "New prospects for the Cellforce plant",
+      "publisher": "MOLL Batterien / SPC Energy",
+      "published_at": "2026-11-25",
+      "url": "https://www.moll-batterien.de/en-gb/news/02-news/spc-energy-takes-over-the-site-in-the-reutlingen-nord-kirchentellinsfurt-industrial-area-moll-batterien-becomes-technology-partner",
+      "type": "企业披露",
+      "note": "监管批准尚需完成；预计2027年2月交接，2028年一季度末开始爬坡，计划投资1.3亿欧元、1GWh/年；配方和客户未披露。",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "id": "cochilco-daily-20261223",
+      "title": "Cochilco La Rueda 23-12-2026",
+      "publisher": "Cochilco",
+      "published_at": "2026-12-23",
+      "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17265/rueda-23-12-2026.pdf",
+      "type": "官方行情原件",
+      "note": "核对正文与原页；镍原表日变动-0.20%，按22日14775与23日14740实值重算-0.24%；锂仍为22日观察。",
+      "verified_at": "2026-12-24"
     }
   ],
   "insights": [
@@ -8107,8 +8167,8 @@
       "id": "copper-price-foil-conversion-working-capital",
       "title": "铜价回落与区域现货紧张并存：铜箔基价、地区升水和加工费分开判断",
       "thesis": "12月18日LME铜11866、铝2925、镍14805美元/吨，较17日分别−0.22%、+1.83%、−0.80%；LME铜开盘库存345150吨，增加4200吨（1.23%）。单日波动不证明实际材料降本。 12月18日周报新增地区库存和即期交付升水证据：三交易所库存合计周降0.26%，伦敦增而上海降，洋山17日即期溢价420美元/吨。不能用LME下跌替代中国可交付成本。",
-      "why_now": "12月22日原件及图像核对：铜11858、铝2780、镍14775美元/吨，南美FOB最低99.5%碳酸锂15.65美元/公斤；铜开盘库存349825吨。保留18日周报区域升水边界。",
-      "as_of": "2026-12-23",
+      "why_now": "12月23日行情原件核对：LME铜11843、铝2770、镍14740美元/吨；铜开盘库存349800吨，较22日减25吨；锂仍为22日15.65美元/公斤。保留18日周报区域升水边界。",
+      "as_of": "2026-12-24",
       "categories": [
         "原材料",
         "供需平衡"
@@ -8307,6 +8367,13 @@
             "cochilco-daily-20261222",
             "cochilco-daily-20261221",
             "cochilco-daily-20261215"
+          ]
+        },
+        {
+          "text": "23日铜11843、铝2770、镍14740美元/吨，与22日实值相比−0.13%、−0.36%、−0.24%；镍原表−0.20%与实值计算不一致，按同口径实值重算。铜开盘库存349800吨，减25吨；锂仍为22日观察。",
+          "source_ids": [
+            "cochilco-daily-20261223",
+            "cochilco-daily-20261222"
           ]
         }
       ],
@@ -8509,6 +8576,15 @@
           "source_ids": [
             "cochilco-daily-20261222"
           ]
+        },
+        {
+          "date": "2026-12-23",
+          "event": "铜铝镍现金参考价小幅回落，锂报价观察日不变",
+          "stage": "实际参考价观察",
+          "source_ids": [
+            "cochilco-daily-20261223",
+            "cochilco-daily-20261222"
+          ]
         }
       ],
       "material_exposure": [
@@ -8631,7 +8707,8 @@
             "cochilco-daily-20261216",
             "cochilco-daily-20261217",
             "cochilco-daily-20261218",
-            "cochilco-daily-20261222"
+            "cochilco-daily-20261222",
+            "cochilco-daily-20261223"
           ]
         },
         {
@@ -8692,7 +8769,8 @@
         "cochilco-daily-20261218",
         "cochilco-weekly-20261218",
         "cochilco-daily-20261221",
-        "cochilco-daily-20261222"
+        "cochilco-daily-20261222",
+        "cochilco-daily-20261223"
       ],
       "claimconfidence": {
         "facts": "高：政府公开价格汇编与上市公司原始年报；价格保留真实观察日",
@@ -8701,7 +8779,7 @@
       "decision_checkpoints": [
         {
           "signal": "金属降价传到合格铜箔采购成本",
-          "current_reading": "12月22日铜较21日回落0.86%，开盘库存增300吨；18日周报区域现货升水仍为历史观察。无实际合同、加工费证据，不升级持续降本判断。",
+          "current_reading": "12月23日铜较22日回落0.13%，开盘库存减25吨；18日区域升水仍为历史观察。无合同及加工费新证据，不升级持续降本判断。",
           "upgrade_when": "金属基价持续下降，且实际适用品种的加工费与合同定价窗口支持降价传导。",
           "downgrade_when": "加工费、产品结构、定价时差或认证要求抵消金属降价时，削弱直接降本判断。",
           "decision_use": "分别观察金属基价、加工价值与采购时间窗口；采购端结论还需内部合同。",
@@ -8726,7 +8804,8 @@
             "cochilco-daily-20261218",
             "cochilco-weekly-20261218",
             "cochilco-daily-20261221",
-            "cochilco-daily-20261222"
+            "cochilco-daily-20261222",
+            "cochilco-daily-20261223"
           ]
         },
         {
@@ -8746,8 +8825,8 @@
       "title": "钠电储能：任丘混合项目发运与数据中心日常调度显示不同商业验证路径",
       "category": "钠电 / 材料替代 / 储能",
       "thesis": "研判：钠电把部分资源风险转移到硬碳、专用材料与制造控制。CATL的材料投资应同时看被替代环节和新瓶颈；同口径项目全寿命成本与客户验收，比钠盐单价更能判断替代速度。 补充：美国Peak Energy融资与外贸区申请显示竞争者推进本地系统制造，但产能、提款、关税待遇和客户交付仍需分别核实。 三星SDI企业研发披露提示另一种无负极钠金属路线；若后续验证成立，硬碳并非所有钠体系的必要物料。 12月10日公司披露首批系统发运，任丘招标分列40MWh钠电和360MWh LFP，增强交付进展判断；尚未证明全量到场、并网或经济性。 12月9日贲安能源另行披露园区侧钠电系统投运并参与分时电价及需求响应；增强竞争者场景采用证据，不证明其系统经济性优于LFP或CATL交付已经完成。",
-      "why_now": "CATL已把工程化进展、储能产品平台和欧洲合作目标分别披露。接近此前公布的2026年底节点，应把观察从技术发布推进到合格供货、实际项目采用和应用条件。 11月24日的两份披露由本轮回溯补录，说明钠电竞争同时涉及资本与贸易制度，不是29日新事件。 12月1日新增三星SDI公司披露；尚未取得论文全文，不扩大性能结论。 本轮回溯12月10日披露及8月招标、9月EPC结果，将既有年底目标连接具体项目；非过去24小时新增事件。 12月18日媒体线索回溯12月9日贲安原始公告及10月23日菏泽并网公告；与任丘40MWh设计标段分别评价，不计为20日新事件。",
-      "as_of": "2026-12-20",
+      "why_now": "CATL已把工程化进展、储能产品平台和欧洲合作目标分别披露。接近此前公布的2026年底节点，应把观察从技术发布推进到合格供货、实际项目采用和应用条件。 11月24日的两份披露由本轮回溯补录，说明钠电竞争同时涉及资本与贸易制度，不是29日新事件。 12月1日新增三星SDI公司披露；尚未取得论文全文，不扩大性能结论。 本轮回溯12月10日披露及8月招标、9月EPC结果，将既有年底目标连接具体项目；非过去24小时新增事件。 12月18日媒体线索回溯12月9日贲安原始公告及10月23日菏泽并网公告；与任丘40MWh设计标段分别评价，不计为20日新事件。 12月22日媒体线索回溯11月25日MOLL/SPC及8月5日Porsche公告：德国Cellforce场地拟转向圆柱钠电，仍待交割。",
+      "as_of": "2026-12-24",
       "categories": [
         "技术突破",
         "供需平衡",
@@ -8785,7 +8864,8 @@
         "peak-sodium-ftz-application-20261124",
         "samsung-sdi-anode-free-sodium-20261201",
         "catl-renqiu-hybrid-sodium-dispatch-20261210",
-        "benan-aidc-sodium-dispatch-20261209"
+        "benan-aidc-sodium-dispatch-20261209",
+        "spc-moll-cellforce-site-20261125"
       ],
       "facts": [
         {
@@ -8867,6 +8947,13 @@
           "text": "数据中心项目采用聚阴离子钠电芯，4套2.36MWh舱、2套2.25MW变流升压舱。企业称往返效率比未明确技术及工况的基准高近3个百分点；电芯日历测试与循环测试是不同试验，20年电芯及系统容量保持为仿真预测，不是现场实测寿命。",
           "source_ids": [
             "benan-aidc-sodium-20261209"
+          ]
+        },
+        {
+          "text": "Porsche 8月5日宣布计划停止Cellforce运营。MOLL/SPC 11月25日披露拟接手该场地，初始规划1GWh/年、2280万只圆柱钠电、约1.3亿欧元投资；监管批准未完成，预计2027年2月交接，2028年一季度末开始爬坡。",
+          "source_ids": [
+            "porsche-cellforce-20260805",
+            "moll-spc-cellforce-20261125"
           ]
         }
       ],
@@ -8994,6 +9081,38 @@
           "source_ids": [
             "catl-renqiu-sodium-dispatch-20261210"
           ]
+        },
+        {
+          "date": "2026-08-05",
+          "event": "Porsche宣布计划停止Cellforce运营",
+          "stage": "经营调整决定",
+          "source_ids": [
+            "porsche-cellforce-20260805"
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "event": "SPC拟接手场地，MOLL提供技术合作",
+          "stage": "待监管批准的拟议交易",
+          "source_ids": [
+            "moll-spc-cellforce-20261125"
+          ]
+        },
+        {
+          "date": "2027-02",
+          "event": "预计交接",
+          "stage": "计划",
+          "source_ids": [
+            "moll-spc-cellforce-20261125"
+          ]
+        },
+        {
+          "date": "2028-Q1末",
+          "event": "预计开始生产爬坡",
+          "stage": "计划，非合格量产",
+          "source_ids": [
+            "moll-spc-cellforce-20261125"
+          ]
         }
       ],
       "material_exposure": [
@@ -9067,6 +9186,14 @@
           "source_ids": [
             "benan-aidc-sodium-20261209",
             "renqiu-sodium-tender-20260807"
+          ]
+        },
+        {
+          "material": "钠电正极、电解质及适用负极",
+          "mechanism": "实际型号量产才会改变锂盐与相关材料需求，硬碳等材料机会依具体配方。",
+          "boundary": "圆柱形态不能确定钠电正极配方、硬碳或双铝集流体实际选型。",
+          "source_ids": [
+            "moll-spc-cellforce-20261125"
           ]
         }
       ],
@@ -9143,6 +9270,15 @@
             "benan-heze-sodium-20261023",
             "renqiu-sodium-tender-20260807"
           ]
+        },
+        {
+          "step": "存量制造资产转用",
+          "text": "若既有场地完成交割且设备改造适配钠电，则可能减少部分基础设施投入；正负极、电解质及制造工艺需按实际型号验证。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "porsche-cellforce-20260805",
+            "moll-spc-cellforce-20261125"
+          ]
         }
       ],
       "catl_relevance": [
@@ -9169,9 +9305,13 @@
         {
           "dimension": "竞争与场景",
           "point": "将园区侧日常循环储能与UPS及电网侧储能分别建模，比较同工况合格系统成本、需量收益和持续运行表现。"
+        },
+        {
+          "dimension": "欧洲竞争",
+          "point": "关注存量资产再利用下钠电商业化速度和实际资本强度；UPS、园区调度、电网储能分别比较。"
         }
       ],
-      "counterpoint": "如果硬碳成本或良率改善慢、LFP继续降本，或目标工况下可用能量和效率不足，钠电的替代速度会放缓。反之，若同口径验收显示寿命、低温或供应风险优势能被客户付费接受，采用可能早于单看电芯价格的判断。2025模型不是对CATL 2026成本的估计。 Peak所披露的融资和计划不能证明工厂达到目标产能或贸易优惠已经取得；也不将其材料设计外推到所有钠电。 招标标段与首批发运不是同一口径；寿命自述未获独立同工况验证。 贲安两份不同项目披露均来自同一企业，非独立性能测试；运行近两个月不能证明20年寿命，往返效率基准不明，不据此认定胜过LFP。",
+      "counterpoint": "如果硬碳成本或良率改善慢、LFP继续降本，或目标工况下可用能量和效率不足，钠电的替代速度会放缓。反之，若同口径验收显示寿命、低温或供应风险优势能被客户付费接受，采用可能早于单看电芯价格的判断。2025模型不是对CATL 2026成本的估计。 Peak所披露的融资和计划不能证明工厂达到目标产能或贸易优惠已经取得；也不将其材料设计外推到所有钠电。 招标标段与首批发运不是同一口径；寿命自述未获独立同工况验证。 贲安两份不同项目披露均来自同一企业，非独立性能测试；运行近两个月不能证明20年寿命，往返效率基准不明，不据此认定胜过LFP。 德国拟议项目并非现有产能；场地复用不等于工艺兼容、客户认证或经济性优势。",
       "watch_signals": [
         {
           "indicator": "钠电具体项目的产品确认、到场、并网与性能验收",
@@ -9261,6 +9401,17 @@
             "benan-heze-sodium-20261023",
             "renqiu-sodium-tender-20260807"
           ]
+        },
+        {
+          "indicator": "Cellforce交割、钠电产线改造及客户合格交付",
+          "interpretation": "分开核对监管许可、资本投入、设备适配及实际产品认证。",
+          "observation_source": "SPC、MOLL、Porsche原始公告及公开监管决定",
+          "frequency": "按交易及工程里程碑，建议每月复核",
+          "decision_use": "比较欧洲钠电有效竞争及存量资产改造价值",
+          "source_ids": [
+            "porsche-cellforce-20260805",
+            "moll-spc-cellforce-20261125"
+          ]
         }
       ],
       "management_question": "我们要通过钠电解决的是锂资源风险、某类工况性能，还是项目全寿命成本？当前最限制商业化的环节是硬碳、合格制造、系统适配还是客户采用？ 对园区侧日常循环场景，何种可验收的有效放电量、效率和质保条件才能支持相对LFP的真实竞争力？",
@@ -9279,10 +9430,12 @@
         "renqiu-epc-award-20260901",
         "catl-renqiu-sodium-dispatch-20261210",
         "benan-aidc-sodium-20261209",
-        "benan-heze-sodium-20261023"
+        "benan-heze-sodium-20261023",
+        "porsche-cellforce-20260805",
+        "moll-spc-cellforce-20261125"
       ],
       "claimconfidence": {
-        "facts": "高：CATL原始公告、开放原始论文；产品性能与里程碑分别保留企业披露和实验样品口径 Peak企业融资与工厂目标为企业披露，县政府与FTZ通知分别支持项目存在及申请阶段。；三星SDI新数据仅为企业披露，未读论文全文，不计独立验证。 任丘组成和EPC计划来自公开交易原文；发运来自署名企业披露转载，不是独立测试。 贲安两个项目为不同企业公告，项目事实按企业披露，性能与长期寿命不视为独立测试。",
+        "facts": "高：CATL原始公告、开放原始论文；产品性能与里程碑分别保留企业披露和实验样品口径 Peak企业融资与工厂目标为企业披露，县政府与FTZ通知分别支持项目存在及申请阶段。；三星SDI新数据仅为企业披露，未读论文全文，不计独立验证。 任丘组成和EPC计划来自公开交易原文；发运来自署名企业披露转载，不是独立测试。 贲安两个项目为不同企业公告，项目事实按企业披露，性能与长期寿命不视为独立测试。；德国项目为交易相关方分别披露的计划，非独立性能验证。",
         "analysis": "材料替换与商业化路径研判；不估计未披露成本、供应份额或实际订单转化率"
       },
       "decision_checkpoints": [
@@ -9348,6 +9501,17 @@
             "benan-aidc-sodium-20261209",
             "benan-heze-sodium-20261023",
             "renqiu-sodium-tender-20260807"
+          ]
+        },
+        {
+          "signal": "德国存量电池工厂转为钠电合格供给的能力",
+          "current_reading": "11月25日披露拟接手场地；尚待监管审批，交接与爬坡是未来计划。",
+          "upgrade_when": "正式交割、改造完成、可验证合格量产和客户持续采购",
+          "downgrade_when": "交割失败、改造延期或认证及成本不达目标",
+          "decision_use": "分开评估项目资产价值和钠电竞争供给",
+          "source_ids": [
+            "porsche-cellforce-20260805",
+            "moll-spc-cellforce-20261125"
           ]
         }
       ]
@@ -10397,8 +10561,8 @@
     {
       "id": "ess-localization-bankability",
       "title": "北美ESS竞争已延伸到本地材料、系统交付和融资，电芯报价只是其中一项",
-      "thesis": "研判：竞争对手把EV资产转向ESS并补齐本地材料与系统集成，会改变客户采购标准。CATL的海外机会需要同时满足产品性能、可交付性和项目融资，而不只是低元/Wh。",
-      "why_now": "LG与三星近期均披露北美ESS扩张和本地LFP配套；CATL与Crédit Agricole刚公布全球储能销售融资框架。",
+      "thesis": "研判：竞争对手把EV资产转向ESS并补齐本地材料与系统集成，会改变客户采购标准。CATL的海外机会需要同时满足产品性能、可交付性和项目融资，而不只是低元/Wh。 北美系统集成还出现电芯供应商与包制造商双向采购的合作路径，协议量不能视作独立终端需求。",
+      "why_now": "LG与三星近期均披露北美ESS扩张和本地LFP配套；CATL与Crédit Agricole刚公布全球储能销售融资框架。 12月23日媒体线索回溯取得NeoVolta 12月18日、8月31日原始披露及11月12日SEC附件：电芯供应商同时成为电池包采购方，框架向协议推进，但尚无2028—2031交付。",
       "tags": [
         "储能",
         "北美",
@@ -10442,6 +10606,38 @@
           "source_ids": [
             "catl-financing"
           ]
+        },
+        {
+          "date": "2026-08-31",
+          "event": "9GWh电芯供应协议与另9GWh电芯/包合作框架",
+          "stage": "协议与框架分别披露",
+          "source_ids": [
+            "neovolta-sk-framework-20260831"
+          ]
+        },
+        {
+          "date": "2026-11-12",
+          "event": "公司季度经营披露工厂爬坡",
+          "stage": "经营披露；非新线认证",
+          "source_ids": [
+            "neovolta-q3-sec-20261112"
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "event": "公司披露9GWh电池包约束性供应协议",
+          "stage": "协议签署披露；非交付",
+          "source_ids": [
+            "neovolta-sk-packs-20261218"
+          ]
+        },
+        {
+          "date": "2028—2031",
+          "event": "计划交付电池包",
+          "stage": "未来计划",
+          "source_ids": [
+            "neovolta-sk-packs-20261218"
+          ]
         }
       ],
       "facts": [
@@ -10463,6 +10659,20 @@
           "text": "CATL的5亿美元是销售融资框架，服务全球合作伙伴的储能项目；原公告未披露已提款金额或对应电池订单。",
           "source_ids": [
             "catl-financing"
+          ]
+        },
+        {
+          "text": "8月31日NeoVolta披露SK On签署2027—2031年9GWh美国制造LFP电芯供货协议，另有9GWh电芯及包合作框架。12月18日公司披露框架转为9GWh电池包供应协议，计划2028—2031交付，使用SK On美国制造软包电芯。",
+          "source_ids": [
+            "neovolta-sk-packs-20261218",
+            "neovolta-sk-framework-20260831"
+          ]
+        },
+        {
+          "text": "12月18日公告风险条款提示采购订单便利终止权、最低年度量未采购时的救济以及认证、融资和制造准备条件；不能等同无条件收入。11月12日SEC附件披露Pendergrass工厂9月开业后爬坡；不证明该LFP线已合格量产。",
+          "source_ids": [
+            "neovolta-sk-packs-20261218",
+            "neovolta-q3-sec-20261112"
           ]
         }
       ],
@@ -10499,6 +10709,16 @@
           "source_ids": [
             "catl-financing"
           ]
+        },
+        {
+          "step": "双向供应与采购",
+          "text": "电芯商同时是包采购方，可在制造和客户之间配置责任；实际利润取决于合格产出、合同定价、取消条款、营运资金和交付。",
+          "kind": "条件性研判",
+          "source_ids": [
+            "neovolta-sk-packs-20261218",
+            "neovolta-sk-framework-20260831",
+            "neovolta-q3-sec-20261112"
+          ]
         }
       ],
       "catl_relevance": [
@@ -10513,9 +10733,13 @@
         {
           "dimension": "资本",
           "point": "把储能订单跟踪延伸到融资交割、开工和商业运行，避免将框架额度当收入。"
+        },
+        {
+          "dimension": "合作与资本",
+          "point": "比较电芯供应与系统集成合同责任、需求保障和资本投入，避免将同一批电芯及包重复计入需求；对北美市场资格另核。"
         }
       ],
-      "counterpoint": "如果转产良率、材料认证或客户项目进度不达预期，公布的产能目标未必形成有效竞争。企业声称的供应链资格仍应以适用规则和项目事实判断。",
+      "counterpoint": "如果转产良率、材料认证或客户项目进度不达预期，公布的产能目标未必形成有效竞争。企业声称的供应链资格仍应以适用规则和项目事实判断。 NeoVolta公告披露PO便利终止权及融资、认证条件；9GWh不等于收入或已交付，亦不代表CATL失去9GWh订单。",
       "watch_signals": [
         {
           "indicator": "分工厂的量产、认证、实际出货和产线利用率",
@@ -10548,6 +10772,18 @@
           "observation_source": "CATL、融资机构与项目业主的公开里程碑",
           "frequency": "按融资交割、设备交付和并网事件观察",
           "decision_use": "区分融资框架与可执行项目，判断需求何时转为交付和收入。"
+        },
+        {
+          "indicator": "NeoVolta与SK On年度PO及合格包交付",
+          "interpretation": "订单兑现和产线认证支持本地供应；终止条款及资本条件可能削弱可交付量。",
+          "observation_source": "双方企业公告、SEC定期报告、客户验收披露；实际PO需授权数据",
+          "frequency": "按事件及季度复核",
+          "decision_use": "比较双向供应与采购模式的需求保障和资本效率",
+          "source_ids": [
+            "neovolta-sk-packs-20261218",
+            "neovolta-sk-framework-20260831",
+            "neovolta-q3-sec-20261112"
+          ]
         }
       ],
       "management_question": "面对海外储能客户，我们提供的是电芯、直流侧系统，还是可融资的完整项目方案？最影响成交的是材料资格、系统责任、质保还是资金？",
@@ -10555,11 +10791,14 @@
         "lges-q3-2026",
         "sdi-q3-2026",
         "lges-ess-strategy",
-        "catl-financing"
+        "catl-financing",
+        "neovolta-sk-packs-20261218",
+        "neovolta-sk-framework-20260831",
+        "neovolta-q3-sec-20261112"
       ],
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-24",
       "claimconfidence": {
-        "facts": "高：三家企业原始公告",
+        "facts": "高：三家企业原始公告；NeoVolta不同日期披露及SEC附件属同一企业，不算独立客户验证。",
         "analysis": "竞争机制研判；未估计CATL订单损益"
       },
       "categories": [
@@ -10569,7 +10808,8 @@
       "related_event_ids": [
         "lges-north-america-ess-20261103",
         "samsung-sdi-ess-orders-20261029",
-        "catl-credit-agricole-financing-framework-20261120"
+        "catl-credit-agricole-financing-framework-20261120",
+        "neovolta-sk-pack-supply-20261218"
       ],
       "chain_node_ids": [
         "ess_dc",
@@ -10598,6 +10838,29 @@
           "decision_use": "把电芯成本、系统性能、项目融资和全周期交付一起评估。",
           "source_ids": [
             "catl-financing"
+          ]
+        },
+        {
+          "signal": "双向供采合作转化为北美LFP储能合格交付的能力",
+          "current_reading": "12月18日公司披露9GWh协议；计划2028—2031交付，存在PO便利终止与认证、融资条件，未取得实交付。",
+          "upgrade_when": "实际年度PO、认证、量产、交付及收入支持持续履约",
+          "downgrade_when": "订单取消、认证或资金不足导致投产延期或交付缩减",
+          "decision_use": "将合作协议和可执行订单、制造投入及实际收入分别评价",
+          "source_ids": [
+            "neovolta-sk-packs-20261218",
+            "neovolta-sk-framework-20260831",
+            "neovolta-q3-sec-20261112"
+          ]
+        }
+      ],
+      "material_exposure": [
+        {
+          "material": "LFP正极、锂盐及常规负极/集流体",
+          "mechanism": "美国制造软包LFP电芯在实际合格生产及系统采购兑现后才带动材料需求。",
+          "boundary": "未披露实际材料采购关系、BOM或具体电芯批次，不把9GWh电芯和相应包重复累计。",
+          "source_ids": [
+            "neovolta-sk-packs-20261218",
+            "neovolta-sk-framework-20260831"
           ]
         }
       ]
