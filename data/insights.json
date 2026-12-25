@@ -1,15 +1,15 @@
 {
   "meta": {
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-25",
     "title": "CATL产业链决策洞察",
     "scope": "公开产业投资视角；把事实、工程阶段和经营研判分别标识",
     "method": "企业/政府原文与独立研究交叉检查；时间轴保留发生日、披露日、未来目标的区别；不编造内部采购、船货或投资敞口",
-    "insight_count": 33,
-    "source_count": 196,
-    "review_notes": "12月18日NeoVolta与SK On协议、11月25日SPC/MOLL拟接手Cellforce历史补证2项；12月23日3个金属报价，锂价旧观察保留；严格24小时内未确认新重大原始事项。",
-    "generated_at": "2026-12-24T08:48:36+08:00",
-    "editorial_note": "更新北美ESS、钠电及铜箔研究；其余有效结论保留。",
-    "decision_checkpoint_count": 75
+    "insight_count": 34,
+    "source_count": 203,
+    "review_notes": "12月24日中创新航认购原件新披露；欣旺达动力11月27日完成、CATL 12月22日蔚来合作及Terna 12月22日容量拍卖历史补证3项；12月24日新增3个LME报价，锂旧日保留。",
+    "generated_at": "2026-12-25T08:19:56+08:00",
+    "editorial_note": "新增客户资本与平台协同研究，更新意大利容量市场和铜箔研究，保留其他有效结论。",
+    "decision_checkpoint_count": 78
   },
   "sources": [
     {
@@ -1945,9 +1945,363 @@
       "type": "官方行情原件",
       "note": "核对正文与原页；镍原表日变动-0.20%，按22日14775与23日14740实值重算-0.24%；锂仍为22日观察。",
       "verified_at": "2026-12-24"
+    },
+    {
+      "id": "calb-xiaomi-subscription-20261224",
+      "title": "中创新航一般授权发行新H股认购公告",
+      "publisher": "中创新航 / 香港交易所",
+      "published_at": "2026-12-24",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400013.pdf",
+      "type": "企业或机构原始披露",
+      "note": "公告签署日期12月23日，港交所披露路径及索引12月24日；核对原文及第1、4、6、7页图像。认购附条件，非已交割；未承诺排他采购或厦门全产能归属。",
+      "verified_at": "2026-12-25"
+    },
+    {
+      "id": "sunwoda-xiaomi-capital-20261030",
+      "title": "欣旺达动力增资扩股公告2026-099",
+      "publisher": "欣旺达 / 巨潮资讯",
+      "published_at": "2026-10-30",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643820.PDF",
+      "type": "企业或机构原始披露",
+      "note": "董事会10月28日审议；拟增资人民币17亿元、5.34%，核对正文及首页图像。",
+      "verified_at": "2026-12-25"
+    },
+    {
+      "id": "sunwoda-xiaomi-completion-20261127",
+      "title": "欣旺达动力增资工商变更及董事会换届完成公告2026-114",
+      "publisher": "欣旺达 / 巨潮资讯",
+      "published_at": "2026-11-27",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-11-27/1225691694.PDF",
+      "type": "企业或机构原始披露",
+      "note": "核对正文及前两页图像；投资款缴付、工商登记完成、瀚星持股5.34%；不同于待交割的中创新航认购。",
+      "verified_at": "2026-12-25"
+    },
+    {
+      "id": "catl-nio-deepen-20261222",
+      "title": "CATL and NIO Deepen Strategic Cooperation Across Multiple Areas",
+      "publisher": "CATL",
+      "published_at": "2026-12-22",
+      "url": "https://www.catl.com/en/news/7102.html",
+      "type": "企业或机构原始披露",
+      "note": "官网日期12月22日；协议签署同日，未披露订单量或具体正极配方。12月23日媒体复述不重复计数。",
+      "verified_at": "2026-12-25"
+    },
+    {
+      "id": "catl-nio-five-year-20260106",
+      "title": "宁德时代与蔚来签署五年战略合作协议",
+      "publisher": "CATL",
+      "published_at": "2026-01-06",
+      "url": "https://www.catl.com/news/9544.html",
+      "type": "企业或机构原始披露",
+      "note": "官网1月6日发布、签署日表述为近日；历史框架，长寿命、换电、BaaS等。",
+      "verified_at": "2026-12-25"
+    },
+    {
+      "id": "terna-capacity-2028-award-20261222",
+      "title": "Terna: 44 GW awarded in the 2028 Capacity Market auction",
+      "publisher": "Terna",
+      "published_at": "2026-12-22",
+      "url": "https://www.terna.it/en/media/press-releases/detail/2028-capacity-market-auction-results",
+      "type": "企业或机构原始披露",
+      "note": "12月21—22日拍卖，12月22日发布；12GW名义储能功率对应4.5GW CDP，不是GWh或设备合同；同机构意英文及PDF仅计一份。",
+      "verified_at": "2026-12-25"
+    },
+    {
+      "id": "cochilco-daily-20261224",
+      "title": "Cochilco La Rueda 24-12-2026",
+      "publisher": "Cochilco",
+      "published_at": "2026-12-24",
+      "url": "https://www.cochilco.cl/web/download/1042/diciembre-2026/17273/rueda-24-12-2026.pdf",
+      "type": "企业或机构原始披露",
+      "note": "核对日度原页图像；铜11946、铝2657、镍14805美元/吨；LME铜开盘351200吨；锂仍为12月22日15.65美元/kg。",
+      "verified_at": "2026-12-25"
     }
   ],
   "insights": [
+    {
+      "id": "oem-battery-capital-and-platform-cooperation",
+      "title": "整车客户资本入股与平台联合开发并行：竞争从供货价格延伸至资本和全生命周期协同",
+      "thesis": "研判：小米对欣旺达动力的实缴入股与拟增持中创新航说明客户资本正参与供应能力配置；CATL与蔚来大圆柱、换电及长寿命深化合作展示另一种平台协同方式。股权、定点、量产与交付需独立计量。",
+      "why_now": "12月24日中创新航H股认购原件公开；本轮回溯取得欣旺达动力11月27日交割进展及CATL 12月22日官网原件，确认此前蔚来合作媒体线索。",
+      "as_of": "2026-12-25",
+      "categories": [
+        "竞争与合作"
+      ],
+      "tags": [
+        "客户资本",
+        "动力电池",
+        "大圆柱",
+        "换电",
+        "平台合作"
+      ],
+      "chain_routes": [
+        "lfp",
+        "nmc",
+        "anode"
+      ],
+      "chain_node_ids": [
+        "lfp",
+        "nmc",
+        "collectors",
+        "electrode_mix",
+        "cell_assembly",
+        "formation",
+        "ev_pack",
+        "ev_users"
+      ],
+      "related_event_ids": [
+        "calb-xiaomi-subscription-20261224",
+        "sunwoda-xiaomi-capital-completed-20261127",
+        "catl-nio-deepen-20261222"
+      ],
+      "facts": [
+        {
+          "text": "中创新航12月23日签署附条件认购；拟发行73845900股、10.55港元/股，预计净募集7.782亿港元；交割后小米控制企业合计持股预计5.71%，原为约1.78%。",
+          "source_ids": [
+            "calb-xiaomi-subscription-20261224"
+          ]
+        },
+        {
+          "text": "净额拟85%用于厦门三期第三阶段；项目2026年上半年开工，规划年产20GWh、投资75亿元人民币，预计2027年下半年投产。剩余净额15%用于营运资金等。",
+          "source_ids": [
+            "calb-xiaomi-subscription-20261224"
+          ]
+        },
+        {
+          "text": "欣旺达10月30日公告拟引入小米全资瀚星17亿元人民币、占增资后5.34%；11月27日公告确认投资款缴付和工商登记完成，持股表确认5.34%。",
+          "source_ids": [
+            "sunwoda-xiaomi-capital-20261030",
+            "sunwoda-xiaomi-completion-20261127"
+          ]
+        },
+        {
+          "text": "CATL 1月6日披露五年战略框架；12月22日深化大圆柱、换电、长寿命合作，包含电芯设计、热管理、安全、BMS、集成及量产供货协作。",
+          "source_ids": [
+            "catl-nio-deepen-20261222",
+            "catl-nio-five-year-20260106"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-01-06",
+          "event": "CATL披露与蔚来五年战略合作",
+          "stage": "历史披露，签约日未精确给出",
+          "source_ids": [
+            "catl-nio-five-year-20260106"
+          ]
+        },
+        {
+          "date": "2026-10-30",
+          "event": "欣旺达披露拟引入小米增资",
+          "stage": "董事会10月28日审议，拟交易",
+          "source_ids": [
+            "sunwoda-xiaomi-capital-20261030"
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "event": "欣旺达动力资金到账及登记完成",
+          "stage": "已完成披露",
+          "source_ids": [
+            "sunwoda-xiaomi-completion-20261127"
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "event": "CATL与蔚来深化合作",
+          "stage": "协议签署，非量产交付",
+          "source_ids": [
+            "catl-nio-deepen-20261222"
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "event": "小米全资公司与中创新航签署认购协议",
+          "stage": "附条件签约，12月24日公开披露",
+          "source_ids": [
+            "calb-xiaomi-subscription-20261224"
+          ]
+        },
+        {
+          "date": "2027-01-14",
+          "event": "认购条件约定最后期限中午12时",
+          "stage": "未来合同期限，可另行约定",
+          "source_ids": [
+            "calb-xiaomi-subscription-20261224"
+          ]
+        },
+        {
+          "date": "2027年下半年",
+          "event": "厦门项目预计投产",
+          "stage": "企业计划，非实际产出",
+          "source_ids": [
+            "calb-xiaomi-subscription-20261224"
+          ]
+        }
+      ],
+      "effect_chain": [
+        {
+          "step": "资本配置",
+          "text": "客户出资可支持产能建设及营运资金，但只有交割和款项到位才形成实际资金；客户少数股权不自动锁定供应。",
+          "kind": "条件性经营研判",
+          "source_ids": [
+            "calb-xiaomi-subscription-20261224",
+            "sunwoda-xiaomi-capital-20261030",
+            "sunwoda-xiaomi-completion-20261127"
+          ]
+        },
+        {
+          "step": "产品共同开发",
+          "text": "车型平台、标准、质量和质保协同可能减少重复开发并提高客户粘性，仍须看定点、认证和实际采购。",
+          "kind": "条件性经营研判",
+          "source_ids": [
+            "calb-xiaomi-subscription-20261224",
+            "catl-nio-deepen-20261222",
+            "catl-nio-five-year-20260106"
+          ]
+        },
+        {
+          "step": "材料与制造",
+          "text": "具体化学体系决定锂盐、石墨、镍钴盐等材料需求；圆柱封装和热管理属制造/系统变化，不自动意味着高镍或硅碳。",
+          "kind": "条件性经营研判",
+          "source_ids": [
+            "catl-nio-deepen-20261222",
+            "calb-xiaomi-subscription-20261224"
+          ]
+        },
+        {
+          "step": "经营兑现",
+          "text": "以合格产量、重复交付、质保及回款评价资本效率与平台竞争，不能用规划GWh替代订单或利润。",
+          "kind": "条件性经营研判",
+          "source_ids": [
+            "calb-xiaomi-subscription-20261224",
+            "sunwoda-xiaomi-completion-20261127",
+            "catl-nio-deepen-20261222"
+          ]
+        }
+      ],
+      "catl_relevance": [
+        {
+          "dimension": "市场",
+          "point": "比较客户多源采购、平台共研与交付门槛；不从少数股权变化推定CATL失去份额。",
+          "source_ids": [
+            "calb-xiaomi-subscription-20261224",
+            "sunwoda-xiaomi-completion-20261127",
+            "catl-nio-deepen-20261222"
+          ]
+        },
+        {
+          "dimension": "资本",
+          "point": "区分实缴入股、拟认购及技术合作，研究产能资金与客户商业承诺如何匹配。",
+          "source_ids": [
+            "calb-xiaomi-subscription-20261224",
+            "sunwoda-xiaomi-capital-20261030",
+            "sunwoda-xiaomi-completion-20261127"
+          ]
+        },
+        {
+          "dimension": "技术",
+          "point": "大圆柱、换电及长寿命共同影响电芯设计、系统适配、寿命成本与售后责任。",
+          "source_ids": [
+            "catl-nio-deepen-20261222",
+            "catl-nio-five-year-20260106"
+          ]
+        }
+      ],
+      "counterpoint": "两个小米投资主体的股权比例不可相加；中创新航交易仍附条件、厦门规划不是小米专属产能；蔚来协议没有披露具体化学体系、订单金额、量产时间或排他条款。无CATL实际客户采购及投资敞口。",
+      "material_exposure": [
+        {
+          "material": "动力电芯及集流体、封装、热管理",
+          "mechanism": "大圆柱平台若形成合格产品及规模采购，可能改变卷绕、封装、连接和系统集成工艺需求。",
+          "boundary": "形态不等于正极配方；不能确认高镍、硅碳或集流体采购数量。",
+          "source_ids": [
+            "catl-nio-deepen-20261222"
+          ]
+        },
+        {
+          "material": "锂盐、正负极活性材料",
+          "mechanism": "新增合格锂电产出及实际车型采用才会形成相应材料需求。",
+          "boundary": "20GWh规划不等于合格出货，未披露配方和BOM，不换算吨数。",
+          "source_ids": [
+            "calb-xiaomi-subscription-20261224",
+            "catl-nio-deepen-20261222"
+          ]
+        }
+      ],
+      "watch_signals": [
+        {
+          "indicator": "中创新航认购上市批准、交割和资金用途",
+          "interpretation": "确认资本支持是否兑现",
+          "observation_source": "HKEX中创新航后续公告",
+          "frequency": "建议重大披露及1月14日节点",
+          "decision_use": "评估扩产资金与投资条件",
+          "source_ids": [
+            "calb-xiaomi-subscription-20261224"
+          ]
+        },
+        {
+          "indicator": "车企平台定点、验证、SOP及重复交付",
+          "interpretation": "验证商业协同而非股权推断",
+          "observation_source": "车企、电池企业原始公告及经营报告",
+          "frequency": "建议季度和重大车型节点",
+          "decision_use": "比较真实商业承诺与技术壁垒",
+          "source_ids": [
+            "calb-xiaomi-subscription-20261224",
+            "catl-nio-deepen-20261222",
+            "catl-nio-five-year-20260106"
+          ]
+        },
+        {
+          "indicator": "欣旺达动力合格产量及经营报告",
+          "interpretation": "区分资本到账与经营兑现、合并范围变化",
+          "observation_source": "欣旺达及欣旺达动力公开披露；实际订单需授权数据",
+          "frequency": "建议季度",
+          "decision_use": "评估资本效率及供应连续性",
+          "source_ids": [
+            "sunwoda-xiaomi-capital-20261030",
+            "sunwoda-xiaomi-completion-20261127"
+          ]
+        }
+      ],
+      "management_question": "客户资本支持与平台共研如何转成有约束力的采购、合格产能和全生命周期收益？不同合作路径如何分配资本、质量、质保与回款责任？",
+      "source_ids": [
+        "calb-xiaomi-subscription-20261224",
+        "sunwoda-xiaomi-capital-20261030",
+        "sunwoda-xiaomi-completion-20261127",
+        "catl-nio-deepen-20261222",
+        "catl-nio-five-year-20260106"
+      ],
+      "claimconfidence": {
+        "facts": "高：交易所、巨潮及CATL不同日期原始披露；合同阶段分别核验。",
+        "analysis": "条件性行业推论，不代表内部客户关系或敞口。"
+      },
+      "decision_checkpoints": [
+        {
+          "signal": "客户资本支持转为合格制造及商业兑现能力",
+          "current_reading": "欣旺达动力已实缴及完成工商登记；中创新航认购附条件，厦门规划未投产。",
+          "upgrade_when": "认购实际交割、资金按计划投入、具体客户定点及持续合格交付得到证实。",
+          "downgrade_when": "认购终止、产能延期、客户采购缩减或合格率不支持持续交付。",
+          "decision_use": "分开跟踪资本进度和有效订单，不从股权推算销量。",
+          "source_ids": [
+            "calb-xiaomi-subscription-20261224",
+            "sunwoda-xiaomi-capital-20261030",
+            "sunwoda-xiaomi-completion-20261127"
+          ]
+        },
+        {
+          "signal": "CATL与蔚来平台协同的商业兑现能力",
+          "current_reading": "已签深化合作协议，大圆柱为重点；未披露确定订单和实际量产。",
+          "upgrade_when": "车型验证、量产定点、可执行供应合同和重复交付支持协同价值。",
+          "downgrade_when": "验证失败、项目缩减、客户采用延期或寿命与质保经济性不及预期。",
+          "decision_use": "评价技术与平台协同、材料工艺及经营责任。",
+          "source_ids": [
+            "catl-nio-deepen-20261222",
+            "catl-nio-five-year-20260106"
+          ]
+        }
+      ]
+    },
     {
       "id": "philippines-hpal-asset-lifecycle-control",
       "title": "菲律宾HPAL资产分化：Taganito控制权集中与Coral Bay未来退出揭示矿冶生命周期成本",
@@ -7660,7 +8014,7 @@
       "id": "italy-macse-contracted-demand-system-economics",
       "title": "意大利储能招标扩量降价：收入端承压，系统生命周期成本与交付成为竞争关键",
       "thesis": "研判：2029年意大利MACSE授予16GWh，比2028年交付轮次的10GWh增加60%，但加权年容量价格降低12%。11月25日BW ESS与A2A披露具体中标组合，需求从市场总量落实到开发商；CATL观察重点应从GWh市场规模推进到采购入口、可用能量保证、融资与交付责任。不能将容量收入价格等同于电池价格或项目收益率。 补充：11月26日双边物理tolling合同展示了另一条收入组织路径；不能用MACSE清算价直接估算双边合同收益。",
-      "why_now": "11月25日新披露的合资项目明确四个中标项目及分工。结合此前一晚Terna公布的第二轮结果，可判断需求有明确授予对象，但尚未证明设备采购和并网兑现。 本轮补录Zelestra与Statkraft的11月26日原始公告，补足独立于政府招标的双边合同观察口径。",
+      "why_now": "11月25日新披露的合资项目明确四个中标项目及分工。结合此前一晚Terna公布的第二轮结果，可判断需求有明确授予对象，但尚未证明设备采购和并网兑现。 本轮补录Zelestra与Statkraft的11月26日原始公告，补足独立于政府招标的双边合同观察口径。 12月22日Terna公布2028交付年度容量市场12GW名义储能功率、4.5GW CDP；本轮补证，区别于MACSE的GWh。",
       "tags": [
         "欧洲储能",
         "MACSE",
@@ -7683,9 +8037,10 @@
       "related_event_ids": [
         "italy-macse-second-auction-20261124",
         "bwess-a2a-italy-macse-awards-20261125",
-        "zelestra-statkraft-italy-tolling-20261126"
+        "zelestra-statkraft-italy-tolling-20261126",
+        "terna-capacity-2028-award-20261222"
       ],
-      "as_of": "2026-11-28",
+      "as_of": "2026-12-25",
       "timeline": [
         {
           "date": "2025-09-30",
@@ -7726,6 +8081,14 @@
           "source_ids": [
             "zelestra-statkraft-tolling-20261126"
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "event": "Terna公布2028交付年度容量市场获授结果",
+          "stage": "容量授予，非设备订单",
+          "source_ids": [
+            "terna-capacity-2028-award-20261222"
+          ]
         }
       ],
       "facts": [
@@ -7753,6 +8116,12 @@
           "text": "Zelestra披露意大利中部175MW/700MWh项目签署八年全容量物理tolling协议，计划2028年投运；开发商建设运营，Statkraft进行市场接入及优化。未公布价格与电池供应商。",
           "source_ids": [
             "zelestra-statkraft-tolling-20261126"
+          ]
+        },
+        {
+          "text": "12月21—22日意大利容量市场拍卖获授12GW名义电化学储能功率，对应4.5GW概率可用容量；预计2028年运行。未披露逐项目储能时长、设备采购或供应商。",
+          "source_ids": [
+            "terna-capacity-2028-award-20261222"
           ]
         }
       ],
@@ -7801,6 +8170,15 @@
             "zelestra-statkraft-tolling-20261126",
             "esn-italy-bilateral-tolling-20261126"
           ]
+        },
+        {
+          "step": "容量市场补充路径",
+          "text": "按可用功率提供系统充裕性，与MACSE能量容量和tolling收入机制分别评价；不将GW转成GWh或重复统计。",
+          "kind": "条件性经营研判",
+          "source_ids": [
+            "terna-capacity-2028-award-20261222",
+            "terna-macse-2029-award-20261124"
+          ]
         }
       ],
       "catl_relevance": [
@@ -7817,7 +8195,7 @@
           "point": "区分电芯/直流舱供应、完整AC系统集成、工程交付与项目投资；评估各角色承担的性能、延迟和融资责任。"
         }
       ],
-      "counterpoint": "容量价格下降也可能反映融资成本、其他收入预期、竞标策略或项目配置变化；在没有项目CAPEX、合同及现金流的情况下，不推导利润率、IRR或电池降价幅度。 双边合同费率未披露，亦未证明项目容量与MACSE授予量不存在重叠，不将700MWh直接加至16GWh。",
+      "counterpoint": "容量价格下降也可能反映融资成本、其他收入预期、竞标策略或项目配置变化；在没有项目CAPEX、合同及现金流的情况下，不推导利润率、IRR或电池降价幅度。 双边合同费率未披露，亦未证明项目容量与MACSE授予量不存在重叠，不将700MWh直接加至16GWh。 12GW名义功率与4.5GW CDP不能直接换成MWh，不能与MACSE的10/16GWh相加。",
       "material_exposure": [
         {
           "material": "锂离子电芯 / 储能系统",
@@ -7881,6 +8259,16 @@
             "zelestra-statkraft-tolling-20261126",
             "esn-italy-bilateral-tolling-20261126"
           ]
+        },
+        {
+          "indicator": "2028容量市场项目采购和可用功率履约",
+          "interpretation": "观察名义功率向实际供货及容量责任转化",
+          "observation_source": "Terna及具体开发商公告",
+          "frequency": "建议季度及采购节点",
+          "decision_use": "比较设备采购、容量折减及项目融资；不重复统计MACSE",
+          "source_ids": [
+            "terna-capacity-2028-award-20261222"
+          ]
         }
       ],
       "decision_checkpoints": [
@@ -7916,6 +8304,16 @@
             "zelestra-statkraft-tolling-20261126",
             "esn-italy-bilateral-tolling-20261126"
           ]
+        },
+        {
+          "signal": "意大利2028容量市场获授向系统采购兑现的能力",
+          "current_reading": "12GW名义功率及4.5GW CDP已获授；尚未确认时长与设备采购。",
+          "upgrade_when": "项目级融资、设备合同、建设及并网验收证据增强。",
+          "downgrade_when": "项目取消、延期、融资未落实或容量缩减。",
+          "decision_use": "按项目与收入机制去重，评估合格系统交付需求。",
+          "source_ids": [
+            "terna-capacity-2028-award-20261222"
+          ]
         }
       ],
       "management_question": "对意大利长时锂离子储能项目，如何在已授予的容量收入约束下，选择电芯、直流舱或AC系统合作入口，并用可用能量和履约成本验证竞争力？",
@@ -7924,7 +8322,8 @@
         "bwess-a2a-macse-award-20261125",
         "terna-macse-first-20251013",
         "zelestra-statkraft-tolling-20261126",
-        "esn-italy-bilateral-tolling-20261126"
+        "esn-italy-bilateral-tolling-20261126",
+        "terna-capacity-2028-award-20261222"
       ],
       "claimconfidence": {
         "facts": "高：Terna原始公告、机制说明与中标方联合公告；两家独立发布主体，联合公告镜像不重复计数。",
@@ -8167,8 +8566,8 @@
       "id": "copper-price-foil-conversion-working-capital",
       "title": "铜价回落与区域现货紧张并存：铜箔基价、地区升水和加工费分开判断",
       "thesis": "12月18日LME铜11866、铝2925、镍14805美元/吨，较17日分别−0.22%、+1.83%、−0.80%；LME铜开盘库存345150吨，增加4200吨（1.23%）。单日波动不证明实际材料降本。 12月18日周报新增地区库存和即期交付升水证据：三交易所库存合计周降0.26%，伦敦增而上海降，洋山17日即期溢价420美元/吨。不能用LME下跌替代中国可交付成本。",
-      "why_now": "12月23日行情原件核对：LME铜11843、铝2770、镍14740美元/吨；铜开盘库存349800吨，较22日减25吨；锂仍为22日15.65美元/公斤。保留18日周报区域升水边界。",
-      "as_of": "2026-12-24",
+      "why_now": "12月24日行情原件：LME铜11946、铝2657、镍14805美元/吨；铜开盘库存351200吨，较23日增1400吨；锂仍为22日15.65美元/公斤。铝单日跌4.08%，需结合后续同口径及实际加工费，18日区域升水仍为历史观察。",
+      "as_of": "2026-12-25",
       "categories": [
         "原材料",
         "供需平衡"
@@ -8374,6 +8773,13 @@
           "source_ids": [
             "cochilco-daily-20261223",
             "cochilco-daily-20261222"
+          ]
+        },
+        {
+          "text": "12月24日LME现金铜11946、铝2657、镍14805美元/吨，较23日分别+0.87%、−4.08%、+0.44%；LME铜开盘库存351200吨，较23日增1400吨（0.40%）；锂仍为22日观察。",
+          "source_ids": [
+            "cochilco-daily-20261224",
+            "cochilco-daily-20261223"
           ]
         }
       ],
@@ -8585,6 +8991,15 @@
             "cochilco-daily-20261223",
             "cochilco-daily-20261222"
           ]
+        },
+        {
+          "date": "2026-12-24",
+          "event": "铜镍反弹、铝跌4.08%，锂观察日不变",
+          "stage": "实际参考价，非采购价",
+          "source_ids": [
+            "cochilco-daily-20261224",
+            "cochilco-daily-20261223"
+          ]
         }
       ],
       "material_exposure": [
@@ -8708,7 +9123,8 @@
             "cochilco-daily-20261217",
             "cochilco-daily-20261218",
             "cochilco-daily-20261222",
-            "cochilco-daily-20261223"
+            "cochilco-daily-20261223",
+            "cochilco-daily-20261224"
           ]
         },
         {
@@ -8770,7 +9186,8 @@
         "cochilco-weekly-20261218",
         "cochilco-daily-20261221",
         "cochilco-daily-20261222",
-        "cochilco-daily-20261223"
+        "cochilco-daily-20261223",
+        "cochilco-daily-20261224"
       ],
       "claimconfidence": {
         "facts": "高：政府公开价格汇编与上市公司原始年报；价格保留真实观察日",
@@ -8779,7 +9196,7 @@
       "decision_checkpoints": [
         {
           "signal": "金属降价传到合格铜箔采购成本",
-          "current_reading": "12月23日铜较22日回落0.13%，开盘库存减25吨；18日区域升水仍为历史观察。无合同及加工费新证据，不升级持续降本判断。",
+          "current_reading": "12月24日铜较23日涨0.87%，库存增加1400吨；18日区域升水仍为历史观察。缺少加工费及实际合同证据，不升级持续降本判断。",
           "upgrade_when": "金属基价持续下降，且实际适用品种的加工费与合同定价窗口支持降价传导。",
           "downgrade_when": "加工费、产品结构、定价时差或认证要求抵消金属降价时，削弱直接降本判断。",
           "decision_use": "分别观察金属基价、加工价值与采购时间窗口；采购端结论还需内部合同。",
@@ -8805,7 +9222,8 @@
             "cochilco-weekly-20261218",
             "cochilco-daily-20261221",
             "cochilco-daily-20261222",
-            "cochilco-daily-20261223"
+            "cochilco-daily-20261223",
+            "cochilco-daily-20261224"
           ]
         },
         {
