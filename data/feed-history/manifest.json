@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-24T03:41:16Z",
+  "updated_at": "2026-12-25T03:21:52Z",
   "retention_days": 30,
   "days": [
+    {
+      "date": "2026-12-25",
+      "path": "data/feed-history/2026-12-25.json",
+      "generated_at": "2026-12-25T03:21:52Z",
+      "item_count": 782,
+      "collection_status": "partial"
+    },
     {
       "date": "2026-12-24",
       "path": "data/feed-history/2026-12-24.json",
@@ -189,13 +196,6 @@
       "path": "data/feed-history/2026-11-26.json",
       "generated_at": "2026-11-26T05:27:03Z",
       "item_count": 503,
-      "collection_status": "partial"
-    },
-    {
-      "date": "2026-11-25",
-      "path": "data/feed-history/2026-11-25.json",
-      "generated_at": "2026-11-25T15:29:50Z",
-      "item_count": 496,
       "collection_status": "partial"
     }
   ]
